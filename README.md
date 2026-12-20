@@ -18,6 +18,8 @@ Tired of AI slop in GitHub READMEs? Same. This repo is a guide and a set of temp
 
 I pulled the top 5,000 public repos on GitHub by stars, grabbed their READMEs, and threw out the ones that weren't real software projects: awesome lists, tutorials, book collections, prompt packs, profile pages. That left 3,871 repositories. I parsed all 4,997 READMEs, scored them, and had four subagents blind-review 264 of them so I wasn't only trusting my own rubric.
 
+![Same project, two READMEs: a typical AI-written README on the left, full of badges and buzzwords, and a short README written with Human README on the right](assets/compare-readmes.png)
+
 ## What is it
 
 The guide and templates come from those 3,871 projects. Not a checklist somebody invented. The templates are written to sound like a maintainer, not a landing page.
@@ -54,7 +56,7 @@ Full numbers and charts are in [`docs/README_RESEARCH_REPORT.md`](docs/README_RE
 
 ## What's in the repo
 
-`templates/` has the chooser, the voice guide, three size versions, and nine project-type templates. `docs/` has the best-practices guide, the research report, the methodology, and the charts. `data/` has aggregate JSON and CSV summaries if you want to check the numbers without running anything. `scripts/` is the pipeline that collected and analyzed the READMEs. `assets/` has the logo files and the GitHub social preview.
+`templates/` has the chooser, the voice guide, three size versions, and nine project-type templates. `docs/` has the best-practices guide, the research report, the methodology, and the charts. `data/` has aggregate JSON and CSV summaries if you want to check the numbers without running anything. `scripts/` is the pipeline that collected and analyzed the READMEs, plus `render_comparison.py`, which screenshots the comparison graphic with headless Chrome. `assets/` has the logo files, the comparison graphic, and the GitHub social preview. `showcase/compare-readmes/` is the HTML/CSS/React page the comparison graphic is rendered from.
 
 The raw README corpus isn't here. It's about 260 MB of third-party text spread across 5,000 folders, and one security-tool README tripped Windows Defender when I bundled everything into one file. Not worth shipping. If you run the scripts, they'll recreate `manifest/`, `raw_readmes/`, `datasets/`, `analysis/`, and `agent_outputs/` locally; git ignores those folders.
 
