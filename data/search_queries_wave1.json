@@ -1,0 +1,47 @@
+{
+  "collected_at": "2026-12-19T22:56:05Z",
+  "partitions": [
+    {
+      "query": "stars:>=100000",
+      "total_count": 149,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:56:10Z"
+    },
+    {
+      "query": "stars:50000..99999",
+      "total_count": 405,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:56:17Z"
+    },
+    {
+      "query": "stars:40000..49999",
+      "total_count": 257,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:56:39Z"
+    },
+    {
+      "query": "stars:35000..39999",
+      "total_count": 206,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:56:52Z"
+    },
+    {
+      "query": "stars:30000..34999",
+      "total_count": 320,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:57:04Z"
+    },
+    {
+      "query": "stars:25000..29999",
+      "total_count": 450,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:57:21Z"
+    },
+    {
+      "query": "stars:20000..24999",
+      "total_count": 634,
+      "incomplete_results": false,
+      "collected_at": "2026-12-19T22:57:44Z"
+    }
+  ]
+}

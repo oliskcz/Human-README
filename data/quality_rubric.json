@@ -1,0 +1,242 @@
+{
+  "scale": "1-10, where 1 = absent/harmful, 5 = adequate/functional, 10 = exemplary",
+  "score_scale_meaning": {
+    "1": "No meaningful evidence for the dimension; absent, misleading, or actively harmful.",
+    "5": "Adequate: the dimension is present and usable, with clear gaps or limited depth.",
+    "10": "Exemplary: complete, accurate, concise, discoverable, and well integrated with the rest of the README."
+  },
+  "dimensions": {
+    "clarity": {
+      "what": "How quickly a reader understands what the project is, who it is for, and why it matters.",
+      "anchors": {
+        "1": "No title or usable introduction; a visitor cannot tell what the repository does.",
+        "5": "A title and short description explain the project, but context, audience, or value is thin.",
+        "10": "A clear title and concise lead immediately explain the problem, audience, value, and scope, with scannable structure."
+      },
+      "weights": {
+        "title": 0.1,
+        "intro_quality": 0.2,
+        "description_metadata": 0.08,
+        "purpose_explained": 0.12,
+        "scannable_sections": 0.12,
+        "visual_anchor": 0.08,
+        "discovery_pointer": 0.08,
+        "substance": 0.12,
+        "clean_opening": 0.1
+      }
+    },
+    "structure": {
+      "what": "Logical organization, heading hierarchy, section coverage, balance, and navigation.",
+      "anchors": {
+        "1": "Unstructured wall of text, broken heading hierarchy, or pointer stub with no usable sections.",
+        "5": "Recognizable sections and hierarchy, but missing key parts, uneven length, or hard to navigate.",
+        "10": "Clean hierarchy, logical section order, complete coverage, balanced section sizes, and TOC when length demands it."
+      },
+      "weights": {
+        "heading_hierarchy": 0.16,
+        "section_structure": 0.12,
+        "depth_control": 0.1,
+        "core_section_logic": 0.2,
+        "toc_appropriateness": 0.14,
+        "section_balance": 0.1,
+        "formatting_variety": 0.08,
+        "navigation_links": 0.1
+      }
+    },
+    "first_impression": {
+      "what": "Quality of the opening presentation within the first screen: identity, tagline, visuals, badge restraint.",
+      "anchors": {
+        "1": "No recognizable title/identity; opening is a badge wall, raw markup, or unexplained pointer.",
+        "5": "Clear title and opening paragraph, with a conventional presentation and limited visual identity.",
+        "10": "Immediate, professional identity with concise lead, purposeful logo/banner, restrained badges, and a visible demo or value statement."
+      },
+      "weights": {
+        "title": 0.16,
+        "tagline_lead": 0.2,
+        "visual_identity": 0.1,
+        "badge_presentation": 0.12,
+        "header_cleanliness": 0.1,
+        "visual_demo": 0.1,
+        "opening_substance": 0.12,
+        "value_signal": 0.1
+      }
+    },
+    "onboarding": {
+      "what": "How quickly a new user reaches a first successful interaction.",
+      "anchors": {
+        "1": "No path from landing to use; no install/run/example guidance.",
+        "5": "Install or usage section exists with some commands, but the first success is incomplete or requires inference.",
+        "10": "Clear prerequisites, install, minimal working example, and an obvious next step, with context-appropriate shortcuts for the project type."
+      },
+      "weights": {
+        "quickstart_section": 0.18,
+        "quickstart_code": 0.2,
+        "minimal_example": 0.15,
+        "prerequisites": 0.08,
+        "install_usage_path": 0.1,
+        "next_step": 0.1,
+        "early_code": 0.09,
+        "context_path": 0.1
+      }
+    },
+    "installation": {
+      "what": "Accuracy, completeness, and accessibility of setup instructions for the project type.",
+      "anchors": {
+        "1": "No installation/setup guidance where it is needed, or only a pointer with no usable method.",
+        "5": "An installation section and at least one command or method, with gaps in prerequisites, platforms, or source builds.",
+        "10": "Complete, current setup paths: package manager command(s), prerequisites, platform/source/container options as relevant, and clean code formatting."
+      },
+      "weights": {
+        "installation_section": 0.16,
+        "install_code": 0.18,
+        "install_method": 0.16,
+        "prerequisites": 0.1,
+        "multiple_options": 0.1,
+        "instruction_clarity": 0.1,
+        "substance": 0.1,
+        "context_fit": 0.1
+      }
+    },
+    "examples": {
+      "what": "Practical usefulness of code, CLI, API, and usage examples.",
+      "anchors": {
+        "1": "No examples or runnable snippets.",
+        "5": "At least one example or usage block, but it is shallow, incomplete, or not obviously runnable.",
+        "10": "Concise, runnable, well-tagged examples that demonstrate the core use case and connect to fuller documentation."
+      },
+      "weights": {
+        "example_section": 0.2,
+        "code_volume": 0.2,
+        "quick_usage_code": 0.2,
+        "minimal_example": 0.15,
+        "language_tagging": 0.1,
+        "cli_api_example": 0.1,
+        "demo_docs": 0.05
+      }
+    },
+    "documentation": {
+      "what": "Discoverability and navigability of further documentation, references, and guides.",
+      "anchors": {
+        "1": "No documentation path, references, or explanation beyond a stub.",
+        "5": "A docs link or documentation section exists, but depth or navigation is limited.",
+        "10": "Clear, well-labeled docs and API references, multiple task-oriented guides, TOC where needed, and an obvious route to deeper material."
+      },
+      "weights": {
+        "docs_presence": 0.25,
+        "docs_volume": 0.15,
+        "api_reference": 0.15,
+        "technical_guides": 0.15,
+        "usage_examples": 0.1,
+        "toc_navigation": 0.1,
+        "inline_depth": 0.1
+      }
+    },
+    "visual_presentation": {
+      "what": "Effective, restrained use of images, screenshots, GIFs, diagrams, tables, and formatting.",
+      "anchors": {
+        "1": "No visual aids where they are needed, or visuals are broken/cluttered with no useful formatting.",
+        "5": "Some useful visuals or tables, but limited coverage, poor balance, or weak accessibility.",
+        "10": "Purposeful visuals (screenshot/GIF/diagram), meaningful alt text, clean tables, and restrained badges that support rather than dominate."
+      },
+      "weights": {
+        "visual_assets": 0.25,
+        "logo_banner": 0.1,
+        "screenshots_gif": 0.2,
+        "diagrams": 0.1,
+        "tables": 0.1,
+        "badge_balance": 0.1,
+        "media_accessibility": 0.1,
+        "formatting_quality": 0.05
+      }
+    },
+    "technical_depth": {
+      "what": "Appropriate technical detail: architecture, configuration, API/CLI reference, platform and performance information.",
+      "anchors": {
+        "1": "No technical substance beyond a tagline/pointer, even for a complex project.",
+        "5": "Useful technical coverage of some areas, with depth or delegation gaps.",
+        "10": "Substantive but focused technical coverage (architecture/configuration/API/CLI/performance as relevant) plus clear delegation to deeper docs."
+      },
+      "weights": {
+        "architecture": 0.14,
+        "configuration": 0.1,
+        "api_cli": 0.12,
+        "technical_breadth": 0.16,
+        "performance": 0.06,
+        "docs_delegation": 0.12,
+        "development_build": 0.08,
+        "depth_substance": 0.1,
+        "diagrams_tables": 0.04,
+        "domain_context": 0.08
+      }
+    },
+    "maintainability": {
+      "what": "Whether the README is easy to keep accurate, navigable, and maintainable over time.",
+      "anchors": {
+        "1": "Unmaintainable monolith, stale structure, missing license/contribution pointers, or a contentless stub.",
+        "5": "Reasonably structured and link-rich, but some wall-of-text pressure, missing navigation, or maintenance gaps.",
+        "10": "Modular, navigable, externalizes long content appropriately, documents development/tests/contribution, and avoids placeholders and duplication."
+      },
+      "weights": {
+        "toc_for_length": 0.14,
+        "modular_sections": 0.14,
+        "no_wall_of_text": 0.12,
+        "externalizes_content": 0.1,
+        "development_contrib": 0.12,
+        "license_clear": 0.08,
+        "no_placeholders": 0.06,
+        "format_consistency": 0.08,
+        "evolution_signals": 0.08,
+        "link_navigation": 0.08
+      }
+    },
+    "professionalism": {
+      "what": "Writing quality, consistency, restraint, credibility, and freedom from hype or clutter.",
+      "anchors": {
+        "1": "Broken formatting, placeholder text, heavy hype/emoji/badge spam, or no credible project information.",
+        "5": "Clean and readable overall, with occasional hype, badge clutter, formatting inconsistency, or thin credibility signals.",
+        "10": "Precise, restrained professional prose; consistent Markdown; tasteful visuals/emoji; clear license, contribution, and trust signals."
+      },
+      "weights": {
+        "title_structure": 0.12,
+        "prose_substance": 0.1,
+        "hype_control": 0.12,
+        "badge_taste": 0.1,
+        "emoji_control": 0.1,
+        "formatting_consistency": 0.14,
+        "trust_signals": 0.12,
+        "no_placeholders": 0.1,
+        "language_coherence": 0.1
+      }
+    }
+  },
+  "overall": {
+    "method": "Weighted mean of the 11 dimension scores using DIM_WEIGHTS. Each dimension score is 1 + 9 * (weighted_component_coverage ** calibration_exponent), rounded to 1 decimal; convex calibration prevents generous presence checks from clustering scores near 8-10.",
+    "dimension_weights": {
+      "clarity": 0.14,
+      "structure": 0.11,
+      "first_impression": 0.09,
+      "onboarding": 0.13,
+      "installation": 0.1,
+      "examples": 0.1,
+      "documentation": 0.09,
+      "visual_presentation": 0.06,
+      "technical_depth": 0.07,
+      "maintainability": 0.06,
+      "professionalism": 0.05
+    },
+    "calibration_exponents": {
+      "clarity": 2.16,
+      "structure": 1.94,
+      "first_impression": 2.24,
+      "onboarding": 1.57,
+      "installation": 1.69,
+      "examples": 1.53,
+      "documentation": 1.43,
+      "visual_presentation": 1.68,
+      "technical_depth": 1.26,
+      "maintainability": 2.56,
+      "professionalism": 3.3
+    }
+  },
+  "distinction": "Scores are measured rubric outputs derived from deterministic README signals; they are not star-count proxies and are calibrated against independent LLM ratings."
+}

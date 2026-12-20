@@ -1,0 +1,411 @@
+{
+  "checks_total": 101,
+  "checks_passed": 101,
+  "issues": [],
+  "checks": [
+    {
+      "status": "PASS",
+      "message": "candidate pool has 5000 rows (actual 5000)"
+    },
+    {
+      "status": "PASS",
+      "message": "5000 unique candidate full_names"
+    },
+    {
+      "status": "PASS",
+      "message": "candidate ranks contiguous 1..5000"
+    },
+    {
+      "status": "PASS",
+      "message": "candidates sorted descending by discovery-time stars"
+    },
+    {
+      "status": "PASS",
+      "message": "collected_readmes_all has 5000 metadata rows"
+    },
+    {
+      "status": "PASS",
+      "message": "4,997 READMEs collected (actual 4997)"
+    },
+    {
+      "status": "PASS",
+      "message": "exactly 3 documented missing READMEs (ranks 2364, 4237, 4886)"
+    },
+    {
+      "status": "PASS",
+      "message": "all 4,997 raw README files exist and match recorded SHA-256 (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "all collected READMEs have a recorded latest commit SHA"
+    },
+    {
+      "status": "PASS",
+      "message": "aggregate metadata JSONL excludes raw README text (raw bytes preserved separately)"
+    },
+    {
+      "status": "PASS",
+      "message": "top-1000 manifest has 1,000 unique repos"
+    },
+    {
+      "status": "PASS",
+      "message": "top-1000 global ranks contiguous"
+    },
+    {
+      "status": "PASS",
+      "message": "top-1000 sorted descending by stars"
+    },
+    {
+      "status": "PASS",
+      "message": "eligibility decisions cover ranks 1..5000"
+    },
+    {
+      "status": "PASS",
+      "message": "eligibility records use valid enums (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "qualifying manifest count matches include decisions (3871)"
+    },
+    {
+      "status": "PASS",
+      "message": "qualifying list sorted by stars and matches include decisions"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded qualifying top-1000 matches verified top-1000 manifest exactly"
+    },
+    {
+      "status": "PASS",
+      "message": "qualifying manifest has no duplicates"
+    },
+    {
+      "status": "PASS",
+      "message": "all prior 1849 qualifying ranks/order preserved after extension"
+    },
+    {
+      "status": "PASS",
+      "message": "readme_features_all has 5000 rows"
+    },
+    {
+      "status": "PASS",
+      "message": "features cover 4,997 available READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "all qualifying repos have an available README"
+    },
+    {
+      "status": "PASS",
+      "message": "quality_scores_all has 4,997 unique scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension clarity scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension structure scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension first_impression scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension onboarding scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension installation scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension examples scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension documentation scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension visual_presentation scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension technical_depth scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension maintainability scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "dimension professionalism scores within 1-10 for all scored READMEs"
+    },
+    {
+      "status": "PASS",
+      "message": "analysis files use qualifying denominator n=3871"
+    },
+    {
+      "status": "PASS",
+      "message": "section percentage calculation consistent"
+    },
+    {
+      "status": "PASS",
+      "message": "README length buckets sum to ~100%"
+    },
+    {
+      "status": "PASS",
+      "message": "heading depth distribution sums to ~100%"
+    },
+    {
+      "status": "PASS",
+      "message": "scope comparison counts consistent"
+    },
+    {
+      "status": "PASS",
+      "message": "top-1000 scope count is 1,000"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 1 analysis readable with required schema keys"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 1 rank metadata (n=250)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 1 examples inside cohort and scores match (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 1 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 1 blind sample validated (n=30)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 2 analysis readable with required schema keys"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 2 rank metadata (n=250)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 2 examples inside cohort and scores match (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 2 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 2 blind sample validated (n=30)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 3 analysis readable with required schema keys"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 3 rank metadata (n=250)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 3 examples inside cohort and scores match (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 3 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 3 blind sample validated (n=30)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 4 analysis readable with required schema keys"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 4 rank metadata (n=250)"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 4 examples inside cohort and scores match (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 4 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "top cohort 4 blind sample validated (n=30)"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 analysis exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 notes exist"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 schema and scope label"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 examples inside cohort and match automated scores (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 1 blind sample validated (n=24)"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 analysis exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 notes exist"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 schema and scope label"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 examples inside cohort and match automated scores (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 2 blind sample validated (n=24)"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 analysis exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 notes exist"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 schema and scope label"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 examples inside cohort and match automated scores (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 3 blind sample validated (n=24)"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 analysis exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 notes exist"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 calibration exists"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 schema and scope label"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 examples inside cohort and match automated scores (bad=[])"
+    },
+    {
+      "status": "PASS",
+      "message": "expanded cohort 4 blind sample validated (n=24)"
+    },
+    {
+      "status": "PASS",
+      "message": "new eligibility audit cohort 1 output exists and is complete"
+    },
+    {
+      "status": "PASS",
+      "message": "new eligibility audit cohort 2 output exists and is complete"
+    },
+    {
+      "status": "PASS",
+      "message": "new eligibility audit cohort 3 output exists and is complete"
+    },
+    {
+      "status": "PASS",
+      "message": "new eligibility audit cohort 4 output exists and is complete"
+    },
+    {
+      "status": "PASS",
+      "message": "deliverable exists and non-trivial: README_BEST_PRACTICES.md"
+    },
+    {
+      "status": "PASS",
+      "message": "deliverable exists and non-trivial: README_TEMPLATE.md"
+    },
+    {
+      "status": "PASS",
+      "message": "deliverable exists and non-trivial: README_RESEARCH_REPORT.md"
+    },
+    {
+      "status": "PASS",
+      "message": "deliverable exists and non-trivial: README_RESEARCH_METHODOLOGY.md"
+    },
+    {
+      "status": "PASS",
+      "message": "report charts exist (11 PNG files)"
+    },
+    {
+      "status": "PASS",
+      "message": "no unresolved placeholders in README_BEST_PRACTICES.md"
+    },
+    {
+      "status": "PASS",
+      "message": "no TODO/TBD placeholders in README_BEST_PRACTICES.md"
+    },
+    {
+      "status": "PASS",
+      "message": "no unresolved placeholders in README_RESEARCH_REPORT.md"
+    },
+    {
+      "status": "PASS",
+      "message": "no TODO/TBD placeholders in README_RESEARCH_REPORT.md"
+    },
+    {
+      "status": "PASS",
+      "message": "no unresolved placeholders in README_RESEARCH_METHODOLOGY.md"
+    },
+    {
+      "status": "PASS",
+      "message": "no TODO/TBD placeholders in README_RESEARCH_METHODOLOGY.md"
+    },
+    {
+      "status": "PASS",
+      "message": "human-voice and project-type templates exist (14 md files)"
+    }
+  ]
+}

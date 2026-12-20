@@ -1,0 +1,81 @@
+{
+  "candidate_pool_size": 5000,
+  "qualifying_repositories": 3871,
+  "excluded_repositories": 1129,
+  "candidates_with_readme": 4997,
+  "candidates_missing_readme": 3,
+  "exclusion_reasons": {
+    "educational_content": 549,
+    "awesome_or_curated_list": 221,
+    "prompt_or_config_collection": 86,
+    "profile_or_meta": 5,
+    "docs_only_software_elsewhere": 56,
+    "resource_or_data_collection": 153,
+    "other_non_technical": 41,
+    "spam_or_placeholder": 11,
+    "mirror_or_fork": 7
+  },
+  "qualifying_categories": {
+    "dev_tool_cli": 547,
+    "application_software": 916,
+    "ai_ml": 642,
+    "os_kernel": 26,
+    "framework_library": 996,
+    "api_sdk_platform": 41,
+    "other_technical": 24,
+    "language_compiler": 75,
+    "infra_devops_cloud": 138,
+    "security_crypto": 142,
+    "game_engine_gamedev": 36,
+    "networking_distributed": 121,
+    "embedded_hardware": 20,
+    "database_storage": 112,
+    "robotics_automation": 15,
+    "scientific_engineering": 20
+  },
+  "qualifying_project_types": {
+    "cli_tool": 554,
+    "application": 1170,
+    "dev_tool_plugin": 119,
+    "os_kernel": 20,
+    "library_sdk": 1108,
+    "backend_service_api": 141,
+    "framework": 451,
+    "other_technical": 71,
+    "infrastructure_devops": 90,
+    "ai_ml": 58,
+    "database_storage": 62,
+    "embedded_hardware": 18,
+    "game": 9
+  },
+  "rank_1000_candidate_rank": 1314,
+  "rank_1000_full_name": "jordanbaird/Ice",
+  "rank_1000_stars": 30264,
+  "rank_1001_full_name": "JaidedAI/EasyOCR",
+  "rank_1001_stars": 30236,
+  "rank_1849_full_name": "tanweai/pua",
+  "rank_1850_full_name": "dzhng/deep-research",
+  "rank_last_full_name": "toss/es-toolkit",
+  "rank_last_stars": 11416,
+  "rank_last_candidate_rank": 5000,
+  "overrides_applied": 16,
+  "low_confidence_includes": 30,
+  "low_confidence_excludes": 12,
+  "missing_readme_repos": [
+    {
+      "candidate_rank": 2364,
+      "full_name": "krishnadey30/LeetCode-Questions-CompanyWise",
+      "stars": 20344
+    },
+    {
+      "candidate_rank": 4237,
+      "full_name": "microsoft/language-server-protocol",
+      "stars": 13117
+    },
+    {
+      "candidate_rank": 4886,
+      "full_name": "Tim9Liu9/TimLiu-iOS",
+      "stars": 11674
+    }
+  ]
+}

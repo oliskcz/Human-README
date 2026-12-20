@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Research working data (reproducible with scripts/)
+raw_readmes/
+datasets/
+manifest/
+agent_outputs/
+analysis/
+reports/
+
+# Local logs / temporary files
+*.log
+tmp/

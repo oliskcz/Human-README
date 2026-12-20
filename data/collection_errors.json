@@ -1,0 +1,17 @@
+{
+  "errors": [
+    {
+      "candidate_rank": 4237,
+      "full_name": "microsoft/language-server-protocol",
+      "status": "missing_readme",
+      "error": "README unavailable (candidate collection returned 404)"
+    },
+    {
+      "candidate_rank": 4886,
+      "full_name": "Tim9Liu9/TimLiu-iOS",
+      "status": "missing_readme",
+      "error": "README unavailable (candidate collection returned 404)"
+    }
+  ],
+  "error_count": 2
+}

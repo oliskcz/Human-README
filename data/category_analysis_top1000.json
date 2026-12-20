@@ -1,0 +1,2999 @@
+{
+  "n": 1000,
+  "by_category": [
+    {
+      "category": "application_software",
+      "n": 238,
+      "percent": 23.8,
+      "stars_mean": 58473.0,
+      "stars_median": 44284.0,
+      "words_mean": 1961.2,
+      "words_median": 1086.0,
+      "quality_mean": 6.6,
+      "quality_median": 6.8,
+      "dimension_means": {
+        "clarity": 8.3,
+        "structure": 6.78,
+        "first_impression": 8.08,
+        "onboarding": 5.72,
+        "installation": 6.73,
+        "examples": 5.39,
+        "documentation": 5.99,
+        "visual_presentation": 6.19,
+        "technical_depth": 4.92,
+        "maintainability": 6.5,
+        "professionalism": 7.25
+      },
+      "features_pct": {
+        "badges": 80.25,
+        "toc": 22.27,
+        "screenshots": 64.29,
+        "gif": 10.92,
+        "tables": 44.12,
+        "collapsible": 18.07,
+        "install_section": 57.56,
+        "install_command": 58.82,
+        "package_manager_install": 52.94,
+        "quickstart_or_usage": 47.06,
+        "minimal_example": 18.07,
+        "docs_link_or_section": 83.61,
+        "license_info": 75.63,
+        "contributing_info": 71.85,
+        "architecture_section": 18.07,
+        "security_info": 23.53
+      },
+      "top_examples": [
+        {
+          "global_rank": 135,
+          "full_name": "career-ops-hq/career-ops",
+          "score": 8.89,
+          "words": 6501
+        },
+        {
+          "global_rank": 298,
+          "full_name": "agalwood/Motrix",
+          "score": 8.88,
+          "words": 2358
+        },
+        {
+          "global_rank": 645,
+          "full_name": "ant-design/ant-design-pro",
+          "score": 8.84,
+          "words": 666
+        },
+        {
+          "global_rank": 760,
+          "full_name": "sahat/hackathon-starter",
+          "score": 8.78,
+          "words": 11305
+        },
+        {
+          "global_rank": 388,
+          "full_name": "calcom/cal.diy",
+          "score": 8.7,
+          "words": 4680
+        }
+      ]
+    },
+    {
+      "category": "ai_ml",
+      "n": 206,
+      "percent": 20.6,
+      "stars_mean": 63364.0,
+      "stars_median": 44768.0,
+      "words_mean": 2276.4,
+      "words_median": 1546.0,
+      "quality_mean": 7.25,
+      "quality_median": 7.37,
+      "dimension_means": {
+        "clarity": 8.19,
+        "structure": 7.09,
+        "first_impression": 7.82,
+        "onboarding": 7.34,
+        "installation": 7.8,
+        "examples": 7.55,
+        "documentation": 7.0,
+        "visual_presentation": 6.2,
+        "technical_depth": 5.9,
+        "maintainability": 6.22,
+        "professionalism": 6.85
+      },
+      "features_pct": {
+        "badges": 80.58,
+        "toc": 25.73,
+        "screenshots": 51.94,
+        "gif": 21.84,
+        "tables": 59.71,
+        "collapsible": 29.13,
+        "install_section": 65.05,
+        "install_command": 87.86,
+        "package_manager_install": 85.92,
+        "quickstart_or_usage": 71.36,
+        "minimal_example": 42.23,
+        "docs_link_or_section": 90.29,
+        "license_info": 73.3,
+        "contributing_info": 67.96,
+        "architecture_section": 23.3,
+        "security_info": 21.36
+      },
+      "top_examples": [
+        {
+          "global_rank": 726,
+          "full_name": "NandhaKishorM/laya",
+          "score": 9.21,
+          "words": 19180
+        },
+        {
+          "global_rank": 497,
+          "full_name": "OpenBMB/VoxCPM",
+          "score": 9.14,
+          "words": 4559
+        },
+        {
+          "global_rank": 272,
+          "full_name": "crewAIInc/crewAI",
+          "score": 8.95,
+          "words": 3766
+        },
+        {
+          "global_rank": 332,
+          "full_name": "ggml-org/whisper.cpp",
+          "score": 8.94,
+          "words": 4593
+        },
+        {
+          "global_rank": 826,
+          "full_name": "zeroclaw-labs/zeroclaw",
+          "score": 8.87,
+          "words": 1224
+        }
+      ]
+    },
+    {
+      "category": "framework_library",
+      "n": 205,
+      "percent": 20.5,
+      "stars_mean": 54083.0,
+      "stars_median": 42396,
+      "words_mean": 1214.3,
+      "words_median": 632,
+      "quality_mean": 6.51,
+      "quality_median": 6.89,
+      "dimension_means": {
+        "clarity": 7.71,
+        "structure": 6.5,
+        "first_impression": 7.5,
+        "onboarding": 6.6,
+        "installation": 6.52,
+        "examples": 6.47,
+        "documentation": 6.29,
+        "visual_presentation": 4.83,
+        "technical_depth": 4.25,
+        "maintainability": 6.05,
+        "professionalism": 7.32
+      },
+      "features_pct": {
+        "badges": 80.49,
+        "toc": 12.68,
+        "screenshots": 25.37,
+        "gif": 8.78,
+        "tables": 30.24,
+        "collapsible": 10.73,
+        "install_section": 39.02,
+        "install_command": 64.39,
+        "package_manager_install": 61.46,
+        "quickstart_or_usage": 58.05,
+        "minimal_example": 35.12,
+        "docs_link_or_section": 93.17,
+        "license_info": 66.83,
+        "contributing_info": 71.71,
+        "architecture_section": 8.78,
+        "security_info": 20.49
+      },
+      "top_examples": [
+        {
+          "global_rank": 218,
+          "full_name": "expressjs/express",
+          "score": 9.21,
+          "words": 894
+        },
+        {
+          "global_rank": 978,
+          "full_name": "opendataloader-project/opendataloader-pdf",
+          "score": 8.99,
+          "words": 4701
+        },
+        {
+          "global_rank": 865,
+          "full_name": "immutable-js/immutable-js",
+          "score": 8.89,
+          "words": 3974
+        },
+        {
+          "global_rank": 847,
+          "full_name": "zeromicro/go-zero",
+          "score": 8.84,
+          "words": 1193
+        },
+        {
+          "global_rank": 275,
+          "full_name": "pathwaycom/pathway",
+          "score": 8.54,
+          "words": 2411
+        }
+      ]
+    },
+    {
+      "category": "dev_tool_cli",
+      "n": 151,
+      "percent": 15.1,
+      "stars_mean": 68137.0,
+      "stars_median": 48350,
+      "words_mean": 2951.6,
+      "words_median": 1465,
+      "quality_mean": 7.21,
+      "quality_median": 7.44,
+      "dimension_means": {
+        "clarity": 8.24,
+        "structure": 7.35,
+        "first_impression": 7.84,
+        "onboarding": 6.99,
+        "installation": 7.61,
+        "examples": 7.17,
+        "documentation": 6.91,
+        "visual_presentation": 6.07,
+        "technical_depth": 5.76,
+        "maintainability": 6.51,
+        "professionalism": 7.57
+      },
+      "features_pct": {
+        "badges": 86.75,
+        "toc": 33.77,
+        "screenshots": 50.99,
+        "gif": 20.53,
+        "tables": 52.32,
+        "collapsible": 27.15,
+        "install_section": 72.19,
+        "install_command": 76.82,
+        "package_manager_install": 70.86,
+        "quickstart_or_usage": 62.25,
+        "minimal_example": 43.05,
+        "docs_link_or_section": 90.07,
+        "license_info": 74.83,
+        "contributing_info": 72.19,
+        "architecture_section": 24.5,
+        "security_info": 20.53
+      },
+      "top_examples": [
+        {
+          "global_rank": 63,
+          "full_name": "thedotmack/claude-mem",
+          "score": 9.29,
+          "words": 3442
+        },
+        {
+          "global_rank": 274,
+          "full_name": "sharkdp/bat",
+          "score": 9.16,
+          "words": 4735
+        },
+        {
+          "global_rank": 155,
+          "full_name": "cathrynlavery/diagram-design",
+          "score": 9.0,
+          "words": 7463
+        },
+        {
+          "global_rank": 479,
+          "full_name": "pyenv/pyenv",
+          "score": 8.99,
+          "words": 4459
+        },
+        {
+          "global_rank": 944,
+          "full_name": "GoogleChrome/lighthouse",
+          "score": 8.95,
+          "words": 3920
+        }
+      ]
+    },
+    {
+      "category": "infra_devops_cloud",
+      "n": 36,
+      "percent": 3.6,
+      "stars_mean": 48158.0,
+      "stars_median": 39072.0,
+      "words_mean": 1714.1,
+      "words_median": 847.0,
+      "quality_mean": 7.1,
+      "quality_median": 7.12,
+      "dimension_means": {
+        "clarity": 8.99,
+        "structure": 7.05,
+        "first_impression": 8.58,
+        "onboarding": 6.91,
+        "installation": 6.5,
+        "examples": 6.51,
+        "documentation": 6.8,
+        "visual_presentation": 6.07,
+        "technical_depth": 5.25,
+        "maintainability": 6.4,
+        "professionalism": 7.38
+      },
+      "features_pct": {
+        "badges": 77.78,
+        "toc": 22.22,
+        "screenshots": 36.11,
+        "gif": 11.11,
+        "tables": 36.11,
+        "collapsible": 5.56,
+        "install_section": 44.44,
+        "install_command": 63.89,
+        "package_manager_install": 55.56,
+        "quickstart_or_usage": 69.44,
+        "minimal_example": 38.89,
+        "docs_link_or_section": 94.44,
+        "license_info": 61.11,
+        "contributing_info": 83.33,
+        "architecture_section": 27.78,
+        "security_info": 41.67
+      },
+      "top_examples": [
+        {
+          "global_rank": 360,
+          "full_name": "sickcodes/Docker-OSX",
+          "score": 8.9,
+          "words": 7949
+        },
+        {
+          "global_rank": 886,
+          "full_name": "floci-io/floci",
+          "score": 8.81,
+          "words": 5965
+        },
+        {
+          "global_rank": 909,
+          "full_name": "abiosoft/colima",
+          "score": 8.51,
+          "words": 819
+        },
+        {
+          "global_rank": 758,
+          "full_name": "derailed/k9s",
+          "score": 8.44,
+          "words": 7944
+        },
+        {
+          "global_rank": 345,
+          "full_name": "dockur/windows",
+          "score": 8.29,
+          "words": 2353
+        }
+      ]
+    },
+    {
+      "category": "networking_distributed",
+      "n": 33,
+      "percent": 3.3,
+      "stars_mean": 45762.0,
+      "stars_median": 39405,
+      "words_mean": 1770.1,
+      "words_median": 945,
+      "quality_mean": 6.82,
+      "quality_median": 7.14,
+      "dimension_means": {
+        "clarity": 7.93,
+        "structure": 6.53,
+        "first_impression": 7.59,
+        "onboarding": 6.82,
+        "installation": 6.9,
+        "examples": 6.68,
+        "documentation": 6.67,
+        "visual_presentation": 5.67,
+        "technical_depth": 5.51,
+        "maintainability": 6.11,
+        "professionalism": 7.45
+      },
+      "features_pct": {
+        "badges": 75.76,
+        "toc": 18.18,
+        "screenshots": 33.33,
+        "gif": 15.15,
+        "tables": 24.24,
+        "collapsible": 12.12,
+        "install_section": 48.48,
+        "install_command": 66.67,
+        "package_manager_install": 60.61,
+        "quickstart_or_usage": 66.67,
+        "minimal_example": 33.33,
+        "docs_link_or_section": 93.94,
+        "license_info": 57.58,
+        "contributing_info": 66.67,
+        "architecture_section": 15.15,
+        "security_info": 12.12
+      },
+      "top_examples": [
+        {
+          "global_rank": 789,
+          "full_name": "nginx/nginx",
+          "score": 8.76,
+          "words": 1692
+        },
+        {
+          "global_rank": 241,
+          "full_name": "traefik/traefik",
+          "score": 8.55,
+          "words": 817
+        },
+        {
+          "global_rank": 572,
+          "full_name": "schollz/croc",
+          "score": 8.42,
+          "words": 3642
+        },
+        {
+          "global_rank": 919,
+          "full_name": "netbirdio/netbird",
+          "score": 8.34,
+          "words": 1405
+        },
+        {
+          "global_rank": 634,
+          "full_name": "AdguardTeam/AdGuardHome",
+          "score": 8.31,
+          "words": 2352
+        }
+      ]
+    },
+    {
+      "category": "security_crypto",
+      "n": 31,
+      "percent": 3.1,
+      "stars_mean": 52654.0,
+      "stars_median": 41215,
+      "words_mean": 2736.3,
+      "words_median": 988,
+      "quality_mean": 7.04,
+      "quality_median": 7.31,
+      "dimension_means": {
+        "clarity": 8.05,
+        "structure": 6.87,
+        "first_impression": 7.75,
+        "onboarding": 7.28,
+        "installation": 7.15,
+        "examples": 7.08,
+        "documentation": 6.86,
+        "visual_presentation": 5.84,
+        "technical_depth": 5.51,
+        "maintainability": 6.43,
+        "professionalism": 7.05
+      },
+      "features_pct": {
+        "badges": 77.42,
+        "toc": 29.03,
+        "screenshots": 45.16,
+        "gif": 6.45,
+        "tables": 41.94,
+        "collapsible": 32.26,
+        "install_section": 58.06,
+        "install_command": 80.65,
+        "package_manager_install": 67.74,
+        "quickstart_or_usage": 74.19,
+        "minimal_example": 48.39,
+        "docs_link_or_section": 87.1,
+        "license_info": 74.19,
+        "contributing_info": 70.97,
+        "architecture_section": 19.35,
+        "security_info": 51.61
+      },
+      "top_examples": [
+        {
+          "global_rank": 722,
+          "full_name": "vxcontrol/pentagi",
+          "score": 9.04,
+          "words": 30172
+        },
+        {
+          "global_rank": 540,
+          "full_name": "soxoj/maigret",
+          "score": 8.62,
+          "words": 2175
+        },
+        {
+          "global_rank": 455,
+          "full_name": "BaaRai/ARTEX",
+          "score": 8.34,
+          "words": 9765
+        },
+        {
+          "global_rank": 156,
+          "full_name": "Z4nzu/hackingtool",
+          "score": 8.3,
+          "words": 3048
+        },
+        {
+          "global_rank": 340,
+          "full_name": "KeygraphHQ/shannon",
+          "score": 8.19,
+          "words": 3168
+        }
+      ]
+    },
+    {
+      "category": "api_sdk_platform",
+      "n": 24,
+      "percent": 2.4,
+      "stars_mean": 61620.0,
+      "stars_median": 47424.0,
+      "words_mean": 3638.4,
+      "words_median": 1881.5,
+      "quality_mean": 7.05,
+      "quality_median": 7.6,
+      "dimension_means": {
+        "clarity": 8.16,
+        "structure": 7.34,
+        "first_impression": 7.67,
+        "onboarding": 6.86,
+        "installation": 6.48,
+        "examples": 6.98,
+        "documentation": 7.35,
+        "visual_presentation": 5.75,
+        "technical_depth": 5.8,
+        "maintainability": 6.56,
+        "professionalism": 7.33
+      },
+      "features_pct": {
+        "badges": 79.17,
+        "toc": 37.5,
+        "screenshots": 54.17,
+        "gif": 12.5,
+        "tables": 58.33,
+        "collapsible": 50.0,
+        "install_section": 33.33,
+        "install_command": 83.33,
+        "package_manager_install": 66.67,
+        "quickstart_or_usage": 79.17,
+        "minimal_example": 37.5,
+        "docs_link_or_section": 91.67,
+        "license_info": 87.5,
+        "contributing_info": 75.0,
+        "architecture_section": 20.83,
+        "security_info": 37.5
+      },
+      "top_examples": [
+        {
+          "global_rank": 449,
+          "full_name": "juspay/hyperswitch",
+          "score": 8.7,
+          "words": 1696
+        },
+        {
+          "global_rank": 118,
+          "full_name": "cheaper-inference/OmniRoute",
+          "score": 8.48,
+          "words": 18621
+        },
+        {
+          "global_rank": 855,
+          "full_name": "binarywang/WxJava",
+          "score": 8.48,
+          "words": 2651
+        },
+        {
+          "global_rank": 356,
+          "full_name": "QuantumNous/new-api",
+          "score": 8.44,
+          "words": 2036
+        },
+        {
+          "global_rank": 165,
+          "full_name": "Alishahryar1/free-claude-code",
+          "score": 8.34,
+          "words": 3228
+        }
+      ]
+    },
+    {
+      "category": "database_storage",
+      "n": 22,
+      "percent": 2.2,
+      "stars_mean": 45636.0,
+      "stars_median": 42354.0,
+      "words_mean": 1663.6,
+      "words_median": 1163.5,
+      "quality_mean": 7.2,
+      "quality_median": 7.32,
+      "dimension_means": {
+        "clarity": 8.56,
+        "structure": 7.23,
+        "first_impression": 8.09,
+        "onboarding": 6.8,
+        "installation": 6.6,
+        "examples": 6.81,
+        "documentation": 7.52,
+        "visual_presentation": 5.68,
+        "technical_depth": 5.93,
+        "maintainability": 7.08,
+        "professionalism": 7.87
+      },
+      "features_pct": {
+        "badges": 86.36,
+        "toc": 36.36,
+        "screenshots": 27.27,
+        "gif": 9.09,
+        "tables": 36.36,
+        "collapsible": 9.09,
+        "install_section": 45.45,
+        "install_command": 77.27,
+        "package_manager_install": 63.64,
+        "quickstart_or_usage": 63.64,
+        "minimal_example": 31.82,
+        "docs_link_or_section": 100.0,
+        "license_info": 86.36,
+        "contributing_info": 86.36,
+        "architecture_section": 27.27,
+        "security_info": 50.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 175,
+          "full_name": "redis/redis",
+          "score": 8.97,
+          "words": 3929
+        },
+        {
+          "global_rank": 294,
+          "full_name": "meilisearch/meilisearch",
+          "score": 8.16,
+          "words": 1911
+        },
+        {
+          "global_rank": 717,
+          "full_name": "seaweedfs/seaweedfs",
+          "score": 8.09,
+          "words": 4250
+        },
+        {
+          "global_rank": 512,
+          "full_name": "volcengine/OpenViking",
+          "score": 8.05,
+          "words": 2911
+        },
+        {
+          "global_rank": 912,
+          "full_name": "dragonflydb/dragonfly",
+          "score": 7.82,
+          "words": 2082
+        }
+      ]
+    },
+    {
+      "category": "language_compiler",
+      "n": 20,
+      "percent": 2.0,
+      "stars_mean": 68103.0,
+      "stars_median": 51578.0,
+      "words_mean": 957.5,
+      "words_median": 492.0,
+      "quality_mean": 6.19,
+      "quality_median": 6.53,
+      "dimension_means": {
+        "clarity": 7.8,
+        "structure": 6.47,
+        "first_impression": 7.85,
+        "onboarding": 5.3,
+        "installation": 6.15,
+        "examples": 5.25,
+        "documentation": 5.72,
+        "visual_presentation": 4.74,
+        "technical_depth": 4.37,
+        "maintainability": 6.23,
+        "professionalism": 7.38
+      },
+      "features_pct": {
+        "badges": 60.0,
+        "toc": 15.0,
+        "screenshots": 5.0,
+        "gif": 0.0,
+        "tables": 10.0,
+        "collapsible": 5.0,
+        "install_section": 60.0,
+        "install_command": 55.0,
+        "package_manager_install": 45.0,
+        "quickstart_or_usage": 25.0,
+        "minimal_example": 10.0,
+        "docs_link_or_section": 90.0,
+        "license_info": 45.0,
+        "contributing_info": 90.0,
+        "architecture_section": 5.0,
+        "security_info": 20.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 815,
+          "full_name": "carbon-language/carbon-lang",
+          "score": 8.22,
+          "words": 2262
+        },
+        {
+          "global_rank": 668,
+          "full_name": "vlang/v",
+          "score": 7.87,
+          "words": 3795
+        },
+        {
+          "global_rank": 184,
+          "full_name": "python/cpython",
+          "score": 7.34,
+          "words": 1102
+        },
+        {
+          "global_rank": 355,
+          "full_name": "JetBrains/kotlin",
+          "score": 7.28,
+          "words": 951
+        },
+        {
+          "global_rank": 542,
+          "full_name": "php/php-src",
+          "score": 7.19,
+          "words": 672
+        }
+      ]
+    },
+    {
+      "category": "other_technical",
+      "n": 14,
+      "percent": 1.4,
+      "stars_mean": 61843.0,
+      "stars_median": 53093.0,
+      "words_mean": 2093.4,
+      "words_median": 1482.5,
+      "quality_mean": 6.6,
+      "quality_median": 6.92,
+      "dimension_means": {
+        "clarity": 7.74,
+        "structure": 6.69,
+        "first_impression": 6.97,
+        "onboarding": 6.26,
+        "installation": 7.46,
+        "examples": 6.34,
+        "documentation": 6.28,
+        "visual_presentation": 4.49,
+        "technical_depth": 5.9,
+        "maintainability": 6.0,
+        "professionalism": 7.09
+      },
+      "features_pct": {
+        "badges": 50.0,
+        "toc": 14.29,
+        "screenshots": 28.57,
+        "gif": 0.0,
+        "tables": 71.43,
+        "collapsible": 21.43,
+        "install_section": 78.57,
+        "install_command": 71.43,
+        "package_manager_install": 64.29,
+        "quickstart_or_usage": 50.0,
+        "minimal_example": 21.43,
+        "docs_link_or_section": 85.71,
+        "license_info": 71.43,
+        "contributing_info": 64.29,
+        "architecture_section": 50.0,
+        "security_info": 28.57
+      },
+      "top_examples": [
+        {
+          "global_rank": 313,
+          "full_name": "typst/typst",
+          "score": 8.55,
+          "words": 1549
+        },
+        {
+          "global_rank": 562,
+          "full_name": "Yeachan-Heo/oh-my-claudecode",
+          "score": 8.1,
+          "words": 4719
+        },
+        {
+          "global_rank": 515,
+          "full_name": "Donchitos/Claude-Code-Game-Studios",
+          "score": 8.09,
+          "words": 4075
+        },
+        {
+          "global_rank": 508,
+          "full_name": "wshobson/agents",
+          "score": 7.97,
+          "words": 1416
+        },
+        {
+          "global_rank": 567,
+          "full_name": "JCodesMore/ai-website-cloner-template",
+          "score": 7.14,
+          "words": 841
+        }
+      ]
+    },
+    {
+      "category": "game_engine_gamedev",
+      "n": 6,
+      "percent": 0.6,
+      "stars_mean": 54951.0,
+      "stars_median": 45140.0,
+      "words_mean": 1059.2,
+      "words_median": 806.0,
+      "quality_mean": 6.8,
+      "quality_median": 6.88,
+      "dimension_means": {
+        "clarity": 7.74,
+        "structure": 6.36,
+        "first_impression": 7.76,
+        "onboarding": 6.66,
+        "installation": 6.28,
+        "examples": 6.56,
+        "documentation": 7.15,
+        "visual_presentation": 6.83,
+        "technical_depth": 5.01,
+        "maintainability": 6.39,
+        "professionalism": 7.61
+      },
+      "features_pct": {
+        "badges": 100.0,
+        "toc": 0.0,
+        "screenshots": 66.67,
+        "gif": 50.0,
+        "tables": 33.33,
+        "collapsible": 0.0,
+        "install_section": 66.67,
+        "install_command": 50.0,
+        "package_manager_install": 50.0,
+        "quickstart_or_usage": 66.67,
+        "minimal_example": 33.33,
+        "docs_link_or_section": 100.0,
+        "license_info": 83.33,
+        "contributing_info": 83.33,
+        "architecture_section": 33.33,
+        "security_info": 0.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 578,
+          "full_name": "phaserjs/phaser",
+          "score": 7.87,
+          "words": 2754
+        },
+        {
+          "global_rank": 412,
+          "full_name": "pixijs/pixijs",
+          "score": 7.21,
+          "words": 663
+        },
+        {
+          "global_rank": 396,
+          "full_name": "bevyengine/bevy",
+          "score": 7.04,
+          "words": 883
+        },
+        {
+          "global_rank": 998,
+          "full_name": "4ian/GDevelop",
+          "score": 6.71,
+          "words": 729
+        },
+        {
+          "global_rank": 741,
+          "full_name": "raysan5/raylib",
+          "score": 6.39,
+          "words": 939
+        }
+      ]
+    },
+    {
+      "category": "os_kernel",
+      "n": 6,
+      "percent": 0.6,
+      "stars_mean": 73118.0,
+      "stars_median": 34380.0,
+      "words_mean": 747.7,
+      "words_median": 521.0,
+      "quality_mean": 5.5,
+      "quality_median": 5.53,
+      "dimension_means": {
+        "clarity": 8.15,
+        "structure": 6.02,
+        "first_impression": 7.51,
+        "onboarding": 4.69,
+        "installation": 4.47,
+        "examples": 3.97,
+        "documentation": 4.76,
+        "visual_presentation": 3.9,
+        "technical_depth": 3.04,
+        "maintainability": 5.39,
+        "professionalism": 7.36
+      },
+      "features_pct": {
+        "badges": 16.67,
+        "toc": 0.0,
+        "screenshots": 33.33,
+        "gif": 0.0,
+        "tables": 16.67,
+        "collapsible": 0.0,
+        "install_section": 0.0,
+        "install_command": 16.67,
+        "package_manager_install": 16.67,
+        "quickstart_or_usage": 50.0,
+        "minimal_example": 16.67,
+        "docs_link_or_section": 100.0,
+        "license_info": 50.0,
+        "contributing_info": 50.0,
+        "architecture_section": 0.0,
+        "security_info": 33.33
+      },
+      "top_examples": [
+        {
+          "global_rank": 931,
+          "full_name": "coolsnowwolf/lede",
+          "score": 7.43,
+          "words": 2040
+        },
+        {
+          "global_rank": 811,
+          "full_name": "SerenityOS/serenity",
+          "score": 6.16,
+          "words": 920
+        },
+        {
+          "global_rank": 786,
+          "full_name": "microsoft/WSL",
+          "score": 6.09,
+          "words": 503
+        },
+        {
+          "global_rank": 7,
+          "full_name": "torvalds/linux",
+          "score": 4.97,
+          "words": 539
+        },
+        {
+          "global_rank": 901,
+          "full_name": "microsoft/MS-DOS",
+          "score": 4.88,
+          "words": 262
+        }
+      ]
+    },
+    {
+      "category": "scientific_engineering",
+      "n": 4,
+      "percent": 0.4,
+      "stars_mean": 43848.0,
+      "stars_median": 40620.0,
+      "words_mean": 3670,
+      "words_median": 1970.0,
+      "quality_mean": 7.49,
+      "quality_median": 7.54,
+      "dimension_means": {
+        "clarity": 8.73,
+        "structure": 7.69,
+        "first_impression": 7.69,
+        "onboarding": 7.28,
+        "installation": 7.4,
+        "examples": 6.87,
+        "documentation": 7.92,
+        "visual_presentation": 6.64,
+        "technical_depth": 6.54,
+        "maintainability": 6.94,
+        "professionalism": 7.37
+      },
+      "features_pct": {
+        "badges": 100.0,
+        "toc": 50.0,
+        "screenshots": 50.0,
+        "gif": 0.0,
+        "tables": 50.0,
+        "collapsible": 0.0,
+        "install_section": 100.0,
+        "install_command": 50.0,
+        "package_manager_install": 50.0,
+        "quickstart_or_usage": 100.0,
+        "minimal_example": 25.0,
+        "docs_link_or_section": 100.0,
+        "license_info": 75.0,
+        "contributing_info": 100.0,
+        "architecture_section": 50.0,
+        "security_info": 25.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 861,
+          "full_name": "wrong-nebula/sculta",
+          "score": 8.18,
+          "words": 3055
+        },
+        {
+          "global_rank": 492,
+          "full_name": "ManimCommunity/manim",
+          "score": 7.82,
+          "words": 885
+        },
+        {
+          "global_rank": 287,
+          "full_name": "K-Dense-AI/scientific-agent-skills",
+          "score": 7.25,
+          "words": 10207
+        },
+        {
+          "global_rank": 714,
+          "full_name": "FreeCAD/FreeCAD",
+          "score": 6.69,
+          "words": 533
+        }
+      ]
+    },
+    {
+      "category": "embedded_hardware",
+      "n": 2,
+      "percent": 0.2,
+      "stars_mean": 71314.0,
+      "stars_median": 71314.0,
+      "words_mean": 5283.5,
+      "words_median": 5283.5,
+      "quality_mean": 6.5,
+      "quality_median": 6.5,
+      "dimension_means": {
+        "clarity": 8.35,
+        "structure": 7.04,
+        "first_impression": 8.24,
+        "onboarding": 4.75,
+        "installation": 6.59,
+        "examples": 3.71,
+        "documentation": 6.58,
+        "visual_presentation": 5.99,
+        "technical_depth": 6.7,
+        "maintainability": 6.92,
+        "professionalism": 6.46
+      },
+      "features_pct": {
+        "badges": 50.0,
+        "toc": 50.0,
+        "screenshots": 100.0,
+        "gif": 50.0,
+        "tables": 50.0,
+        "collapsible": 50.0,
+        "install_section": 0.0,
+        "install_command": 50.0,
+        "package_manager_install": 50.0,
+        "quickstart_or_usage": 0.0,
+        "minimal_example": 0.0,
+        "docs_link_or_section": 100.0,
+        "license_info": 100.0,
+        "contributing_info": 0.0,
+        "architecture_section": 50.0,
+        "security_info": 50.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 85,
+          "full_name": "ruvnet/RuView",
+          "score": 6.74,
+          "words": 9518
+        },
+        {
+          "global_rank": 780,
+          "full_name": "78/xiaozhi-esp32",
+          "score": 6.25,
+          "words": 1049
+        }
+      ]
+    },
+    {
+      "category": "robotics_automation",
+      "n": 2,
+      "percent": 0.2,
+      "stars_mean": 48328.0,
+      "stars_median": 48328.0,
+      "words_mean": 1053.5,
+      "words_median": 1053.5,
+      "quality_mean": 6.89,
+      "quality_median": 6.89,
+      "dimension_means": {
+        "clarity": 8.79,
+        "structure": 7.13,
+        "first_impression": 9.42,
+        "onboarding": 4.79,
+        "installation": 6.61,
+        "examples": 5.14,
+        "documentation": 6.47,
+        "visual_presentation": 6.34,
+        "technical_depth": 5.49,
+        "maintainability": 7.38,
+        "professionalism": 8.79
+      },
+      "features_pct": {
+        "badges": 100.0,
+        "toc": 50.0,
+        "screenshots": 0.0,
+        "gif": 0.0,
+        "tables": 100.0,
+        "collapsible": 50.0,
+        "install_section": 50.0,
+        "install_command": 50.0,
+        "package_manager_install": 50.0,
+        "quickstart_or_usage": 0.0,
+        "minimal_example": 0.0,
+        "docs_link_or_section": 100.0,
+        "license_info": 100.0,
+        "contributing_info": 100.0,
+        "architecture_section": 0.0,
+        "security_info": 0.0
+      },
+      "top_examples": [
+        {
+          "global_rank": 989,
+          "full_name": "Genesis-Embodied-AI/genesis-world",
+          "score": 7.95,
+          "words": 1312
+        },
+        {
+          "global_rank": 240,
+          "full_name": "commaai/openpilot",
+          "score": 5.83,
+          "words": 795
+        }
+      ]
+    }
+  ],
+  "by_project_type": [
+    {
+      "project_type": "application",
+      "n": 320,
+      "percent": 32.0,
+      "words_mean": 1964.2,
+      "quality_mean": 6.76,
+      "dimension_means": {
+        "clarity": 8.38,
+        "structure": 6.89,
+        "first_impression": 8.12,
+        "onboarding": 5.99,
+        "installation": 6.97,
+        "examples": 5.69,
+        "documentation": 6.17,
+        "visual_presentation": 6.32,
+        "technical_depth": 5.18,
+        "maintainability": 6.52,
+        "professionalism": 7.23
+      },
+      "top_examples": [
+        {
+          "global_rank": 722,
+          "full_name": "vxcontrol/pentagi",
+          "score": 9.04
+        },
+        {
+          "global_rank": 135,
+          "full_name": "career-ops-hq/career-ops",
+          "score": 8.89
+        },
+        {
+          "global_rank": 298,
+          "full_name": "agalwood/Motrix",
+          "score": 8.88
+        }
+      ]
+    },
+    {
+      "project_type": "library_sdk",
+      "n": 211,
+      "percent": 21.1,
+      "words_mean": 1744.1,
+      "quality_mean": 6.75,
+      "dimension_means": {
+        "clarity": 7.83,
+        "structure": 6.67,
+        "first_impression": 7.54,
+        "onboarding": 6.87,
+        "installation": 7.01,
+        "examples": 6.98,
+        "documentation": 6.61,
+        "visual_presentation": 5.01,
+        "technical_depth": 4.8,
+        "maintainability": 6.02,
+        "professionalism": 7.08
+      },
+      "top_examples": [
+        {
+          "global_rank": 726,
+          "full_name": "NandhaKishorM/laya",
+          "score": 9.21
+        },
+        {
+          "global_rank": 497,
+          "full_name": "OpenBMB/VoxCPM",
+          "score": 9.14
+        },
+        {
+          "global_rank": 978,
+          "full_name": "opendataloader-project/opendataloader-pdf",
+          "score": 8.99
+        }
+      ]
+    },
+    {
+      "project_type": "cli_tool",
+      "n": 170,
+      "percent": 17.0,
+      "words_mean": 2382.5,
+      "quality_mean": 7.13,
+      "dimension_means": {
+        "clarity": 8.11,
+        "structure": 7.0,
+        "first_impression": 7.83,
+        "onboarding": 7.17,
+        "installation": 7.47,
+        "examples": 7.29,
+        "documentation": 6.78,
+        "visual_presentation": 6.06,
+        "technical_depth": 5.5,
+        "maintainability": 6.3,
+        "professionalism": 7.47
+      },
+      "top_examples": [
+        {
+          "global_rank": 274,
+          "full_name": "sharkdp/bat",
+          "score": 9.16
+        },
+        {
+          "global_rank": 479,
+          "full_name": "pyenv/pyenv",
+          "score": 8.99
+        },
+        {
+          "global_rank": 944,
+          "full_name": "GoogleChrome/lighthouse",
+          "score": 8.95
+        }
+      ]
+    },
+    {
+      "project_type": "framework",
+      "n": 127,
+      "percent": 12.7,
+      "words_mean": 1249.9,
+      "quality_mean": 6.8,
+      "dimension_means": {
+        "clarity": 7.9,
+        "structure": 6.83,
+        "first_impression": 7.6,
+        "onboarding": 6.87,
+        "installation": 6.78,
+        "examples": 6.65,
+        "documentation": 6.62,
+        "visual_presentation": 5.5,
+        "technical_depth": 4.84,
+        "maintainability": 6.48,
+        "professionalism": 7.39
+      },
+      "top_examples": [
+        {
+          "global_rank": 218,
+          "full_name": "expressjs/express",
+          "score": 9.21
+        },
+        {
+          "global_rank": 272,
+          "full_name": "crewAIInc/crewAI",
+          "score": 8.95
+        },
+        {
+          "global_rank": 847,
+          "full_name": "zeromicro/go-zero",
+          "score": 8.84
+        }
+      ]
+    },
+    {
+      "project_type": "backend_service_api",
+      "n": 58,
+      "percent": 5.8,
+      "words_mean": 3275.2,
+      "quality_mean": 7.14,
+      "dimension_means": {
+        "clarity": 8.2,
+        "structure": 6.93,
+        "first_impression": 7.92,
+        "onboarding": 7.03,
+        "installation": 6.68,
+        "examples": 7.01,
+        "documentation": 7.49,
+        "visual_presentation": 6.34,
+        "technical_depth": 5.92,
+        "maintainability": 6.45,
+        "professionalism": 7.47
+      },
+      "top_examples": [
+        {
+          "global_rank": 886,
+          "full_name": "floci-io/floci",
+          "score": 8.81
+        },
+        {
+          "global_rank": 789,
+          "full_name": "nginx/nginx",
+          "score": 8.76
+        },
+        {
+          "global_rank": 449,
+          "full_name": "juspay/hyperswitch",
+          "score": 8.7
+        }
+      ]
+    },
+    {
+      "project_type": "dev_tool_plugin",
+      "n": 39,
+      "percent": 3.9,
+      "words_mean": 4874,
+      "quality_mean": 7.27,
+      "dimension_means": {
+        "clarity": 8.2,
+        "structure": 7.64,
+        "first_impression": 7.43,
+        "onboarding": 7.07,
+        "installation": 8.02,
+        "examples": 7.35,
+        "documentation": 7.03,
+        "visual_presentation": 5.47,
+        "technical_depth": 6.76,
+        "maintainability": 6.15,
+        "professionalism": 7.09
+      },
+      "top_examples": [
+        {
+          "global_rank": 63,
+          "full_name": "thedotmack/claude-mem",
+          "score": 9.29
+        },
+        {
+          "global_rank": 155,
+          "full_name": "cathrynlavery/diagram-design",
+          "score": 9.0
+        },
+        {
+          "global_rank": 337,
+          "full_name": "romkatv/powerlevel10k",
+          "score": 8.91
+        }
+      ]
+    },
+    {
+      "project_type": "other_technical",
+      "n": 21,
+      "percent": 2.1,
+      "words_mean": 1133.7,
+      "quality_mean": 6.32,
+      "dimension_means": {
+        "clarity": 7.63,
+        "structure": 6.69,
+        "first_impression": 7.38,
+        "onboarding": 5.89,
+        "installation": 6.28,
+        "examples": 5.94,
+        "documentation": 5.71,
+        "visual_presentation": 4.39,
+        "technical_depth": 5.02,
+        "maintainability": 6.16,
+        "professionalism": 7.23
+      },
+      "top_examples": [
+        {
+          "global_rank": 957,
+          "full_name": "shardeum/shardeum",
+          "score": 8.04
+        },
+        {
+          "global_rank": 914,
+          "full_name": "linera-io/linera-protocol",
+          "score": 7.68
+        },
+        {
+          "global_rank": 788,
+          "full_name": "VSCodium/vscodium",
+          "score": 7.53
+        }
+      ]
+    },
+    {
+      "project_type": "infrastructure_devops",
+      "n": 20,
+      "percent": 2.0,
+      "words_mean": 1575.5,
+      "quality_mean": 7.19,
+      "dimension_means": {
+        "clarity": 9.31,
+        "structure": 7.33,
+        "first_impression": 8.6,
+        "onboarding": 6.73,
+        "installation": 6.46,
+        "examples": 6.64,
+        "documentation": 6.73,
+        "visual_presentation": 6.09,
+        "technical_depth": 5.63,
+        "maintainability": 6.48,
+        "professionalism": 7.37
+      },
+      "top_examples": [
+        {
+          "global_rank": 360,
+          "full_name": "sickcodes/Docker-OSX",
+          "score": 8.9
+        },
+        {
+          "global_rank": 241,
+          "full_name": "traefik/traefik",
+          "score": 8.55
+        },
+        {
+          "global_rank": 345,
+          "full_name": "dockur/windows",
+          "score": 8.29
+        }
+      ]
+    },
+    {
+      "project_type": "ai_ml",
+      "n": 16,
+      "percent": 1.6,
+      "words_mean": 1805.6,
+      "quality_mean": 6.7,
+      "dimension_means": {
+        "clarity": 7.88,
+        "structure": 6.78,
+        "first_impression": 7.65,
+        "onboarding": 6.57,
+        "installation": 7.37,
+        "examples": 7.1,
+        "documentation": 6.59,
+        "visual_presentation": 5.48,
+        "technical_depth": 4.7,
+        "maintainability": 5.38,
+        "professionalism": 5.65
+      },
+      "top_examples": [
+        {
+          "global_rank": 633,
+          "full_name": "suno-ai/bark",
+          "score": 8.58
+        },
+        {
+          "global_rank": 669,
+          "full_name": "xinntao/Real-ESRGAN",
+          "score": 7.99
+        },
+        {
+          "global_rank": 90,
+          "full_name": "deepseek-ai/DeepSeek-V3",
+          "score": 7.97
+        }
+      ]
+    },
+    {
+      "project_type": "database_storage",
+      "n": 11,
+      "percent": 1.1,
+      "words_mean": 1432.3,
+      "quality_mean": 7.2,
+      "dimension_means": {
+        "clarity": 8.59,
+        "structure": 7.59,
+        "first_impression": 8.25,
+        "onboarding": 6.46,
+        "installation": 6.51,
+        "examples": 6.21,
+        "documentation": 7.8,
+        "visual_presentation": 5.52,
+        "technical_depth": 6.04,
+        "maintainability": 7.58,
+        "professionalism": 7.92
+      },
+      "top_examples": [
+        {
+          "global_rank": 175,
+          "full_name": "redis/redis",
+          "score": 8.97
+        },
+        {
+          "global_rank": 912,
+          "full_name": "dragonflydb/dragonfly",
+          "score": 7.82
+        },
+        {
+          "global_rank": 363,
+          "full_name": "etcd-io/etcd",
+          "score": 7.69
+        }
+      ]
+    },
+    {
+      "project_type": "os_kernel",
+      "n": 6,
+      "percent": 0.6,
+      "words_mean": 747.7,
+      "quality_mean": 5.5,
+      "dimension_means": {
+        "clarity": 8.15,
+        "structure": 6.02,
+        "first_impression": 7.51,
+        "onboarding": 4.69,
+        "installation": 4.47,
+        "examples": 3.97,
+        "documentation": 4.76,
+        "visual_presentation": 3.9,
+        "technical_depth": 3.04,
+        "maintainability": 5.39,
+        "professionalism": 7.36
+      },
+      "top_examples": [
+        {
+          "global_rank": 931,
+          "full_name": "coolsnowwolf/lede",
+          "score": 7.43
+        },
+        {
+          "global_rank": 811,
+          "full_name": "SerenityOS/serenity",
+          "score": 6.16
+        },
+        {
+          "global_rank": 786,
+          "full_name": "microsoft/WSL",
+          "score": 6.09
+        }
+      ]
+    },
+    {
+      "project_type": "embedded_hardware",
+      "n": 1,
+      "percent": 0.1,
+      "words_mean": 1049,
+      "quality_mean": 6.25,
+      "dimension_means": {
+        "clarity": 8.87,
+        "structure": 6.35,
+        "first_impression": 9.22,
+        "onboarding": 4.6,
+        "installation": 6.17,
+        "examples": 2.71,
+        "documentation": 6.32,
+        "visual_presentation": 4.65,
+        "technical_depth": 5.5,
+        "maintainability": 6.71,
+        "professionalism": 7.13
+      },
+      "top_examples": [
+        {
+          "global_rank": 780,
+          "full_name": "78/xiaozhi-esp32",
+          "score": 6.25
+        }
+      ]
+    }
+  ],
+  "correlations": {
+    "stars": {
+      "pearson": 0.035,
+      "spearman": 0.053
+    },
+    "word_count": {
+      "pearson": 0.341,
+      "spearman": 0.571
+    },
+    "heading_count": {
+      "pearson": 0.4,
+      "spearman": 0.595
+    },
+    "top_section_count": {
+      "pearson": 0.496,
+      "spearman": 0.573
+    },
+    "code_block_count": {
+      "pearson": 0.343,
+      "spearman": 0.701
+    },
+    "badge_count": {
+      "pearson": 0.109,
+      "spearman": 0.273
+    },
+    "content_image_count": {
+      "pearson": 0.115,
+      "spearman": 0.296
+    },
+    "table_count": {
+      "pearson": 0.256,
+      "spearman": 0.4
+    },
+    "external_link_count": {
+      "pearson": 0.199,
+      "spearman": 0.399
+    },
+    "docs_link_count": {
+      "pearson": 0.172,
+      "spearman": 0.33
+    },
+    "intro_words": {
+      "pearson": 0.09,
+      "spearman": 0.219
+    }
+  },
+  "element_quality_associations": {
+    "has_install_section": {
+      "with_n": 560,
+      "without_n": 440,
+      "with_mean": 7.33,
+      "without_mean": 6.27,
+      "difference": 1.06
+    },
+    "has_install_command": {
+      "with_n": 705,
+      "without_n": 295,
+      "with_mean": 7.43,
+      "without_mean": 5.51,
+      "difference": 1.91
+    },
+    "has_package_manager_install": {
+      "with_n": 653,
+      "without_n": 347,
+      "with_mean": 7.49,
+      "without_mean": 5.68,
+      "difference": 1.81
+    },
+    "has_quickstart_section": {
+      "with_n": 434,
+      "without_n": 566,
+      "with_mean": 7.53,
+      "without_mean": 6.35,
+      "difference": 1.18
+    },
+    "has_usage_section": {
+      "with_n": 263,
+      "without_n": 737,
+      "with_mean": 7.49,
+      "without_mean": 6.64,
+      "difference": 0.86
+    },
+    "has_minimal_example": {
+      "with_n": 332,
+      "without_n": 668,
+      "with_mean": 7.83,
+      "without_mean": 6.38,
+      "difference": 1.44
+    },
+    "has_toc": {
+      "with_n": 232,
+      "without_n": 768,
+      "with_mean": 7.74,
+      "without_mean": 6.6,
+      "difference": 1.14
+    },
+    "has_screenshots": {
+      "with_n": 461,
+      "without_n": 539,
+      "with_mean": 7.29,
+      "without_mean": 6.49,
+      "difference": 0.8
+    },
+    "has_gif": {
+      "with_n": 140,
+      "without_n": 860,
+      "with_mean": 7.36,
+      "without_mean": 6.78,
+      "difference": 0.59
+    },
+    "has_tables": {
+      "with_n": 445,
+      "without_n": 555,
+      "with_mean": 7.39,
+      "without_mean": 6.44,
+      "difference": 0.95
+    },
+    "has_collapsible": {
+      "with_n": 202,
+      "without_n": 798,
+      "with_mean": 7.57,
+      "without_mean": 6.68,
+      "difference": 0.89
+    },
+    "has_external_docs": {
+      "with_n": 898,
+      "without_n": 102,
+      "with_mean": 7.05,
+      "without_mean": 5.22,
+      "difference": 1.82
+    },
+    "has_license_info": {
+      "with_n": 719,
+      "without_n": 281,
+      "with_mean": 7.05,
+      "without_mean": 6.37,
+      "difference": 0.68
+    },
+    "has_contributing_info": {
+      "with_n": 719,
+      "without_n": 281,
+      "with_mean": 7.06,
+      "without_mean": 6.34,
+      "difference": 0.72
+    },
+    "has_architecture_section": {
+      "with_n": 191,
+      "without_n": 809,
+      "with_mean": 7.72,
+      "without_mean": 6.66,
+      "difference": 1.06
+    },
+    "has_security_info": {
+      "with_n": 240,
+      "without_n": 760,
+      "with_mean": 7.22,
+      "without_mean": 6.75,
+      "difference": 0.48
+    },
+    "has_demo": {
+      "with_n": 610,
+      "without_n": 390,
+      "with_mean": 7.25,
+      "without_mean": 6.26,
+      "difference": 0.99
+    },
+    "has_badges": {
+      "with_n": 801,
+      "without_n": 199,
+      "with_mean": 7.08,
+      "without_mean": 5.98,
+      "difference": 1.1
+    }
+  },
+  "length_bucket_quality": [
+    {
+      "bucket": "<100",
+      "n": 15,
+      "quality_mean": 2.12,
+      "quality_median": 1.54
+    },
+    {
+      "bucket": "100-399",
+      "n": 146,
+      "quality_mean": 5.59,
+      "quality_median": 5.4
+    },
+    {
+      "bucket": "400-999",
+      "n": 305,
+      "quality_mean": 6.72,
+      "quality_median": 6.83
+    },
+    {
+      "bucket": "1,000-2,499",
+      "n": 304,
+      "quality_mean": 7.24,
+      "quality_median": 7.37
+    },
+    {
+      "bucket": "2,500-4,999",
+      "n": 145,
+      "quality_mean": 7.63,
+      "quality_median": 7.75
+    },
+    {
+      "bucket": "5,000+",
+      "n": 85,
+      "quality_mean": 7.73,
+      "quality_median": 7.96
+    }
+  ],
+  "badge_bucket_quality": [
+    {
+      "bucket": "0",
+      "n": 199,
+      "quality_mean": 5.98
+    },
+    {
+      "bucket": "1-5",
+      "n": 426,
+      "quality_mean": 6.96
+    },
+    {
+      "bucket": "6-15",
+      "n": 308,
+      "quality_mean": 7.19
+    },
+    {
+      "bucket": "16+",
+      "n": 67,
+      "quality_mean": 7.35
+    }
+  ],
+  "high_vs_low_quality": {
+    "definition": "high = top 200 READMEs by automated overall score; low = bottom 200",
+    "n_each": 200,
+    "feature_prevalence_differences": [
+      {
+        "feature": "has_package_manager_install",
+        "high_quality_pct": 98.5,
+        "low_quality_pct": 13.0,
+        "difference_pp": 85.5
+      },
+      {
+        "feature": "has_install_command",
+        "high_quality_pct": 100.0,
+        "low_quality_pct": 18.0,
+        "difference_pp": 82.0
+      },
+      {
+        "feature": "has_cli_code",
+        "high_quality_pct": 96.0,
+        "low_quality_pct": 15.5,
+        "difference_pp": 80.5
+      },
+      {
+        "feature": "has_minimal_example",
+        "high_quality_pct": 75.0,
+        "low_quality_pct": 2.5,
+        "difference_pp": 72.5
+      },
+      {
+        "feature": "has_quickstart_section",
+        "high_quality_pct": 77.0,
+        "low_quality_pct": 13.0,
+        "difference_pp": 64.0
+      },
+      {
+        "feature": "has_api_code",
+        "high_quality_pct": 72.5,
+        "low_quality_pct": 8.5,
+        "difference_pp": 64.0
+      },
+      {
+        "feature": "has_getting_started",
+        "high_quality_pct": 75.5,
+        "low_quality_pct": 13.0,
+        "difference_pp": 62.5
+      },
+      {
+        "feature": "has_install_section",
+        "high_quality_pct": 78.5,
+        "low_quality_pct": 22.0,
+        "difference_pp": 56.5
+      },
+      {
+        "feature": "has_tables",
+        "high_quality_pct": 70.5,
+        "low_quality_pct": 17.5,
+        "difference_pp": 53.0
+      },
+      {
+        "feature": "has_demo",
+        "high_quality_pct": 84.5,
+        "low_quality_pct": 34.0,
+        "difference_pp": 50.5
+      },
+      {
+        "feature": "has_architecture_diagram",
+        "high_quality_pct": 54.5,
+        "low_quality_pct": 5.5,
+        "difference_pp": 49.0
+      },
+      {
+        "feature": "has_configuration_section",
+        "high_quality_pct": 53.0,
+        "low_quality_pct": 4.0,
+        "difference_pp": 49.0
+      },
+      {
+        "feature": "has_toc",
+        "high_quality_pct": 52.5,
+        "low_quality_pct": 4.0,
+        "difference_pp": 48.5
+      },
+      {
+        "feature": "has_prerequisites_info",
+        "high_quality_pct": 73.0,
+        "low_quality_pct": 25.0,
+        "difference_pp": 48.0
+      },
+      {
+        "feature": "has_deployment_section",
+        "high_quality_pct": 53.0,
+        "low_quality_pct": 6.5,
+        "difference_pp": 46.5
+      },
+      {
+        "feature": "has_screenshots",
+        "high_quality_pct": 71.0,
+        "low_quality_pct": 25.5,
+        "difference_pp": 45.5
+      },
+      {
+        "feature": "has_emoji",
+        "high_quality_pct": 72.0,
+        "low_quality_pct": 28.0,
+        "difference_pp": 44.0
+      },
+      {
+        "feature": "has_architecture_section",
+        "high_quality_pct": 45.5,
+        "low_quality_pct": 3.0,
+        "difference_pp": 42.5
+      },
+      {
+        "feature": "has_git_clone",
+        "high_quality_pct": 49.5,
+        "low_quality_pct": 8.5,
+        "difference_pp": 41.0
+      },
+      {
+        "feature": "has_docker_install",
+        "high_quality_pct": 41.0,
+        "low_quality_pct": 0.5,
+        "difference_pp": 40.5
+      },
+      {
+        "feature": "has_collapsible",
+        "high_quality_pct": 39.0,
+        "low_quality_pct": 3.5,
+        "difference_pp": 35.5
+      },
+      {
+        "feature": "has_centered_header",
+        "high_quality_pct": 74.5,
+        "low_quality_pct": 39.0,
+        "difference_pp": 35.5
+      },
+      {
+        "feature": "has_changelog_info",
+        "high_quality_pct": 74.5,
+        "low_quality_pct": 40.0,
+        "difference_pp": 34.5
+      },
+      {
+        "feature": "has_features_section",
+        "high_quality_pct": 53.5,
+        "low_quality_pct": 19.0,
+        "difference_pp": 34.5
+      },
+      {
+        "feature": "has_cli_section",
+        "high_quality_pct": 40.0,
+        "low_quality_pct": 5.5,
+        "difference_pp": 34.5
+      },
+      {
+        "feature": "has_source_build",
+        "high_quality_pct": 37.5,
+        "low_quality_pct": 4.0,
+        "difference_pp": 33.5
+      },
+      {
+        "feature": "has_usage_section",
+        "high_quality_pct": 44.5,
+        "low_quality_pct": 12.0,
+        "difference_pp": 32.5
+      },
+      {
+        "feature": "has_badges",
+        "high_quality_pct": 92.5,
+        "low_quality_pct": 61.0,
+        "difference_pp": 31.5
+      },
+      {
+        "feature": "has_html",
+        "high_quality_pct": 97.0,
+        "low_quality_pct": 70.0,
+        "difference_pp": 27.0
+      },
+      {
+        "feature": "has_license_info",
+        "high_quality_pct": 84.0,
+        "low_quality_pct": 57.0,
+        "difference_pp": 27.0
+      },
+      {
+        "feature": "has_external_docs",
+        "high_quality_pct": 97.0,
+        "low_quality_pct": 70.0,
+        "difference_pp": 27.0
+      },
+      {
+        "feature": "has_prerequisites_section",
+        "high_quality_pct": 32.0,
+        "low_quality_pct": 5.0,
+        "difference_pp": 27.0
+      },
+      {
+        "feature": "has_contributing_info",
+        "high_quality_pct": 82.0,
+        "low_quality_pct": 55.5,
+        "difference_pp": 26.5
+      },
+      {
+        "feature": "has_about_section",
+        "high_quality_pct": 50.5,
+        "low_quality_pct": 24.5,
+        "difference_pp": 26.0
+      },
+      {
+        "feature": "has_logo_or_banner",
+        "high_quality_pct": 91.0,
+        "low_quality_pct": 65.5,
+        "difference_pp": 25.5
+      },
+      {
+        "feature": "has_install_script",
+        "high_quality_pct": 26.0,
+        "low_quality_pct": 1.5,
+        "difference_pp": 24.5
+      },
+      {
+        "feature": "has_license_section",
+        "high_quality_pct": 64.0,
+        "low_quality_pct": 40.0,
+        "difference_pp": 24.0
+      },
+      {
+        "feature": "has_development_section",
+        "high_quality_pct": 41.0,
+        "low_quality_pct": 17.5,
+        "difference_pp": 23.5
+      },
+      {
+        "feature": "has_contributing_section",
+        "high_quality_pct": 70.0,
+        "low_quality_pct": 47.0,
+        "difference_pp": 23.0
+      },
+      {
+        "feature": "has_performance_section",
+        "high_quality_pct": 24.5,
+        "low_quality_pct": 2.0,
+        "difference_pp": 22.5
+      },
+      {
+        "feature": "has_models_data_section",
+        "high_quality_pct": 33.5,
+        "low_quality_pct": 11.0,
+        "difference_pp": 22.5
+      },
+      {
+        "feature": "has_plugins_section",
+        "high_quality_pct": 28.5,
+        "low_quality_pct": 6.0,
+        "difference_pp": 22.5
+      },
+      {
+        "feature": "has_star_history",
+        "high_quality_pct": 23.5,
+        "low_quality_pct": 2.0,
+        "difference_pp": 21.5
+      },
+      {
+        "feature": "has_community_section",
+        "high_quality_pct": 38.0,
+        "low_quality_pct": 17.0,
+        "difference_pp": 21.0
+      },
+      {
+        "feature": "has_architecture_image",
+        "high_quality_pct": 24.5,
+        "low_quality_pct": 4.0,
+        "difference_pp": 20.5
+      },
+      {
+        "feature": "has_api_section",
+        "high_quality_pct": 24.0,
+        "low_quality_pct": 4.5,
+        "difference_pp": 19.5
+      },
+      {
+        "feature": "has_changelog_section",
+        "high_quality_pct": 36.5,
+        "low_quality_pct": 18.0,
+        "difference_pp": 18.5
+      },
+      {
+        "feature": "toc_heading",
+        "high_quality_pct": 19.5,
+        "low_quality_pct": 1.5,
+        "difference_pp": 18.0
+      },
+      {
+        "feature": "has_gif",
+        "high_quality_pct": 23.0,
+        "low_quality_pct": 5.0,
+        "difference_pp": 18.0
+      },
+      {
+        "feature": "has_video",
+        "high_quality_pct": 27.0,
+        "low_quality_pct": 9.5,
+        "difference_pp": 17.5
+      },
+      {
+        "feature": "has_security_info",
+        "high_quality_pct": 31.5,
+        "low_quality_pct": 14.0,
+        "difference_pp": 17.5
+      },
+      {
+        "feature": "has_testing_section",
+        "high_quality_pct": 21.0,
+        "low_quality_pct": 4.0,
+        "difference_pp": 17.0
+      },
+      {
+        "feature": "has_troubleshooting_section",
+        "high_quality_pct": 24.0,
+        "low_quality_pct": 8.0,
+        "difference_pp": 16.0
+      },
+      {
+        "feature": "has_faq_section",
+        "high_quality_pct": 20.0,
+        "low_quality_pct": 7.0,
+        "difference_pp": 13.0
+      },
+      {
+        "feature": "likely_english",
+        "high_quality_pct": 95.0,
+        "low_quality_pct": 83.5,
+        "difference_pp": 11.5
+      },
+      {
+        "feature": "has_docs_section",
+        "high_quality_pct": 43.5,
+        "low_quality_pct": 33.0,
+        "difference_pp": 10.5
+      },
+      {
+        "feature": "has_support_section",
+        "high_quality_pct": 19.0,
+        "low_quality_pct": 10.0,
+        "difference_pp": 9.0
+      },
+      {
+        "feature": "has_header_badge_wall",
+        "high_quality_pct": 17.0,
+        "low_quality_pct": 9.0,
+        "difference_pp": 8.0
+      },
+      {
+        "feature": "has_citation_info",
+        "high_quality_pct": 12.5,
+        "low_quality_pct": 5.0,
+        "difference_pp": 7.5
+      },
+      {
+        "feature": "has_security_section",
+        "high_quality_pct": 15.0,
+        "low_quality_pct": 8.0,
+        "difference_pp": 7.0
+      },
+      {
+        "feature": "has_roadmap_section",
+        "high_quality_pct": 10.0,
+        "low_quality_pct": 3.5,
+        "difference_pp": 6.5
+      },
+      {
+        "feature": "has_h1",
+        "high_quality_pct": 66.5,
+        "low_quality_pct": 63.0,
+        "difference_pp": 3.5
+      },
+      {
+        "feature": "has_project_title",
+        "high_quality_pct": 100.0,
+        "low_quality_pct": 97.0,
+        "difference_pp": 3.0
+      },
+      {
+        "feature": "has_code_of_conduct",
+        "high_quality_pct": 9.5,
+        "low_quality_pct": 8.0,
+        "difference_pp": 1.5
+      },
+      {
+        "feature": "has_screenshots_section",
+        "high_quality_pct": 8.5,
+        "low_quality_pct": 7.0,
+        "difference_pp": 1.5
+      },
+      {
+        "feature": "starts_with_h1",
+        "high_quality_pct": 62.5,
+        "low_quality_pct": 62.5,
+        "difference_pp": 0.0
+      }
+    ],
+    "section_prevalence_differences": [
+      {
+        "section": "quickstart",
+        "high_quality_pct": 77.0,
+        "low_quality_pct": 13.0,
+        "difference_pp": 64.0
+      },
+      {
+        "section": "installation",
+        "high_quality_pct": 78.5,
+        "low_quality_pct": 22.0,
+        "difference_pp": 56.5
+      },
+      {
+        "section": "configuration",
+        "high_quality_pct": 53.0,
+        "low_quality_pct": 4.0,
+        "difference_pp": 49.0
+      },
+      {
+        "section": "deployment",
+        "high_quality_pct": 53.0,
+        "low_quality_pct": 6.5,
+        "difference_pp": 46.5
+      },
+      {
+        "section": "architecture",
+        "high_quality_pct": 45.5,
+        "low_quality_pct": 3.0,
+        "difference_pp": 42.5
+      },
+      {
+        "section": "cli",
+        "high_quality_pct": 40.0,
+        "low_quality_pct": 5.5,
+        "difference_pp": 34.5
+      },
+      {
+        "section": "features",
+        "high_quality_pct": 53.5,
+        "low_quality_pct": 19.0,
+        "difference_pp": 34.5
+      },
+      {
+        "section": "usage",
+        "high_quality_pct": 44.5,
+        "low_quality_pct": 12.0,
+        "difference_pp": 32.5
+      },
+      {
+        "section": "examples",
+        "high_quality_pct": 38.5,
+        "low_quality_pct": 9.0,
+        "difference_pp": 29.5
+      },
+      {
+        "section": "prerequisites",
+        "high_quality_pct": 32.0,
+        "low_quality_pct": 5.0,
+        "difference_pp": 27.0
+      },
+      {
+        "section": "about",
+        "high_quality_pct": 50.5,
+        "low_quality_pct": 24.5,
+        "difference_pp": 26.0
+      },
+      {
+        "section": "acknowledgements",
+        "high_quality_pct": 42.0,
+        "low_quality_pct": 17.0,
+        "difference_pp": 25.0
+      },
+      {
+        "section": "license",
+        "high_quality_pct": 64.0,
+        "low_quality_pct": 40.0,
+        "difference_pp": 24.0
+      },
+      {
+        "section": "development",
+        "high_quality_pct": 41.0,
+        "low_quality_pct": 17.5,
+        "difference_pp": 23.5
+      },
+      {
+        "section": "contributing",
+        "high_quality_pct": 70.0,
+        "low_quality_pct": 47.0,
+        "difference_pp": 23.0
+      },
+      {
+        "section": "models_data",
+        "high_quality_pct": 33.5,
+        "low_quality_pct": 11.0,
+        "difference_pp": 22.5
+      },
+      {
+        "section": "performance",
+        "high_quality_pct": 24.5,
+        "low_quality_pct": 2.0,
+        "difference_pp": 22.5
+      },
+      {
+        "section": "plugins",
+        "high_quality_pct": 28.5,
+        "low_quality_pct": 6.0,
+        "difference_pp": 22.5
+      },
+      {
+        "section": "community",
+        "high_quality_pct": 38.0,
+        "low_quality_pct": 17.0,
+        "difference_pp": 21.0
+      },
+      {
+        "section": "api",
+        "high_quality_pct": 24.0,
+        "low_quality_pct": 4.5,
+        "difference_pp": 19.5
+      },
+      {
+        "section": "changelog",
+        "high_quality_pct": 36.5,
+        "low_quality_pct": 18.0,
+        "difference_pp": 18.5
+      },
+      {
+        "section": "toc",
+        "high_quality_pct": 19.5,
+        "low_quality_pct": 1.5,
+        "difference_pp": 18.0
+      },
+      {
+        "section": "testing",
+        "high_quality_pct": 21.0,
+        "low_quality_pct": 4.0,
+        "difference_pp": 17.0
+      },
+      {
+        "section": "troubleshooting",
+        "high_quality_pct": 24.0,
+        "low_quality_pct": 8.0,
+        "difference_pp": 16.0
+      },
+      {
+        "section": "faq",
+        "high_quality_pct": 20.0,
+        "low_quality_pct": 7.0,
+        "difference_pp": 13.0
+      },
+      {
+        "section": "star_history",
+        "high_quality_pct": 13.5,
+        "low_quality_pct": 1.5,
+        "difference_pp": 12.0
+      },
+      {
+        "section": "documentation",
+        "high_quality_pct": 43.5,
+        "low_quality_pct": 33.0,
+        "difference_pp": 10.5
+      },
+      {
+        "section": "support",
+        "high_quality_pct": 19.0,
+        "low_quality_pct": 10.0,
+        "difference_pp": 9.0
+      },
+      {
+        "section": "security",
+        "high_quality_pct": 15.0,
+        "low_quality_pct": 8.0,
+        "difference_pp": 7.0
+      },
+      {
+        "section": "roadmap",
+        "high_quality_pct": 10.0,
+        "low_quality_pct": 3.5,
+        "difference_pp": 6.5
+      },
+      {
+        "section": "citation",
+        "high_quality_pct": 9.0,
+        "low_quality_pct": 3.5,
+        "difference_pp": 5.5
+      },
+      {
+        "section": "sponsors",
+        "high_quality_pct": 20.0,
+        "low_quality_pct": 16.5,
+        "difference_pp": 3.5
+      },
+      {
+        "section": "screenshots",
+        "high_quality_pct": 8.5,
+        "low_quality_pct": 7.0,
+        "difference_pp": 1.5
+      }
+    ]
+  },
+  "section_quality_associations": [
+    {
+      "section": "configuration",
+      "with_n": 201,
+      "with_mean": 7.84,
+      "without_mean": 6.62,
+      "difference": 1.22
+    },
+    {
+      "section": "quickstart",
+      "with_n": 434,
+      "with_mean": 7.53,
+      "without_mean": 6.35,
+      "difference": 1.18
+    },
+    {
+      "section": "architecture",
+      "with_n": 191,
+      "with_mean": 7.72,
+      "without_mean": 6.66,
+      "difference": 1.06
+    },
+    {
+      "section": "installation",
+      "with_n": 560,
+      "with_mean": 7.33,
+      "without_mean": 6.27,
+      "difference": 1.06
+    },
+    {
+      "section": "deployment",
+      "with_n": 276,
+      "with_mean": 7.61,
+      "without_mean": 6.58,
+      "difference": 1.03
+    },
+    {
+      "section": "cli",
+      "with_n": 192,
+      "with_mean": 7.65,
+      "without_mean": 6.67,
+      "difference": 0.98
+    },
+    {
+      "section": "performance",
+      "with_n": 105,
+      "with_mean": 7.73,
+      "without_mean": 6.76,
+      "difference": 0.97
+    },
+    {
+      "section": "toc",
+      "with_n": 94,
+      "with_mean": 7.67,
+      "without_mean": 6.78,
+      "difference": 0.89
+    },
+    {
+      "section": "usage",
+      "with_n": 263,
+      "with_mean": 7.49,
+      "without_mean": 6.64,
+      "difference": 0.86
+    },
+    {
+      "section": "examples",
+      "with_n": 230,
+      "with_mean": 7.49,
+      "without_mean": 6.67,
+      "difference": 0.81
+    },
+    {
+      "section": "testing",
+      "with_n": 121,
+      "with_mean": 7.54,
+      "without_mean": 6.77,
+      "difference": 0.78
+    },
+    {
+      "section": "api",
+      "with_n": 131,
+      "with_mean": 7.53,
+      "without_mean": 6.76,
+      "difference": 0.77
+    },
+    {
+      "section": "plugins",
+      "with_n": 180,
+      "with_mean": 7.49,
+      "without_mean": 6.72,
+      "difference": 0.77
+    },
+    {
+      "section": "prerequisites",
+      "with_n": 173,
+      "with_mean": 7.49,
+      "without_mean": 6.73,
+      "difference": 0.76
+    },
+    {
+      "section": "features",
+      "with_n": 370,
+      "with_mean": 7.28,
+      "without_mean": 6.62,
+      "difference": 0.66
+    },
+    {
+      "section": "star_history",
+      "with_n": 79,
+      "with_mean": 7.46,
+      "without_mean": 6.81,
+      "difference": 0.65
+    },
+    {
+      "section": "troubleshooting",
+      "with_n": 162,
+      "with_mean": 7.36,
+      "without_mean": 6.77,
+      "difference": 0.59
+    },
+    {
+      "section": "faq",
+      "with_n": 117,
+      "with_mean": 7.36,
+      "without_mean": 6.79,
+      "difference": 0.57
+    },
+    {
+      "section": "models_data",
+      "with_n": 198,
+      "with_mean": 7.31,
+      "without_mean": 6.75,
+      "difference": 0.57
+    },
+    {
+      "section": "contributing",
+      "with_n": 594,
+      "with_mean": 7.08,
+      "without_mean": 6.53,
+      "difference": 0.55
+    },
+    {
+      "section": "license",
+      "with_n": 542,
+      "with_mean": 7.1,
+      "without_mean": 6.58,
+      "difference": 0.53
+    },
+    {
+      "section": "about",
+      "with_n": 368,
+      "with_mean": 7.18,
+      "without_mean": 6.67,
+      "difference": 0.51
+    },
+    {
+      "section": "development",
+      "with_n": 324,
+      "with_mean": 7.2,
+      "without_mean": 6.7,
+      "difference": 0.51
+    },
+    {
+      "section": "community",
+      "with_n": 281,
+      "with_mean": 7.22,
+      "without_mean": 6.72,
+      "difference": 0.5
+    },
+    {
+      "section": "acknowledgements",
+      "with_n": 302,
+      "with_mean": 7.2,
+      "without_mean": 6.71,
+      "difference": 0.49
+    },
+    {
+      "section": "changelog",
+      "with_n": 252,
+      "with_mean": 7.21,
+      "without_mean": 6.74,
+      "difference": 0.47
+    },
+    {
+      "section": "citation",
+      "with_n": 65,
+      "with_mean": 7.27,
+      "without_mean": 6.83,
+      "difference": 0.44
+    },
+    {
+      "section": "roadmap",
+      "with_n": 66,
+      "with_mean": 7.27,
+      "without_mean": 6.83,
+      "difference": 0.44
+    },
+    {
+      "section": "security",
+      "with_n": 122,
+      "with_mean": 7.19,
+      "without_mean": 6.81,
+      "difference": 0.38
+    },
+    {
+      "section": "support",
+      "with_n": 152,
+      "with_mean": 7.12,
+      "without_mean": 6.81,
+      "difference": 0.31
+    },
+    {
+      "section": "documentation",
+      "with_n": 413,
+      "with_mean": 7.03,
+      "without_mean": 6.74,
+      "difference": 0.29
+    },
+    {
+      "section": "sponsors",
+      "with_n": 190,
+      "with_mean": 6.99,
+      "without_mean": 6.83,
+      "difference": 0.16
+    },
+    {
+      "section": "screenshots",
+      "with_n": 82,
+      "with_mean": 6.95,
+      "without_mean": 6.85,
+      "difference": 0.1
+    }
+  ],
+  "primary_language_distribution": [
+    {
+      "language": "Python",
+      "count": 237,
+      "percent": 23.7
+    },
+    {
+      "language": "TypeScript",
+      "count": 221,
+      "percent": 22.1
+    },
+    {
+      "language": "JavaScript",
+      "count": 101,
+      "percent": 10.1
+    },
+    {
+      "language": "Go",
+      "count": 98,
+      "percent": 9.8
+    },
+    {
+      "language": "Rust",
+      "count": 92,
+      "percent": 9.2
+    },
+    {
+      "language": "C++",
+      "count": 52,
+      "percent": 5.2
+    },
+    {
+      "language": "Java",
+      "count": 35,
+      "percent": 3.5
+    },
+    {
+      "language": "C",
+      "count": 27,
+      "percent": 2.7
+    },
+    {
+      "language": "Shell",
+      "count": 17,
+      "percent": 1.7
+    },
+    {
+      "language": "C#",
+      "count": 14,
+      "percent": 1.4
+    },
+    {
+      "language": "Kotlin",
+      "count": 13,
+      "percent": 1.3
+    },
+    {
+      "language": "Swift",
+      "count": 12,
+      "percent": 1.2
+    },
+    {
+      "language": "Ruby",
+      "count": 11,
+      "percent": 1.1
+    },
+    {
+      "language": "Dart",
+      "count": 8,
+      "percent": 0.8
+    },
+    {
+      "language": "Jupyter Notebook",
+      "count": 6,
+      "percent": 0.6
+    },
+    {
+      "language": "PHP",
+      "count": 6,
+      "percent": 0.6
+    },
+    {
+      "language": "Vue",
+      "count": 5,
+      "percent": 0.5
+    },
+    {
+      "language": "CSS",
+      "count": 5,
+      "percent": 0.5
+    },
+    {
+      "language": "HTML",
+      "count": 5,
+      "percent": 0.5
+    },
+    {
+      "language": "Vim Script",
+      "count": 3,
+      "percent": 0.3
+    },
+    {
+      "language": "PowerShell",
+      "count": 3,
+      "percent": 0.3
+    },
+    {
+      "language": "Zig",
+      "count": 3,
+      "percent": 0.3
+    },
+    {
+      "language": "Clojure",
+      "count": 3,
+      "percent": 0.3
+    },
+    {
+      "language": "Svelte",
+      "count": 2,
+      "percent": 0.2
+    },
+    {
+      "language": "Scala",
+      "count": 2,
+      "percent": 0.2
+    },
+    {
+      "language": "Haskell",
+      "count": 2,
+      "percent": 0.2
+    },
+    {
+      "language": "Lua",
+      "count": 2,
+      "percent": 0.2
+    },
+    {
+      "language": "Batchfile",
+      "count": 1,
+      "percent": 0.1
+    },
+    {
+      "language": "MDX",
+      "count": 1,
+      "percent": 0.1
+    },
+    {
+      "language": "Blade",
+      "count": 1,
+      "percent": 0.1
+    }
+  ],
+  "additional_languages": [
+    {
+      "language": "TypeScript",
+      "bytes": 7695704830,
+      "repo_count": 483,
+      "repo_percent": 48.3
+    },
+    {
+      "language": "Python",
+      "bytes": 4193939978,
+      "repo_count": 576,
+      "repo_percent": 57.6
+    },
+    {
+      "language": "C",
+      "bytes": 2621485385,
+      "repo_count": 242,
+      "repo_percent": 24.2
+    },
+    {
+      "language": "Rust",
+      "bytes": 2492544380,
+      "repo_count": 200,
+      "repo_percent": 20.0
+    },
+    {
+      "language": "C++",
+      "bytes": 2142162923,
+      "repo_count": 202,
+      "repo_percent": 20.2
+    },
+    {
+      "language": "Go",
+      "bytes": 1700917777,
+      "repo_count": 179,
+      "repo_percent": 17.9
+    },
+    {
+      "language": "Java",
+      "bytes": 1391216635,
+      "repo_count": 130,
+      "repo_percent": 13.0
+    },
+    {
+      "language": "JavaScript",
+      "bytes": 1358923963,
+      "repo_count": 666,
+      "repo_percent": 66.6
+    },
+    {
+      "language": "LLVM",
+      "bytes": 848795697,
+      "repo_count": 7,
+      "repo_percent": 0.7
+    },
+    {
+      "language": "HTML",
+      "bytes": 288567388,
+      "repo_count": 586,
+      "repo_percent": 58.6
+    },
+    {
+      "language": "Assembly",
+      "bytes": 271809772,
+      "repo_count": 52,
+      "repo_percent": 5.2
+    },
+    {
+      "language": "C#",
+      "bytes": 257944857,
+      "repo_count": 57,
+      "repo_percent": 5.7
+    },
+    {
+      "language": "PHP",
+      "bytes": 246304485,
+      "repo_count": 37,
+      "repo_percent": 3.7
+    },
+    {
+      "language": "Dart",
+      "bytes": 218002911,
+      "repo_count": 18,
+      "repo_percent": 1.8
+    },
+    {
+      "language": "Swift",
+      "bytes": 213190292,
+      "repo_count": 123,
+      "repo_percent": 12.3
+    },
+    {
+      "language": "Kotlin",
+      "bytes": 184450838,
+      "repo_count": 75,
+      "repo_percent": 7.5
+    },
+    {
+      "language": "Ruby",
+      "bytes": 182241210,
+      "repo_count": 112,
+      "repo_percent": 11.2
+    },
+    {
+      "language": "MDX",
+      "bytes": 166140772,
+      "repo_count": 88,
+      "repo_percent": 8.8
+    },
+    {
+      "language": "Shell",
+      "bytes": 164932163,
+      "repo_count": 775,
+      "repo_percent": 77.5
+    },
+    {
+      "language": "Jupyter Notebook",
+      "bytes": 129654602,
+      "repo_count": 61,
+      "repo_percent": 6.1
+    },
+    {
+      "language": "Scala",
+      "bytes": 123944582,
+      "repo_count": 10,
+      "repo_percent": 1.0
+    },
+    {
+      "language": "Vue",
+      "bytes": 111704362,
+      "repo_count": 82,
+      "repo_percent": 8.2
+    },
+    {
+      "language": "Clojure",
+      "bytes": 108686592,
+      "repo_count": 10,
+      "repo_percent": 1.0
+    },
+    {
+      "language": "Zig",
+      "bytes": 94322050,
+      "repo_count": 10,
+      "repo_percent": 1.0
+    },
+    {
+      "language": "V",
+      "bytes": 89044115,
+      "repo_count": 1,
+      "repo_percent": 0.1
+    }
+  ],
+  "common_gaps": {
+    "stub_or_pointer_readme": {
+      "count": 11,
+      "percent": 1.1
+    },
+    "no_code_blocks": {
+      "count": 218,
+      "percent": 21.8
+    },
+    "no_install_command": {
+      "count": 295,
+      "percent": 29.5
+    },
+    "no_install_section": {
+      "count": 440,
+      "percent": 44.0
+    },
+    "no_quickstart_or_usage": {
+      "count": 402,
+      "percent": 40.2
+    },
+    "no_license_info": {
+      "count": 281,
+      "percent": 28.1
+    },
+    "no_external_docs_or_section": {
+      "count": 102,
+      "percent": 10.2
+    },
+    "header_badge_wall_ge8": {
+      "count": 144,
+      "percent": 14.4
+    },
+    "no_content_images": {
+      "count": 249,
+      "percent": 24.9
+    },
+    "no_toc_among_1000plus_word_docs": {
+      "count": 328,
+      "percent": 61.42
+    }
+  },
+  "scope": "top 1,000 qualifying repositories"
+}

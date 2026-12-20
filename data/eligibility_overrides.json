@@ -1,0 +1,338 @@
+[
+  {
+    "full_name": "FortAwesome/Font-Awesome",
+    "candidate_rank": 267,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "Font Awesome: icon/font/SVG asset library; repository is primarily an icon asset collection with packaging toolkit."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Font Awesome v7 icon library and toolkit: npm/Composer packages, JavaScript/TypeScript tooling (js-packages), CSS/SCSS and SVG assets (override: substantive JS/CSS library, not merely assets)."
+    }
+  },
+  {
+    "full_name": "virattt/ai-hedge-fund",
+    "candidate_rank": 363,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "educational_content",
+      "confidence": "medium",
+      "evidence": "ai-hedge-fund: stated proof-of-concept 'for educational purposes only', meant solely for learning."
+    },
+    "final": {
+      "decision": "include",
+      "category": "ai_ml",
+      "project_type": "application",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Installable AI hedge-fund simulation app (pipx/pip package aihf, interactive app, 130 Python modules, pyproject/poetry); educational disclaimer does not negate functional software (override)."
+    }
+  },
+  {
+    "full_name": "sickn33/agentic-awesome-skills",
+    "candidate_rank": 513,
+    "changed": true,
+    "previous": {
+      "decision": "include",
+      "category": "other_technical",
+      "project_type": "dev_tool_plugin",
+      "exclusion_reason": null,
+      "confidence": "low",
+      "evidence": "Agentic skills catalog bundled with AAS Core CLI/MCP plugin, local catalog discovery and plan preview; substantive installable tooling (borderline awesome-named)."
+    },
+    "final": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "awesome_or_curated_list",
+      "confidence": "medium",
+      "evidence": "Primary artifact is an awesome-style curated catalog of 3,800+ agent skills (27k Markdown files, self-described 'Awesome Skills'); AAS Core tooling is secondary to the curated skill directory (override)."
+    }
+  },
+  {
+    "full_name": "NARKOZ/hacker-scripts",
+    "candidate_rank": 556,
+    "changed": true,
+    "previous": {
+      "decision": "include",
+      "category": "other_technical",
+      "project_type": "other_technical",
+      "exclusion_reason": null,
+      "confidence": "low",
+      "evidence": "Small collection of functional automation scripts (Ruby/JS/shell with Twilio/Gmail/coffee machine); novelty origin but real original scripts."
+    },
+    "final": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "other_non_technical",
+      "confidence": "high",
+      "evidence": "Novelty collection of joke automation scripts based on a blog story, not a coherent technical software project (override)."
+    }
+  },
+  {
+    "full_name": "elementalsouls/Claude-BugHunter",
+    "candidate_rank": 825,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "prompt_or_config_collection",
+      "confidence": "medium",
+      "evidence": "Claude Code skill bundle of 87 markdown skills, slash commands and disclosed-report patterns for bug hunting; prompt/skill content."
+    },
+    "final": {
+      "decision": "include",
+      "category": "security_crypto",
+      "project_type": "dev_tool_plugin",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Installable security-testing skill bundle shipping a substantive Python package (193 .py files, engine/mcp/eval/tests, pyproject) and MCP tooling for red-team workflows (override)."
+    }
+  },
+  {
+    "full_name": "openwrt/openwrt",
+    "candidate_rank": 1360,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "medium",
+      "evidence": "OpenWrt repo explicitly a reference-only mirror of git.openwrt.org, not independent project."
+    },
+    "final": {
+      "decision": "include",
+      "category": "os_kernel",
+      "project_type": "os_kernel",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Official OpenWrt source tree (11,810 files: target/, package/, toolchain/, scripts/) mirrored to GitHub from git.openwrt.org; represents the independent OpenWrt project, not a redundant fork (override)."
+    }
+  },
+  {
+    "full_name": "lucide-icons/lucide",
+    "candidate_rank": 1608,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "Icon asset collection: 2000+ SVG icons with framework wrapper packages and Figma page; primary artifact icon assets rather than a software tool (analogous to material-design-icons)."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Lucide is an installable icon toolkit/library (npm/framework wrapper packages, build/codegen tooling, 2000+ SVG sources); consistent with Font Awesome treatment as a software library, not a fonts-only asset pack (coordinator override)."
+    }
+  },
+  {
+    "full_name": "simple-icons/simple-icons",
+    "candidate_rank": 1635,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "SVG icon asset pack for popular brands (CC0) with JS build/data tooling; icons-only collection, not a standalone software project."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Simple Icons ships an npm package and JavaScript/TypeScript build pipeline that generates typed icon data; it is a consumable icon library/tooling project, not merely a static asset directory (coordinator override)."
+    }
+  },
+  {
+    "full_name": "tailwindlabs/heroicons",
+    "candidate_rank": 1899,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "Heroicons: set of free MIT SVG icons with React/Vue wrapper packages; primary artifact is an icon asset collection."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Heroicons distributes npm packages including React/Vue wrapper components and build tooling around its SVG icon set; a usable UI library consistent with Font Awesome inclusion (coordinator override)."
+    }
+  },
+  {
+    "full_name": "feathericons/feather",
+    "candidate_rank": 1666,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "Feather: open-source SVG icons plus icon-font/site assets; icons-only resource collection."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Feather ships the npm-installable feather-icons JavaScript library (with build/coverage tooling and framework integrations) around its SVG set, making it a software library rather than a raw asset dump (coordinator override)."
+    }
+  },
+  {
+    "full_name": "tabler/tabler-icons",
+    "candidate_rank": 2015,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "resource_or_data_collection",
+      "confidence": "medium",
+      "evidence": "Tabler Icons: npm icon-library packages (React/Vue/Svelte/Angular wrappers, SVG sprite/webfont build tooling) around 7,009 SVG icon assets - borderline asset collection."
+    },
+    "final": {
+      "decision": "include",
+      "category": "framework_library",
+      "project_type": "library_sdk",
+      "exclusion_reason": null,
+      "confidence": "medium",
+      "evidence": "Tabler Icons publishes npm library packages with React/Vue/Svelte/Angular wrappers plus SVG sprite/webfont build tooling; an installable UI icon library consistent with Font Awesome, Lucide, Simple Icons and Heroicons (coordinator override)."
+    }
+  },
+  {
+    "full_name": "blender/blender",
+    "candidate_rank": 1892,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "high",
+      "evidence": "blender/blender: README states official GitHub mirror of Blender; development happens elsewhere (projects.blender.org)."
+    },
+    "final": {
+      "decision": "include",
+      "category": "application_software",
+      "project_type": "application",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Official GitHub mirror of the Blender 3D creation suite with the full independent project source tree and active development synced from projects.blender.org; an independent technical project, not a redundant fork (coordinator override, consistent with OpenWrt/Chromium/V8)."
+    }
+  },
+  {
+    "full_name": "postgres/postgres",
+    "candidate_rank": 1993,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "high",
+      "evidence": "postgres/postgres: README states this is just a mirror of the official PostgreSQL git repository."
+    },
+    "final": {
+      "decision": "include",
+      "category": "database_storage",
+      "project_type": "database_storage",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Official GitHub mirror of PostgreSQL with the complete database source tree; represents the independent PostgreSQL project rather than a redundant fork (coordinator override)."
+    }
+  },
+  {
+    "full_name": "gitlabhq/gitlabhq",
+    "candidate_rank": 1830,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "high",
+      "evidence": "README: \"GitLab CE Mirror\" and canonical source/development hosted on GitLab.com; read-only mirror repo."
+    },
+    "final": {
+      "decision": "include",
+      "category": "infra_devops_cloud",
+      "project_type": "infrastructure_devops",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "GitLab Community Edition official GitHub mirror containing the full GitLab Rails/DevOps platform source; independent project mirrored for GitHub access, not a redundant fork (coordinator override)."
+    }
+  },
+  {
+    "full_name": "WordPress/WordPress",
+    "candidate_rank": 2218,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "high",
+      "evidence": "Description states repository is just a mirror of the WordPress subversion repository with PRs directed to wordpress-develop."
+    },
+    "final": {
+      "decision": "include",
+      "category": "application_software",
+      "project_type": "application",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Official GitHub mirror of the WordPress core source from the project's Subversion repository; full independent CMS codebase, not a redundant fork (coordinator override)."
+    }
+  },
+  {
+    "full_name": "videolan/vlc",
+    "candidate_rank": 2284,
+    "changed": true,
+    "previous": {
+      "decision": "exclude",
+      "category": null,
+      "project_type": null,
+      "exclusion_reason": "mirror_or_fork",
+      "confidence": "medium",
+      "evidence": "VLC GitHub repo is a mirror: description points code to code.videolan.org and README directs contributions to GitLab merge requests."
+    },
+    "final": {
+      "decision": "include",
+      "category": "application_software",
+      "project_type": "application",
+      "exclusion_reason": null,
+      "confidence": "high",
+      "evidence": "Official GitHub mirror containing the complete VLC media player source tree (src/, modules/, lib/, build system; ~705 MB); independent VideoLAN project, not a redundant fork (coordinator override)."
+    }
+  }
+]

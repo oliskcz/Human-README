@@ -1,0 +1,91 @@
+{
+  "target": 5000,
+  "existing_from_2421_pool": 2421,
+  "new_selected": 2579,
+  "discarded_below_cutoff": 260,
+  "cutoff_stars": 11416,
+  "cutoff_full_name": "toss/es-toolkit",
+  "first_new": {
+    "full_name": "dzhng/deep-research",
+    "stars": 19996
+  },
+  "discarded_top": [
+    {
+      "full_name": "captbaritone/webamp",
+      "stars": 11411
+    },
+    {
+      "full_name": "sqlite/sqlite",
+      "stars": 11406
+    },
+    {
+      "full_name": "girliemac/a-picture-is-worth-a-1000-words",
+      "stars": 11405
+    },
+    {
+      "full_name": "hxu296/leetcode-company-wise-problems-2022",
+      "stars": 11402
+    },
+    {
+      "full_name": "egoist/tsup",
+      "stars": 11401
+    }
+  ],
+  "queries": [
+    {
+      "query": "stars:19000..20000",
+      "total_count": 152,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:46:01Z"
+    },
+    {
+      "query": "stars:18000..18999",
+      "total_count": 198,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:46:10Z"
+    },
+    {
+      "query": "stars:17000..17999",
+      "total_count": 225,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:46:22Z"
+    },
+    {
+      "query": "stars:16000..16999",
+      "total_count": 253,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:46:38Z"
+    },
+    {
+      "query": "stars:15000..15999",
+      "total_count": 299,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:46:54Z"
+    },
+    {
+      "query": "stars:14000..14999",
+      "total_count": 327,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:47:11Z"
+    },
+    {
+      "query": "stars:13000..13999",
+      "total_count": 407,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:47:34Z"
+    },
+    {
+      "query": "stars:12000..12999",
+      "total_count": 454,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:48:00Z"
+    },
+    {
+      "query": "stars:11001..11999",
+      "total_count": 524,
+      "incomplete_results": false,
+      "collected_at": "2026-12-20T00:48:28Z"
+    }
+  ],
+  "collected_at": "2026-12-20T00:48:56Z"
+}

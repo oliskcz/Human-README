@@ -1,0 +1,3550 @@
+{
+  "n": 4997,
+  "length": {
+    "words": {
+      "count": 4997,
+      "mean": 2627.3,
+      "median": 1044,
+      "stdev": 12178.8,
+      "min": 1,
+      "max": 751632,
+      "p10": 250.0,
+      "p25": 512.0,
+      "p75": 2278.0,
+      "p90": 5105.4,
+      "p95": 8550.2,
+      "p99": 23151.4
+    },
+    "chars": {
+      "count": 4997,
+      "mean": 23838.3,
+      "median": 9569,
+      "stdev": 102567.1,
+      "min": 2,
+      "max": 6040781,
+      "p10": 2455.0,
+      "p25": 4819.0,
+      "p75": 20536.0,
+      "p90": 45112.2,
+      "p95": 78620.0,
+      "p99": 223254.7
+    },
+    "lines": {
+      "count": 4997,
+      "mean": 380.3,
+      "median": 186,
+      "stdev": 892.8,
+      "min": 1,
+      "max": 23108,
+      "p10": 52.0,
+      "p25": 99.0,
+      "p75": 372.0,
+      "p90": 747.0,
+      "p95": 1181.8,
+      "p99": 3320.0
+    },
+    "reading_time_minutes_at_200wpm": {
+      "count": 4997,
+      "mean": 13.1,
+      "median": 5.2,
+      "stdev": 60.9,
+      "min": 0.0,
+      "max": 3758.2,
+      "p10": 1.2,
+      "p25": 2.6,
+      "p75": 11.4,
+      "p90": 25.5,
+      "p95": 42.7,
+      "p99": 115.7
+    },
+    "word_buckets": [
+      {
+        "bucket": "<100 words",
+        "count": 149,
+        "percent": 2.98
+      },
+      {
+        "bucket": "100-399 words",
+        "count": 764,
+        "percent": 15.29
+      },
+      {
+        "bucket": "400-999 words",
+        "count": 1508,
+        "percent": 30.18
+      },
+      {
+        "bucket": "1,000-2,499 words",
+        "count": 1436,
+        "percent": 28.74
+      },
+      {
+        "bucket": "2,500-4,999 words",
+        "count": 623,
+        "percent": 12.47
+      },
+      {
+        "bucket": ">=5,000 words",
+        "count": 517,
+        "percent": 10.35
+      }
+    ],
+    "intro_words": {
+      "count": 4997,
+      "mean": 91.7,
+      "median": 49,
+      "stdev": 417.5,
+      "min": 0,
+      "max": 20402,
+      "p10": 1.0,
+      "p25": 17.0,
+      "p75": 104.0,
+      "p90": 183.4,
+      "p95": 248.0,
+      "p99": 583.9
+    },
+    "intro_buckets": [
+      {
+        "bucket": "0 words",
+        "count": 437,
+        "percent": 8.75
+      },
+      {
+        "bucket": "1-20 words",
+        "count": 954,
+        "percent": 19.09
+      },
+      {
+        "bucket": "21-60 words",
+        "count": 1450,
+        "percent": 29.02
+      },
+      {
+        "bucket": "61-120 words",
+        "count": 1156,
+        "percent": 23.13
+      },
+      {
+        "bucket": "121-250 words",
+        "count": 753,
+        "percent": 15.07
+      },
+      {
+        "bucket": ">250 words",
+        "count": 247,
+        "percent": 4.94
+      }
+    ],
+    "intro_20_to_120_words": {
+      "count": 2647,
+      "percent": 52.97
+    },
+    "max_section_words": {
+      "count": 4997,
+      "mean": 1068.7,
+      "median": 304,
+      "stdev": 11184.4,
+      "min": 0,
+      "max": 749665,
+      "p10": 66.0,
+      "p25": 143.0,
+      "p75": 726.0,
+      "p90": 1722.2,
+      "p95": 3067.4,
+      "p99": 9904.4
+    },
+    "median_section_words": {
+      "count": 4997,
+      "mean": 137.3,
+      "median": 67.5,
+      "stdev": 517.5,
+      "min": 0.0,
+      "max": 26950.0,
+      "p10": 19.5,
+      "p25": 37.0,
+      "p75": 123.0,
+      "p90": 218.0,
+      "p95": 352.1,
+      "p99": 1360.1
+    },
+    "section_word_cv": {
+      "count": 4997,
+      "mean": 0.926,
+      "median": 0.879,
+      "stdev": 0.509,
+      "min": 0.0,
+      "max": 3.901,
+      "p10": 0.35,
+      "p25": 0.63,
+      "p75": 1.187,
+      "p90": 1.551,
+      "p95": 1.838,
+      "p99": 2.446
+    }
+  },
+  "formats": {
+    "counts": {
+      "markdown": 4905,
+      "rst_converted": 71,
+      "asciidoc_converted": 10,
+      "plain_text": 11
+    },
+    "filename_counts": {
+      "README.md": 4706,
+      "readme.md": 123,
+      "README.rst": 69,
+      "Readme.md": 32,
+      "README.markdown": 19,
+      "README": 8,
+      "README.MD": 8,
+      "ReadMe.md": 8,
+      "README.adoc": 6,
+      "README.asciidoc": 4,
+      "readMe.md": 2,
+      "README.mdown": 2,
+      "readme.markdown": 2,
+      "README.wiki": 2,
+      "Readme.rst": 1,
+      "readme.html": 1,
+      "README.TXT": 1,
+      "readme.rst": 1,
+      "README.txt": 1,
+      "README.mkd": 1
+    }
+  },
+  "headings": {
+    "heading_count": {
+      "count": 4997,
+      "mean": 21.9,
+      "median": 13,
+      "stdev": 49.4,
+      "min": 0,
+      "max": 1356,
+      "p10": 4.0,
+      "p25": 8.0,
+      "p75": 23.0,
+      "p90": 39.0,
+      "p95": 57.0,
+      "p99": 157.0
+    },
+    "top_section_count": {
+      "count": 4997,
+      "mean": 9.3,
+      "median": 7,
+      "stdev": 17.7,
+      "min": 0,
+      "max": 942,
+      "p10": 2.0,
+      "p25": 5.0,
+      "p75": 11.0,
+      "p90": 15.0,
+      "p95": 20.0,
+      "p99": 46.0
+    },
+    "max_heading_depth_distribution": {
+      "0": {
+        "count": 69,
+        "percent": 1.38
+      },
+      "1": {
+        "count": 133,
+        "percent": 2.66
+      },
+      "2": {
+        "count": 1236,
+        "percent": 24.73
+      },
+      "3": {
+        "count": 2118,
+        "percent": 42.39
+      },
+      "4": {
+        "count": 1160,
+        "percent": 23.21
+      },
+      "5": {
+        "count": 228,
+        "percent": 4.56
+      },
+      "6": {
+        "count": 53,
+        "percent": 1.06
+      }
+    },
+    "top_section_count_distribution": {
+      "0": {
+        "count": 69,
+        "percent": 1.38
+      },
+      "1": {
+        "count": 248,
+        "percent": 4.96
+      },
+      "2": {
+        "count": 228,
+        "percent": 4.56
+      },
+      "3": {
+        "count": 288,
+        "percent": 5.76
+      },
+      "4": {
+        "count": 405,
+        "percent": 8.1
+      },
+      "5": {
+        "count": 409,
+        "percent": 8.18
+      },
+      "6": {
+        "count": 471,
+        "percent": 9.43
+      },
+      "7": {
+        "count": 455,
+        "percent": 9.11
+      },
+      "8": {
+        "count": 393,
+        "percent": 7.86
+      },
+      "9": {
+        "count": 383,
+        "percent": 7.66
+      },
+      "10": {
+        "count": 299,
+        "percent": 5.98
+      },
+      "11": {
+        "count": 270,
+        "percent": 5.4
+      },
+      "12": {
+        "count": 208,
+        "percent": 4.16
+      },
+      "13": {
+        "count": 173,
+        "percent": 3.46
+      },
+      "14": {
+        "count": 121,
+        "percent": 2.42
+      },
+      "15": {
+        "count": 93,
+        "percent": 1.86
+      },
+      "16": {
+        "count": 66,
+        "percent": 1.32
+      },
+      "17": {
+        "count": 68,
+        "percent": 1.36
+      },
+      "18": {
+        "count": 53,
+        "percent": 1.06
+      },
+      "19": {
+        "count": 38,
+        "percent": 0.76
+      },
+      "20": {
+        "count": 34,
+        "percent": 0.68
+      },
+      "21": {
+        "count": 30,
+        "percent": 0.6
+      },
+      "22": {
+        "count": 25,
+        "percent": 0.5
+      },
+      "23": {
+        "count": 17,
+        "percent": 0.34
+      },
+      "24": {
+        "count": 17,
+        "percent": 0.34
+      },
+      "25": {
+        "count": 13,
+        "percent": 0.26
+      },
+      "26": {
+        "count": 5,
+        "percent": 0.1
+      },
+      "27": {
+        "count": 9,
+        "percent": 0.18
+      },
+      "28": {
+        "count": 6,
+        "percent": 0.12
+      },
+      "29": {
+        "count": 9,
+        "percent": 0.18
+      },
+      "30": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "31": {
+        "count": 6,
+        "percent": 0.12
+      },
+      "32": {
+        "count": 5,
+        "percent": 0.1
+      },
+      "33": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "34": {
+        "count": 5,
+        "percent": 0.1
+      },
+      "35": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "36": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "37": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "38": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "39": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "40": {
+        "count": 5,
+        "percent": 0.1
+      },
+      "42": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "43": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "46": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "50": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "51": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "52": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "54": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "55": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "57": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "59": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "60": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "61": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "63": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "66": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "68": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "69": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "71": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "76": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "77": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "78": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "79": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "84": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "87": {
+        "count": 3,
+        "percent": 0.06
+      },
+      "91": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "94": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "95": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "102": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "103": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "113": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "114": {
+        "count": 2,
+        "percent": 0.04
+      },
+      "125": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "129": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "146": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "153": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "155": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "207": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "222": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "248": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "254": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "263": {
+        "count": 1,
+        "percent": 0.02
+      },
+      "942": {
+        "count": 1,
+        "percent": 0.02
+      }
+    },
+    "h1_count_distribution": {
+      "0": 1179,
+      "1": 3122,
+      "2": 195,
+      "3": 71,
+      "4": 67,
+      "5": 63,
+      "6": 68,
+      "7": 42,
+      "8": 30,
+      "9": 22,
+      "10": 36,
+      "11": 20,
+      "12": 16,
+      "13": 11,
+      "14": 11,
+      "15": 6,
+      "16": 6,
+      "17": 2,
+      "18": 3,
+      "19": 3,
+      "20": 4,
+      "21": 3,
+      "23": 2,
+      "24": 1,
+      "25": 1,
+      "27": 1,
+      "28": 1,
+      "29": 1,
+      "32": 1,
+      "34": 2,
+      "36": 1,
+      "37": 1,
+      "46": 1,
+      "51": 1,
+      "58": 1,
+      "61": 1,
+      "88": 1
+    },
+    "has_h1": {
+      "count": 3818,
+      "percent": 76.41
+    },
+    "has_project_title": {
+      "count": 4946,
+      "percent": 98.98
+    },
+    "starts_with_h1": {
+      "count": 3678,
+      "percent": 73.6
+    },
+    "docs_with_duplicate_h1": {
+      "count": 592,
+      "percent": 11.85
+    },
+    "docs_with_skipped_heading_levels": {
+      "count": 972,
+      "percent": 19.45
+    },
+    "docs_with_h2_ge_3": {
+      "count": 4236,
+      "percent": 84.77
+    },
+    "title_source_counts": {
+      "first_heading": 290,
+      "h1": 3664,
+      "repo_name": 1043
+    }
+  },
+  "sections": {
+    "ranked_any_heading": [
+      {
+        "category": "contributing",
+        "docs_with_any_heading": 2402,
+        "percent_docs_any_heading": 48.07,
+        "docs_with_top_level_section": 2143,
+        "percent_docs_top_level_section": 42.89,
+        "heading_mentions_total": 2973,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.75,
+        "first_three_share_of_docs_with_section": 19.74,
+        "last_three_share_of_docs_with_section": 65.0
+      },
+      {
+        "category": "installation",
+        "docs_with_any_heading": 2315,
+        "percent_docs_any_heading": 46.33,
+        "docs_with_top_level_section": 1724,
+        "percent_docs_top_level_section": 34.5,
+        "heading_mentions_total": 3973,
+        "median_top_level_index": 1.0,
+        "median_top_level_relative_position": 0.2,
+        "first_three_share_of_docs_with_section": 67.69,
+        "last_three_share_of_docs_with_section": 13.17
+      },
+      {
+        "category": "license",
+        "docs_with_any_heading": 2285,
+        "percent_docs_any_heading": 45.73,
+        "docs_with_top_level_section": 2066,
+        "percent_docs_top_level_section": 41.34,
+        "heading_mentions_total": 2327,
+        "median_top_level_index": 7.0,
+        "median_top_level_relative_position": 1.0,
+        "first_three_share_of_docs_with_section": 7.36,
+        "last_three_share_of_docs_with_section": 93.27
+      },
+      {
+        "category": "documentation",
+        "docs_with_any_heading": 1691,
+        "percent_docs_any_heading": 33.84,
+        "docs_with_top_level_section": 1340,
+        "percent_docs_top_level_section": 26.82,
+        "heading_mentions_total": 2224,
+        "median_top_level_index": 3.0,
+        "median_top_level_relative_position": 0.5,
+        "first_three_share_of_docs_with_section": 35.75,
+        "last_three_share_of_docs_with_section": 30.9
+      },
+      {
+        "category": "about",
+        "docs_with_any_heading": 1586,
+        "percent_docs_any_heading": 31.74,
+        "docs_with_top_level_section": 1287,
+        "percent_docs_top_level_section": 25.76,
+        "heading_mentions_total": 2973,
+        "median_top_level_index": 0.0,
+        "median_top_level_relative_position": 0.0,
+        "first_three_share_of_docs_with_section": 80.26,
+        "last_three_share_of_docs_with_section": 12.2
+      },
+      {
+        "category": "quickstart",
+        "docs_with_any_heading": 1559,
+        "percent_docs_any_heading": 31.2,
+        "docs_with_top_level_section": 1360,
+        "percent_docs_top_level_section": 27.22,
+        "heading_mentions_total": 1753,
+        "median_top_level_index": 1.0,
+        "median_top_level_relative_position": 0.2,
+        "first_three_share_of_docs_with_section": 67.65,
+        "last_three_share_of_docs_with_section": 10.59
+      },
+      {
+        "category": "features",
+        "docs_with_any_heading": 1528,
+        "percent_docs_any_heading": 30.58,
+        "docs_with_top_level_section": 1253,
+        "percent_docs_top_level_section": 25.08,
+        "heading_mentions_total": 1972,
+        "median_top_level_index": 1,
+        "median_top_level_relative_position": 0.154,
+        "first_three_share_of_docs_with_section": 73.9,
+        "last_three_share_of_docs_with_section": 9.58
+      },
+      {
+        "category": "development",
+        "docs_with_any_heading": 1400,
+        "percent_docs_any_heading": 28.02,
+        "docs_with_top_level_section": 914,
+        "percent_docs_top_level_section": 18.29,
+        "heading_mentions_total": 2202,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.538,
+        "first_three_share_of_docs_with_section": 30.09,
+        "last_three_share_of_docs_with_section": 36.32
+      },
+      {
+        "category": "usage",
+        "docs_with_any_heading": 1390,
+        "percent_docs_any_heading": 27.82,
+        "docs_with_top_level_section": 1001,
+        "percent_docs_top_level_section": 20.03,
+        "heading_mentions_total": 2488,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.333,
+        "first_three_share_of_docs_with_section": 46.45,
+        "last_three_share_of_docs_with_section": 18.28
+      },
+      {
+        "category": "acknowledgements",
+        "docs_with_any_heading": 1322,
+        "percent_docs_any_heading": 26.46,
+        "docs_with_top_level_section": 1154,
+        "percent_docs_top_level_section": 23.09,
+        "heading_mentions_total": 1649,
+        "median_top_level_index": 7,
+        "median_top_level_relative_position": 0.889,
+        "first_three_share_of_docs_with_section": 5.03,
+        "last_three_share_of_docs_with_section": 56.07
+      },
+      {
+        "category": "examples",
+        "docs_with_any_heading": 1186,
+        "percent_docs_any_heading": 23.73,
+        "docs_with_top_level_section": 744,
+        "percent_docs_top_level_section": 14.89,
+        "heading_mentions_total": 2112,
+        "median_top_level_index": 3,
+        "median_top_level_relative_position": 0.364,
+        "first_three_share_of_docs_with_section": 41.13,
+        "last_three_share_of_docs_with_section": 18.95
+      },
+      {
+        "category": "community",
+        "docs_with_any_heading": 1160,
+        "percent_docs_any_heading": 23.21,
+        "docs_with_top_level_section": 815,
+        "percent_docs_top_level_section": 16.31,
+        "heading_mentions_total": 1519,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.692,
+        "first_three_share_of_docs_with_section": 18.28,
+        "last_three_share_of_docs_with_section": 44.05
+      },
+      {
+        "category": "deployment",
+        "docs_with_any_heading": 1141,
+        "percent_docs_any_heading": 22.83,
+        "docs_with_top_level_section": 513,
+        "percent_docs_top_level_section": 10.27,
+        "heading_mentions_total": 2316,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.429,
+        "first_three_share_of_docs_with_section": 25.93,
+        "last_three_share_of_docs_with_section": 15.98
+      },
+      {
+        "category": "changelog",
+        "docs_with_any_heading": 1105,
+        "percent_docs_any_heading": 22.11,
+        "docs_with_top_level_section": 709,
+        "percent_docs_top_level_section": 14.19,
+        "heading_mentions_total": 1626,
+        "median_top_level_index": 3,
+        "median_top_level_relative_position": 0.375,
+        "first_three_share_of_docs_with_section": 44.15,
+        "last_three_share_of_docs_with_section": 25.25
+      },
+      {
+        "category": "models_data",
+        "docs_with_any_heading": 999,
+        "percent_docs_any_heading": 19.99,
+        "docs_with_top_level_section": 526,
+        "percent_docs_top_level_section": 10.53,
+        "heading_mentions_total": 2611,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.366,
+        "first_three_share_of_docs_with_section": 28.71,
+        "last_three_share_of_docs_with_section": 12.36
+      },
+      {
+        "category": "architecture",
+        "docs_with_any_heading": 909,
+        "percent_docs_any_heading": 18.19,
+        "docs_with_top_level_section": 604,
+        "percent_docs_top_level_section": 12.09,
+        "heading_mentions_total": 1594,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.385,
+        "first_three_share_of_docs_with_section": 30.3,
+        "last_three_share_of_docs_with_section": 10.93
+      },
+      {
+        "category": "configuration",
+        "docs_with_any_heading": 857,
+        "percent_docs_any_heading": 17.15,
+        "docs_with_top_level_section": 440,
+        "percent_docs_top_level_section": 8.81,
+        "heading_mentions_total": 2013,
+        "median_top_level_index": 5.0,
+        "median_top_level_relative_position": 0.455,
+        "first_three_share_of_docs_with_section": 17.73,
+        "last_three_share_of_docs_with_section": 16.82
+      },
+      {
+        "category": "prerequisites",
+        "docs_with_any_heading": 744,
+        "percent_docs_any_heading": 14.89,
+        "docs_with_top_level_section": 379,
+        "percent_docs_top_level_section": 7.58,
+        "heading_mentions_total": 955,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.286,
+        "first_three_share_of_docs_with_section": 53.3,
+        "last_three_share_of_docs_with_section": 11.61
+      },
+      {
+        "category": "plugins",
+        "docs_with_any_heading": 731,
+        "percent_docs_any_heading": 14.63,
+        "docs_with_top_level_section": 398,
+        "percent_docs_top_level_section": 7.96,
+        "heading_mentions_total": 1132,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.5,
+        "first_three_share_of_docs_with_section": 22.36,
+        "last_three_share_of_docs_with_section": 18.84
+      },
+      {
+        "category": "troubleshooting",
+        "docs_with_any_heading": 721,
+        "percent_docs_any_heading": 14.43,
+        "docs_with_top_level_section": 476,
+        "percent_docs_top_level_section": 9.53,
+        "heading_mentions_total": 1030,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.6,
+        "first_three_share_of_docs_with_section": 20.38,
+        "last_three_share_of_docs_with_section": 32.56
+      },
+      {
+        "category": "sponsors",
+        "docs_with_any_heading": 698,
+        "percent_docs_any_heading": 13.97,
+        "docs_with_top_level_section": 572,
+        "percent_docs_top_level_section": 11.45,
+        "heading_mentions_total": 986,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.667,
+        "first_three_share_of_docs_with_section": 37.94,
+        "last_three_share_of_docs_with_section": 51.92
+      },
+      {
+        "category": "cli",
+        "docs_with_any_heading": 686,
+        "percent_docs_any_heading": 13.73,
+        "docs_with_top_level_section": 291,
+        "percent_docs_top_level_section": 5.82,
+        "heading_mentions_total": 1074,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.438,
+        "first_three_share_of_docs_with_section": 16.84,
+        "last_three_share_of_docs_with_section": 9.28
+      },
+      {
+        "category": "toc",
+        "docs_with_any_heading": 651,
+        "percent_docs_any_heading": 13.03,
+        "docs_with_top_level_section": 529,
+        "percent_docs_top_level_section": 10.59,
+        "heading_mentions_total": 667,
+        "median_top_level_index": 0,
+        "median_top_level_relative_position": 0.0,
+        "first_three_share_of_docs_with_section": 89.98,
+        "last_three_share_of_docs_with_section": 11.15
+      },
+      {
+        "category": "testing",
+        "docs_with_any_heading": 616,
+        "percent_docs_any_heading": 12.33,
+        "docs_with_top_level_section": 289,
+        "percent_docs_top_level_section": 5.78,
+        "heading_mentions_total": 1036,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.607,
+        "first_three_share_of_docs_with_section": 18.34,
+        "last_three_share_of_docs_with_section": 33.56
+      },
+      {
+        "category": "support",
+        "docs_with_any_heading": 566,
+        "percent_docs_any_heading": 11.33,
+        "docs_with_top_level_section": 506,
+        "percent_docs_top_level_section": 10.13,
+        "heading_mentions_total": 585,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.8,
+        "first_three_share_of_docs_with_section": 12.06,
+        "last_three_share_of_docs_with_section": 47.04
+      },
+      {
+        "category": "api",
+        "docs_with_any_heading": 556,
+        "percent_docs_any_heading": 11.13,
+        "docs_with_top_level_section": 292,
+        "percent_docs_top_level_section": 5.84,
+        "heading_mentions_total": 918,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.444,
+        "first_three_share_of_docs_with_section": 20.21,
+        "last_three_share_of_docs_with_section": 14.04
+      },
+      {
+        "category": "security",
+        "docs_with_any_heading": 541,
+        "percent_docs_any_heading": 10.83,
+        "docs_with_top_level_section": 362,
+        "percent_docs_top_level_section": 7.24,
+        "heading_mentions_total": 717,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.686,
+        "first_three_share_of_docs_with_section": 14.92,
+        "last_three_share_of_docs_with_section": 46.69
+      },
+      {
+        "category": "performance",
+        "docs_with_any_heading": 510,
+        "percent_docs_any_heading": 10.21,
+        "docs_with_top_level_section": 264,
+        "percent_docs_top_level_section": 5.28,
+        "heading_mentions_total": 730,
+        "median_top_level_index": 5.0,
+        "median_top_level_relative_position": 0.489,
+        "first_three_share_of_docs_with_section": 22.35,
+        "last_three_share_of_docs_with_section": 16.29
+      },
+      {
+        "category": "faq",
+        "docs_with_any_heading": 476,
+        "percent_docs_any_heading": 9.53,
+        "docs_with_top_level_section": 381,
+        "percent_docs_top_level_section": 7.62,
+        "heading_mentions_total": 538,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.727,
+        "first_three_share_of_docs_with_section": 12.07,
+        "last_three_share_of_docs_with_section": 48.56
+      },
+      {
+        "category": "screenshots",
+        "docs_with_any_heading": 346,
+        "percent_docs_any_heading": 6.92,
+        "docs_with_top_level_section": 240,
+        "percent_docs_top_level_section": 4.8,
+        "heading_mentions_total": 409,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.25,
+        "first_three_share_of_docs_with_section": 54.17,
+        "last_three_share_of_docs_with_section": 19.58
+      },
+      {
+        "category": "star_history",
+        "docs_with_any_heading": 321,
+        "percent_docs_any_heading": 6.42,
+        "docs_with_top_level_section": 299,
+        "percent_docs_top_level_section": 5.98,
+        "heading_mentions_total": 324,
+        "median_top_level_index": 9,
+        "median_top_level_relative_position": 0.938,
+        "first_three_share_of_docs_with_section": 6.35,
+        "last_three_share_of_docs_with_section": 84.62
+      },
+      {
+        "category": "citation",
+        "docs_with_any_heading": 293,
+        "percent_docs_any_heading": 5.86,
+        "docs_with_top_level_section": 257,
+        "percent_docs_top_level_section": 5.14,
+        "heading_mentions_total": 355,
+        "median_top_level_index": 8.0,
+        "median_top_level_relative_position": 0.905,
+        "first_three_share_of_docs_with_section": 5.84,
+        "last_three_share_of_docs_with_section": 81.71
+      },
+      {
+        "category": "roadmap",
+        "docs_with_any_heading": 274,
+        "percent_docs_any_heading": 5.48,
+        "docs_with_top_level_section": 204,
+        "percent_docs_top_level_section": 4.08,
+        "heading_mentions_total": 304,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.597,
+        "first_three_share_of_docs_with_section": 20.59,
+        "last_three_share_of_docs_with_section": 28.92
+      }
+    ],
+    "ranked_top_level": [
+      {
+        "category": "contributing",
+        "docs_with_any_heading": 2402,
+        "percent_docs_any_heading": 48.07,
+        "docs_with_top_level_section": 2143,
+        "percent_docs_top_level_section": 42.89,
+        "heading_mentions_total": 2973,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.75,
+        "first_three_share_of_docs_with_section": 19.74,
+        "last_three_share_of_docs_with_section": 65.0
+      },
+      {
+        "category": "license",
+        "docs_with_any_heading": 2285,
+        "percent_docs_any_heading": 45.73,
+        "docs_with_top_level_section": 2066,
+        "percent_docs_top_level_section": 41.34,
+        "heading_mentions_total": 2327,
+        "median_top_level_index": 7.0,
+        "median_top_level_relative_position": 1.0,
+        "first_three_share_of_docs_with_section": 7.36,
+        "last_three_share_of_docs_with_section": 93.27
+      },
+      {
+        "category": "installation",
+        "docs_with_any_heading": 2315,
+        "percent_docs_any_heading": 46.33,
+        "docs_with_top_level_section": 1724,
+        "percent_docs_top_level_section": 34.5,
+        "heading_mentions_total": 3973,
+        "median_top_level_index": 1.0,
+        "median_top_level_relative_position": 0.2,
+        "first_three_share_of_docs_with_section": 67.69,
+        "last_three_share_of_docs_with_section": 13.17
+      },
+      {
+        "category": "quickstart",
+        "docs_with_any_heading": 1559,
+        "percent_docs_any_heading": 31.2,
+        "docs_with_top_level_section": 1360,
+        "percent_docs_top_level_section": 27.22,
+        "heading_mentions_total": 1753,
+        "median_top_level_index": 1.0,
+        "median_top_level_relative_position": 0.2,
+        "first_three_share_of_docs_with_section": 67.65,
+        "last_three_share_of_docs_with_section": 10.59
+      },
+      {
+        "category": "documentation",
+        "docs_with_any_heading": 1691,
+        "percent_docs_any_heading": 33.84,
+        "docs_with_top_level_section": 1340,
+        "percent_docs_top_level_section": 26.82,
+        "heading_mentions_total": 2224,
+        "median_top_level_index": 3.0,
+        "median_top_level_relative_position": 0.5,
+        "first_three_share_of_docs_with_section": 35.75,
+        "last_three_share_of_docs_with_section": 30.9
+      },
+      {
+        "category": "about",
+        "docs_with_any_heading": 1586,
+        "percent_docs_any_heading": 31.74,
+        "docs_with_top_level_section": 1287,
+        "percent_docs_top_level_section": 25.76,
+        "heading_mentions_total": 2973,
+        "median_top_level_index": 0.0,
+        "median_top_level_relative_position": 0.0,
+        "first_three_share_of_docs_with_section": 80.26,
+        "last_three_share_of_docs_with_section": 12.2
+      },
+      {
+        "category": "features",
+        "docs_with_any_heading": 1528,
+        "percent_docs_any_heading": 30.58,
+        "docs_with_top_level_section": 1253,
+        "percent_docs_top_level_section": 25.08,
+        "heading_mentions_total": 1972,
+        "median_top_level_index": 1,
+        "median_top_level_relative_position": 0.154,
+        "first_three_share_of_docs_with_section": 73.9,
+        "last_three_share_of_docs_with_section": 9.58
+      },
+      {
+        "category": "acknowledgements",
+        "docs_with_any_heading": 1322,
+        "percent_docs_any_heading": 26.46,
+        "docs_with_top_level_section": 1154,
+        "percent_docs_top_level_section": 23.09,
+        "heading_mentions_total": 1649,
+        "median_top_level_index": 7,
+        "median_top_level_relative_position": 0.889,
+        "first_three_share_of_docs_with_section": 5.03,
+        "last_three_share_of_docs_with_section": 56.07
+      },
+      {
+        "category": "usage",
+        "docs_with_any_heading": 1390,
+        "percent_docs_any_heading": 27.82,
+        "docs_with_top_level_section": 1001,
+        "percent_docs_top_level_section": 20.03,
+        "heading_mentions_total": 2488,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.333,
+        "first_three_share_of_docs_with_section": 46.45,
+        "last_three_share_of_docs_with_section": 18.28
+      },
+      {
+        "category": "development",
+        "docs_with_any_heading": 1400,
+        "percent_docs_any_heading": 28.02,
+        "docs_with_top_level_section": 914,
+        "percent_docs_top_level_section": 18.29,
+        "heading_mentions_total": 2202,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.538,
+        "first_three_share_of_docs_with_section": 30.09,
+        "last_three_share_of_docs_with_section": 36.32
+      },
+      {
+        "category": "community",
+        "docs_with_any_heading": 1160,
+        "percent_docs_any_heading": 23.21,
+        "docs_with_top_level_section": 815,
+        "percent_docs_top_level_section": 16.31,
+        "heading_mentions_total": 1519,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.692,
+        "first_three_share_of_docs_with_section": 18.28,
+        "last_three_share_of_docs_with_section": 44.05
+      },
+      {
+        "category": "examples",
+        "docs_with_any_heading": 1186,
+        "percent_docs_any_heading": 23.73,
+        "docs_with_top_level_section": 744,
+        "percent_docs_top_level_section": 14.89,
+        "heading_mentions_total": 2112,
+        "median_top_level_index": 3,
+        "median_top_level_relative_position": 0.364,
+        "first_three_share_of_docs_with_section": 41.13,
+        "last_three_share_of_docs_with_section": 18.95
+      },
+      {
+        "category": "changelog",
+        "docs_with_any_heading": 1105,
+        "percent_docs_any_heading": 22.11,
+        "docs_with_top_level_section": 709,
+        "percent_docs_top_level_section": 14.19,
+        "heading_mentions_total": 1626,
+        "median_top_level_index": 3,
+        "median_top_level_relative_position": 0.375,
+        "first_three_share_of_docs_with_section": 44.15,
+        "last_three_share_of_docs_with_section": 25.25
+      },
+      {
+        "category": "architecture",
+        "docs_with_any_heading": 909,
+        "percent_docs_any_heading": 18.19,
+        "docs_with_top_level_section": 604,
+        "percent_docs_top_level_section": 12.09,
+        "heading_mentions_total": 1594,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.385,
+        "first_three_share_of_docs_with_section": 30.3,
+        "last_three_share_of_docs_with_section": 10.93
+      },
+      {
+        "category": "sponsors",
+        "docs_with_any_heading": 698,
+        "percent_docs_any_heading": 13.97,
+        "docs_with_top_level_section": 572,
+        "percent_docs_top_level_section": 11.45,
+        "heading_mentions_total": 986,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.667,
+        "first_three_share_of_docs_with_section": 37.94,
+        "last_three_share_of_docs_with_section": 51.92
+      },
+      {
+        "category": "toc",
+        "docs_with_any_heading": 651,
+        "percent_docs_any_heading": 13.03,
+        "docs_with_top_level_section": 529,
+        "percent_docs_top_level_section": 10.59,
+        "heading_mentions_total": 667,
+        "median_top_level_index": 0,
+        "median_top_level_relative_position": 0.0,
+        "first_three_share_of_docs_with_section": 89.98,
+        "last_three_share_of_docs_with_section": 11.15
+      },
+      {
+        "category": "models_data",
+        "docs_with_any_heading": 999,
+        "percent_docs_any_heading": 19.99,
+        "docs_with_top_level_section": 526,
+        "percent_docs_top_level_section": 10.53,
+        "heading_mentions_total": 2611,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.366,
+        "first_three_share_of_docs_with_section": 28.71,
+        "last_three_share_of_docs_with_section": 12.36
+      },
+      {
+        "category": "deployment",
+        "docs_with_any_heading": 1141,
+        "percent_docs_any_heading": 22.83,
+        "docs_with_top_level_section": 513,
+        "percent_docs_top_level_section": 10.27,
+        "heading_mentions_total": 2316,
+        "median_top_level_index": 4.0,
+        "median_top_level_relative_position": 0.429,
+        "first_three_share_of_docs_with_section": 25.93,
+        "last_three_share_of_docs_with_section": 15.98
+      },
+      {
+        "category": "support",
+        "docs_with_any_heading": 566,
+        "percent_docs_any_heading": 11.33,
+        "docs_with_top_level_section": 506,
+        "percent_docs_top_level_section": 10.13,
+        "heading_mentions_total": 585,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.8,
+        "first_three_share_of_docs_with_section": 12.06,
+        "last_three_share_of_docs_with_section": 47.04
+      },
+      {
+        "category": "troubleshooting",
+        "docs_with_any_heading": 721,
+        "percent_docs_any_heading": 14.43,
+        "docs_with_top_level_section": 476,
+        "percent_docs_top_level_section": 9.53,
+        "heading_mentions_total": 1030,
+        "median_top_level_index": 5,
+        "median_top_level_relative_position": 0.6,
+        "first_three_share_of_docs_with_section": 20.38,
+        "last_three_share_of_docs_with_section": 32.56
+      },
+      {
+        "category": "configuration",
+        "docs_with_any_heading": 857,
+        "percent_docs_any_heading": 17.15,
+        "docs_with_top_level_section": 440,
+        "percent_docs_top_level_section": 8.81,
+        "heading_mentions_total": 2013,
+        "median_top_level_index": 5.0,
+        "median_top_level_relative_position": 0.455,
+        "first_three_share_of_docs_with_section": 17.73,
+        "last_three_share_of_docs_with_section": 16.82
+      },
+      {
+        "category": "plugins",
+        "docs_with_any_heading": 731,
+        "percent_docs_any_heading": 14.63,
+        "docs_with_top_level_section": 398,
+        "percent_docs_top_level_section": 7.96,
+        "heading_mentions_total": 1132,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.5,
+        "first_three_share_of_docs_with_section": 22.36,
+        "last_three_share_of_docs_with_section": 18.84
+      },
+      {
+        "category": "faq",
+        "docs_with_any_heading": 476,
+        "percent_docs_any_heading": 9.53,
+        "docs_with_top_level_section": 381,
+        "percent_docs_top_level_section": 7.62,
+        "heading_mentions_total": 538,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.727,
+        "first_three_share_of_docs_with_section": 12.07,
+        "last_three_share_of_docs_with_section": 48.56
+      },
+      {
+        "category": "prerequisites",
+        "docs_with_any_heading": 744,
+        "percent_docs_any_heading": 14.89,
+        "docs_with_top_level_section": 379,
+        "percent_docs_top_level_section": 7.58,
+        "heading_mentions_total": 955,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.286,
+        "first_three_share_of_docs_with_section": 53.3,
+        "last_three_share_of_docs_with_section": 11.61
+      },
+      {
+        "category": "security",
+        "docs_with_any_heading": 541,
+        "percent_docs_any_heading": 10.83,
+        "docs_with_top_level_section": 362,
+        "percent_docs_top_level_section": 7.24,
+        "heading_mentions_total": 717,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.686,
+        "first_three_share_of_docs_with_section": 14.92,
+        "last_three_share_of_docs_with_section": 46.69
+      },
+      {
+        "category": "star_history",
+        "docs_with_any_heading": 321,
+        "percent_docs_any_heading": 6.42,
+        "docs_with_top_level_section": 299,
+        "percent_docs_top_level_section": 5.98,
+        "heading_mentions_total": 324,
+        "median_top_level_index": 9,
+        "median_top_level_relative_position": 0.938,
+        "first_three_share_of_docs_with_section": 6.35,
+        "last_three_share_of_docs_with_section": 84.62
+      },
+      {
+        "category": "api",
+        "docs_with_any_heading": 556,
+        "percent_docs_any_heading": 11.13,
+        "docs_with_top_level_section": 292,
+        "percent_docs_top_level_section": 5.84,
+        "heading_mentions_total": 918,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.444,
+        "first_three_share_of_docs_with_section": 20.21,
+        "last_three_share_of_docs_with_section": 14.04
+      },
+      {
+        "category": "cli",
+        "docs_with_any_heading": 686,
+        "percent_docs_any_heading": 13.73,
+        "docs_with_top_level_section": 291,
+        "percent_docs_top_level_section": 5.82,
+        "heading_mentions_total": 1074,
+        "median_top_level_index": 4,
+        "median_top_level_relative_position": 0.438,
+        "first_three_share_of_docs_with_section": 16.84,
+        "last_three_share_of_docs_with_section": 9.28
+      },
+      {
+        "category": "testing",
+        "docs_with_any_heading": 616,
+        "percent_docs_any_heading": 12.33,
+        "docs_with_top_level_section": 289,
+        "percent_docs_top_level_section": 5.78,
+        "heading_mentions_total": 1036,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.607,
+        "first_three_share_of_docs_with_section": 18.34,
+        "last_three_share_of_docs_with_section": 33.56
+      },
+      {
+        "category": "performance",
+        "docs_with_any_heading": 510,
+        "percent_docs_any_heading": 10.21,
+        "docs_with_top_level_section": 264,
+        "percent_docs_top_level_section": 5.28,
+        "heading_mentions_total": 730,
+        "median_top_level_index": 5.0,
+        "median_top_level_relative_position": 0.489,
+        "first_three_share_of_docs_with_section": 22.35,
+        "last_three_share_of_docs_with_section": 16.29
+      },
+      {
+        "category": "citation",
+        "docs_with_any_heading": 293,
+        "percent_docs_any_heading": 5.86,
+        "docs_with_top_level_section": 257,
+        "percent_docs_top_level_section": 5.14,
+        "heading_mentions_total": 355,
+        "median_top_level_index": 8.0,
+        "median_top_level_relative_position": 0.905,
+        "first_three_share_of_docs_with_section": 5.84,
+        "last_three_share_of_docs_with_section": 81.71
+      },
+      {
+        "category": "screenshots",
+        "docs_with_any_heading": 346,
+        "percent_docs_any_heading": 6.92,
+        "docs_with_top_level_section": 240,
+        "percent_docs_top_level_section": 4.8,
+        "heading_mentions_total": 409,
+        "median_top_level_index": 2.0,
+        "median_top_level_relative_position": 0.25,
+        "first_three_share_of_docs_with_section": 54.17,
+        "last_three_share_of_docs_with_section": 19.58
+      },
+      {
+        "category": "roadmap",
+        "docs_with_any_heading": 274,
+        "percent_docs_any_heading": 5.48,
+        "docs_with_top_level_section": 204,
+        "percent_docs_top_level_section": 4.08,
+        "heading_mentions_total": 304,
+        "median_top_level_index": 6.0,
+        "median_top_level_relative_position": 0.597,
+        "first_three_share_of_docs_with_section": 20.59,
+        "last_three_share_of_docs_with_section": 28.92
+      }
+    ],
+    "ordering_evidence": {
+      "about": {
+        "n": 1263,
+        "median_index": 0,
+        "median_relative_position": 0.0,
+        "mean_relative_position": 0.165,
+        "percent_in_first_3": 81.79,
+        "percent_in_first_5": 90.1,
+        "percent_last_3": 12.43
+      },
+      "features": {
+        "n": 1229,
+        "median_index": 1,
+        "median_relative_position": 0.154,
+        "mean_relative_position": 0.203,
+        "percent_in_first_3": 75.35,
+        "percent_in_first_5": 88.04,
+        "percent_last_3": 9.76
+      },
+      "installation": {
+        "n": 1682,
+        "median_index": 1.0,
+        "median_relative_position": 0.2,
+        "mean_relative_position": 0.239,
+        "percent_in_first_3": 69.38,
+        "percent_in_first_5": 87.99,
+        "percent_last_3": 13.5
+      },
+      "quickstart": {
+        "n": 1336,
+        "median_index": 1.0,
+        "median_relative_position": 0.2,
+        "mean_relative_position": 0.235,
+        "percent_in_first_3": 68.86,
+        "percent_in_first_5": 88.92,
+        "percent_last_3": 10.78
+      },
+      "usage": {
+        "n": 918,
+        "median_index": 2.0,
+        "median_relative_position": 0.333,
+        "mean_relative_position": 0.376,
+        "percent_in_first_3": 50.65,
+        "percent_in_first_5": 78.65,
+        "percent_last_3": 19.93
+      },
+      "examples": {
+        "n": 686,
+        "median_index": 3.0,
+        "median_relative_position": 0.355,
+        "mean_relative_position": 0.377,
+        "percent_in_first_3": 44.61,
+        "percent_in_first_5": 68.95,
+        "percent_last_3": 20.55
+      },
+      "configuration": {
+        "n": 393,
+        "median_index": 5,
+        "median_relative_position": 0.455,
+        "mean_relative_position": 0.466,
+        "percent_in_first_3": 19.85,
+        "percent_in_first_5": 48.6,
+        "percent_last_3": 18.83
+      },
+      "api": {
+        "n": 212,
+        "median_index": 4.0,
+        "median_relative_position": 0.436,
+        "mean_relative_position": 0.451,
+        "percent_in_first_3": 27.83,
+        "percent_in_first_5": 54.72,
+        "percent_last_3": 19.34
+      },
+      "cli": {
+        "n": 218,
+        "median_index": 4.0,
+        "median_relative_position": 0.429,
+        "mean_relative_position": 0.424,
+        "percent_in_first_3": 22.48,
+        "percent_in_first_5": 52.75,
+        "percent_last_3": 12.39
+      },
+      "architecture": {
+        "n": 546,
+        "median_index": 4.0,
+        "median_relative_position": 0.375,
+        "mean_relative_position": 0.386,
+        "percent_in_first_3": 33.52,
+        "percent_in_first_5": 56.04,
+        "percent_last_3": 12.09
+      },
+      "documentation": {
+        "n": 1247,
+        "median_index": 3,
+        "median_relative_position": 0.5,
+        "mean_relative_position": 0.473,
+        "percent_in_first_3": 38.41,
+        "percent_in_first_5": 63.67,
+        "percent_last_3": 33.2
+      },
+      "contributing": {
+        "n": 2114,
+        "median_index": 5.0,
+        "median_relative_position": 0.75,
+        "mean_relative_position": 0.7,
+        "percent_in_first_3": 20.01,
+        "percent_in_first_5": 43.9,
+        "percent_last_3": 65.89
+      },
+      "development": {
+        "n": 869,
+        "median_index": 4,
+        "median_relative_position": 0.538,
+        "mean_relative_position": 0.517,
+        "percent_in_first_3": 31.65,
+        "percent_in_first_5": 59.15,
+        "percent_last_3": 38.2
+      },
+      "testing": {
+        "n": 263,
+        "median_index": 5,
+        "median_relative_position": 0.6,
+        "mean_relative_position": 0.581,
+        "percent_in_first_3": 20.15,
+        "percent_in_first_5": 39.92,
+        "percent_last_3": 36.88
+      },
+      "deployment": {
+        "n": 414,
+        "median_index": 4.0,
+        "median_relative_position": 0.417,
+        "mean_relative_position": 0.429,
+        "percent_in_first_3": 32.13,
+        "percent_in_first_5": 53.86,
+        "percent_last_3": 19.81
+      },
+      "performance": {
+        "n": 236,
+        "median_index": 5.0,
+        "median_relative_position": 0.463,
+        "mean_relative_position": 0.454,
+        "percent_in_first_3": 25.0,
+        "percent_in_first_5": 48.31,
+        "percent_last_3": 18.22
+      },
+      "security": {
+        "n": 345,
+        "median_index": 6,
+        "median_relative_position": 0.667,
+        "mean_relative_position": 0.636,
+        "percent_in_first_3": 15.65,
+        "percent_in_first_5": 36.52,
+        "percent_last_3": 48.99
+      },
+      "license": {
+        "n": 2044,
+        "median_index": 7.0,
+        "median_relative_position": 1.0,
+        "mean_relative_position": 0.924,
+        "percent_in_first_3": 7.44,
+        "percent_in_first_5": 21.38,
+        "percent_last_3": 94.28
+      },
+      "acknowledgements": {
+        "n": 750,
+        "median_index": 7.0,
+        "median_relative_position": 0.889,
+        "mean_relative_position": 0.847,
+        "percent_in_first_3": 7.73,
+        "percent_in_first_5": 23.07,
+        "percent_last_3": 86.27
+      },
+      "sponsors": {
+        "n": 552,
+        "median_index": 4.0,
+        "median_relative_position": 0.667,
+        "mean_relative_position": 0.539,
+        "percent_in_first_3": 39.31,
+        "percent_in_first_5": 52.9,
+        "percent_last_3": 53.8
+      }
+    },
+    "first_top_section": [
+      {
+        "category": "other",
+        "count": 1636,
+        "percent": 32.74
+      },
+      {
+        "category": "about",
+        "count": 643,
+        "percent": 12.87
+      },
+      {
+        "category": "installation",
+        "count": 460,
+        "percent": 9.21
+      },
+      {
+        "category": "features",
+        "count": 390,
+        "percent": 7.8
+      },
+      {
+        "category": "quickstart",
+        "count": 323,
+        "percent": 6.46
+      },
+      {
+        "category": "toc",
+        "count": 299,
+        "percent": 5.98
+      },
+      {
+        "category": "documentation",
+        "count": 136,
+        "percent": 2.72
+      },
+      {
+        "category": "changelog",
+        "count": 135,
+        "percent": 2.7
+      },
+      {
+        "category": "sponsors",
+        "count": 114,
+        "percent": 2.28
+      },
+      {
+        "category": "examples",
+        "count": 113,
+        "percent": 2.26
+      },
+      {
+        "category": "contributing",
+        "count": 80,
+        "percent": 1.6
+      },
+      {
+        "category": "usage",
+        "count": 78,
+        "percent": 1.56
+      },
+      {
+        "category": "prerequisites",
+        "count": 59,
+        "percent": 1.18
+      },
+      {
+        "category": "development",
+        "count": 57,
+        "percent": 1.14
+      },
+      {
+        "category": "models_data",
+        "count": 51,
+        "percent": 1.02
+      },
+      {
+        "category": "architecture",
+        "count": 47,
+        "percent": 0.94
+      },
+      {
+        "category": "screenshots",
+        "count": 42,
+        "percent": 0.84
+      },
+      {
+        "category": "community",
+        "count": 40,
+        "percent": 0.8
+      },
+      {
+        "category": "deployment",
+        "count": 33,
+        "percent": 0.66
+      },
+      {
+        "category": "license",
+        "count": 26,
+        "percent": 0.52
+      },
+      {
+        "category": "troubleshooting",
+        "count": 24,
+        "percent": 0.48
+      },
+      {
+        "category": "plugins",
+        "count": 16,
+        "percent": 0.32
+      },
+      {
+        "category": "security",
+        "count": 15,
+        "percent": 0.3
+      },
+      {
+        "category": "performance",
+        "count": 14,
+        "percent": 0.28
+      },
+      {
+        "category": "configuration",
+        "count": 12,
+        "percent": 0.24
+      },
+      {
+        "category": "cli",
+        "count": 12,
+        "percent": 0.24
+      },
+      {
+        "category": "api",
+        "count": 12,
+        "percent": 0.24
+      },
+      {
+        "category": "support",
+        "count": 12,
+        "percent": 0.24
+      },
+      {
+        "category": "acknowledgements",
+        "count": 11,
+        "percent": 0.22
+      },
+      {
+        "category": "testing",
+        "count": 11,
+        "percent": 0.22
+      },
+      {
+        "category": "roadmap",
+        "count": 10,
+        "percent": 0.2
+      },
+      {
+        "category": "star_history",
+        "count": 8,
+        "percent": 0.16
+      },
+      {
+        "category": "faq",
+        "count": 5,
+        "percent": 0.1
+      },
+      {
+        "category": "citation",
+        "count": 4,
+        "percent": 0.08
+      }
+    ],
+    "second_top_section": [
+      {
+        "category": "other",
+        "count": 1593,
+        "percent": 31.88
+      },
+      {
+        "category": "installation",
+        "count": 470,
+        "percent": 9.41
+      },
+      {
+        "category": "quickstart",
+        "count": 354,
+        "percent": 7.08
+      },
+      {
+        "category": "features",
+        "count": 322,
+        "percent": 6.44
+      },
+      {
+        "category": "about",
+        "count": 300,
+        "percent": 6.0
+      },
+      {
+        "category": "usage",
+        "count": 199,
+        "percent": 3.98
+      },
+      {
+        "category": "documentation",
+        "count": 171,
+        "percent": 3.42
+      },
+      {
+        "category": "toc",
+        "count": 130,
+        "percent": 2.6
+      },
+      {
+        "category": "contributing",
+        "count": 130,
+        "percent": 2.6
+      },
+      {
+        "category": "changelog",
+        "count": 110,
+        "percent": 2.2
+      },
+      {
+        "category": "examples",
+        "count": 104,
+        "percent": 2.08
+      },
+      {
+        "category": "development",
+        "count": 102,
+        "percent": 2.04
+      },
+      {
+        "category": "architecture",
+        "count": 72,
+        "percent": 1.44
+      },
+      {
+        "category": "sponsors",
+        "count": 66,
+        "percent": 1.32
+      },
+      {
+        "category": "prerequisites",
+        "count": 63,
+        "percent": 1.26
+      },
+      {
+        "category": "community",
+        "count": 54,
+        "percent": 1.08
+      },
+      {
+        "category": "deployment",
+        "count": 53,
+        "percent": 1.06
+      },
+      {
+        "category": "models_data",
+        "count": 47,
+        "percent": 0.94
+      },
+      {
+        "category": "screenshots",
+        "count": 46,
+        "percent": 0.92
+      },
+      {
+        "category": "license",
+        "count": 41,
+        "percent": 0.82
+      },
+      {
+        "category": "plugins",
+        "count": 33,
+        "percent": 0.66
+      },
+      {
+        "category": "troubleshooting",
+        "count": 31,
+        "percent": 0.62
+      },
+      {
+        "category": "configuration",
+        "count": 31,
+        "percent": 0.62
+      },
+      {
+        "category": "api",
+        "count": 21,
+        "percent": 0.42
+      },
+      {
+        "category": "cli",
+        "count": 20,
+        "percent": 0.4
+      },
+      {
+        "category": "support",
+        "count": 19,
+        "percent": 0.38
+      },
+      {
+        "category": "acknowledgements",
+        "count": 17,
+        "percent": 0.34
+      },
+      {
+        "category": "performance",
+        "count": 17,
+        "percent": 0.34
+      },
+      {
+        "category": "faq",
+        "count": 16,
+        "percent": 0.32
+      },
+      {
+        "category": "security",
+        "count": 14,
+        "percent": 0.28
+      },
+      {
+        "category": "roadmap",
+        "count": 11,
+        "percent": 0.22
+      },
+      {
+        "category": "testing",
+        "count": 11,
+        "percent": 0.22
+      },
+      {
+        "category": "star_history",
+        "count": 8,
+        "percent": 0.16
+      },
+      {
+        "category": "citation",
+        "count": 4,
+        "percent": 0.08
+      }
+    ],
+    "last_top_section": [
+      {
+        "category": "license",
+        "count": 1443,
+        "percent": 28.88
+      },
+      {
+        "category": "other",
+        "count": 1427,
+        "percent": 28.56
+      },
+      {
+        "category": "contributing",
+        "count": 424,
+        "percent": 8.49
+      },
+      {
+        "category": "acknowledgements",
+        "count": 286,
+        "percent": 5.72
+      },
+      {
+        "category": "star_history",
+        "count": 140,
+        "percent": 2.8
+      },
+      {
+        "category": "sponsors",
+        "count": 109,
+        "percent": 2.18
+      },
+      {
+        "category": "documentation",
+        "count": 103,
+        "percent": 2.06
+      },
+      {
+        "category": "citation",
+        "count": 101,
+        "percent": 2.02
+      },
+      {
+        "category": "support",
+        "count": 89,
+        "percent": 1.78
+      },
+      {
+        "category": "community",
+        "count": 86,
+        "percent": 1.72
+      },
+      {
+        "category": "development",
+        "count": 74,
+        "percent": 1.48
+      },
+      {
+        "category": "about",
+        "count": 62,
+        "percent": 1.24
+      },
+      {
+        "category": "faq",
+        "count": 57,
+        "percent": 1.14
+      },
+      {
+        "category": "changelog",
+        "count": 53,
+        "percent": 1.06
+      },
+      {
+        "category": "usage",
+        "count": 50,
+        "percent": 1.0
+      },
+      {
+        "category": "troubleshooting",
+        "count": 44,
+        "percent": 0.88
+      },
+      {
+        "category": "examples",
+        "count": 42,
+        "percent": 0.84
+      },
+      {
+        "category": "security",
+        "count": 42,
+        "percent": 0.84
+      },
+      {
+        "category": "installation",
+        "count": 38,
+        "percent": 0.76
+      },
+      {
+        "category": "quickstart",
+        "count": 28,
+        "percent": 0.56
+      },
+      {
+        "category": "models_data",
+        "count": 26,
+        "percent": 0.52
+      },
+      {
+        "category": "testing",
+        "count": 26,
+        "percent": 0.52
+      },
+      {
+        "category": "screenshots",
+        "count": 20,
+        "percent": 0.4
+      },
+      {
+        "category": "features",
+        "count": 20,
+        "percent": 0.4
+      },
+      {
+        "category": "deployment",
+        "count": 20,
+        "percent": 0.4
+      },
+      {
+        "category": "architecture",
+        "count": 18,
+        "percent": 0.36
+      },
+      {
+        "category": "plugins",
+        "count": 17,
+        "percent": 0.34
+      },
+      {
+        "category": "toc",
+        "count": 17,
+        "percent": 0.34
+      },
+      {
+        "category": "configuration",
+        "count": 14,
+        "percent": 0.28
+      },
+      {
+        "category": "prerequisites",
+        "count": 13,
+        "percent": 0.26
+      },
+      {
+        "category": "roadmap",
+        "count": 12,
+        "percent": 0.24
+      },
+      {
+        "category": "api",
+        "count": 10,
+        "percent": 0.2
+      },
+      {
+        "category": "performance",
+        "count": 10,
+        "percent": 0.2
+      },
+      {
+        "category": "cli",
+        "count": 7,
+        "percent": 0.14
+      }
+    ],
+    "top_adjacent_transitions": [
+      {
+        "from": "other",
+        "to": "other",
+        "count": 8810
+      },
+      {
+        "from": "other",
+        "to": "contributing",
+        "count": 759
+      },
+      {
+        "from": "other",
+        "to": "license",
+        "count": 618
+      },
+      {
+        "from": "installation",
+        "to": "other",
+        "count": 544
+      },
+      {
+        "from": "contributing",
+        "to": "other",
+        "count": 502
+      },
+      {
+        "from": "about",
+        "to": "other",
+        "count": 468
+      },
+      {
+        "from": "contributing",
+        "to": "license",
+        "count": 456
+      },
+      {
+        "from": "other",
+        "to": "installation",
+        "count": 450
+      },
+      {
+        "from": "quickstart",
+        "to": "other",
+        "count": 441
+      },
+      {
+        "from": "other",
+        "to": "documentation",
+        "count": 412
+      },
+      {
+        "from": "features",
+        "to": "other",
+        "count": 393
+      },
+      {
+        "from": "usage",
+        "to": "other",
+        "count": 382
+      },
+      {
+        "from": "documentation",
+        "to": "other",
+        "count": 346
+      },
+      {
+        "from": "other",
+        "to": "development",
+        "count": 300
+      },
+      {
+        "from": "development",
+        "to": "other",
+        "count": 298
+      },
+      {
+        "from": "models_data",
+        "to": "other",
+        "count": 296
+      },
+      {
+        "from": "other",
+        "to": "features",
+        "count": 293
+      },
+      {
+        "from": "other",
+        "to": "quickstart",
+        "count": 290
+      },
+      {
+        "from": "other",
+        "to": "about",
+        "count": 287
+      },
+      {
+        "from": "other",
+        "to": "models_data",
+        "count": 274
+      },
+      {
+        "from": "other",
+        "to": "architecture",
+        "count": 272
+      },
+      {
+        "from": "installation",
+        "to": "usage",
+        "count": 271
+      },
+      {
+        "from": "architecture",
+        "to": "other",
+        "count": 265
+      },
+      {
+        "from": "other",
+        "to": "usage",
+        "count": 252
+      },
+      {
+        "from": "examples",
+        "to": "other",
+        "count": 243
+      },
+      {
+        "from": "other",
+        "to": "examples",
+        "count": 242
+      },
+      {
+        "from": "other",
+        "to": "acknowledgements",
+        "count": 239
+      },
+      {
+        "from": "other",
+        "to": "community",
+        "count": 225
+      },
+      {
+        "from": "deployment",
+        "to": "other",
+        "count": 214
+      },
+      {
+        "from": "changelog",
+        "to": "other",
+        "count": 214
+      }
+    ],
+    "top_first_five_sequences": [
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 158
+      },
+      {
+        "sequence": [
+          "toc",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 32
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 28
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 24
+      },
+      {
+        "sequence": [
+          "about",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 19
+      },
+      {
+        "sequence": [
+          "other",
+          "quickstart",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 12
+      },
+      {
+        "sequence": [
+          "installation",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 11
+      },
+      {
+        "sequence": [
+          "other",
+          "toc",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 11
+      },
+      {
+        "sequence": [
+          "other",
+          "installation",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 10
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "installation"
+        ],
+        "count": 7
+      },
+      {
+        "sequence": [
+          "other",
+          "architecture",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 7
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "contributing"
+        ],
+        "count": 7
+      },
+      {
+        "sequence": [
+          "models_data",
+          "other",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 7
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "contributing"
+        ],
+        "count": 6
+      },
+      {
+        "sequence": [
+          "installation",
+          "usage",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 6
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "models_data",
+          "other",
+          "other"
+        ],
+        "count": 6
+      },
+      {
+        "sequence": [
+          "other",
+          "about",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 5
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "other",
+          "contributing"
+        ],
+        "count": 5
+      },
+      {
+        "sequence": [
+          "toc",
+          "about",
+          "other",
+          "other",
+          "other"
+        ],
+        "count": 5
+      },
+      {
+        "sequence": [
+          "other",
+          "other",
+          "other",
+          "models_data",
+          "other"
+        ],
+        "count": 5
+      }
+    ]
+  },
+  "elements": {
+    "has_h1": {
+      "count": 3818,
+      "percent": 76.41
+    },
+    "has_project_title": {
+      "count": 4946,
+      "percent": 98.98
+    },
+    "starts_with_h1": {
+      "count": 3678,
+      "percent": 73.6
+    },
+    "has_toc": {
+      "count": 1218,
+      "percent": 24.37
+    },
+    "toc_heading": {
+      "count": 651,
+      "percent": 13.03
+    },
+    "has_collapsible": {
+      "count": 709,
+      "percent": 14.19
+    },
+    "has_tables": {
+      "count": 1849,
+      "percent": 37.0
+    },
+    "has_html": {
+      "count": 3996,
+      "percent": 79.97
+    },
+    "has_centered_header": {
+      "count": 2140,
+      "percent": 42.83
+    },
+    "has_badges": {
+      "count": 3516,
+      "percent": 70.36
+    },
+    "has_logo_or_banner": {
+      "count": 3535,
+      "percent": 70.74
+    },
+    "has_screenshots": {
+      "count": 2048,
+      "percent": 40.98
+    },
+    "has_gif": {
+      "count": 649,
+      "percent": 12.99
+    },
+    "has_video": {
+      "count": 801,
+      "percent": 16.03
+    },
+    "has_architecture_section": {
+      "count": 909,
+      "percent": 18.19
+    },
+    "has_architecture_image": {
+      "count": 521,
+      "percent": 10.43
+    },
+    "has_architecture_diagram": {
+      "count": 1174,
+      "percent": 23.49
+    },
+    "has_license_info": {
+      "count": 3139,
+      "percent": 62.82
+    },
+    "has_contributing_info": {
+      "count": 2965,
+      "percent": 59.34
+    },
+    "has_security_info": {
+      "count": 967,
+      "percent": 19.35
+    },
+    "has_citation_info": {
+      "count": 413,
+      "percent": 8.26
+    },
+    "has_changelog_info": {
+      "count": 2402,
+      "percent": 48.07
+    },
+    "has_code_of_conduct": {
+      "count": 374,
+      "percent": 7.48
+    },
+    "has_external_docs": {
+      "count": 4011,
+      "percent": 80.27
+    },
+    "has_demo": {
+      "count": 2897,
+      "percent": 57.97
+    },
+    "has_star_history": {
+      "count": 505,
+      "percent": 10.11
+    },
+    "has_install_section": {
+      "count": 2315,
+      "percent": 46.33
+    },
+    "has_install_command": {
+      "count": 2898,
+      "percent": 57.99
+    },
+    "has_package_manager_install": {
+      "count": 2600,
+      "percent": 52.03
+    },
+    "has_docker_install": {
+      "count": 538,
+      "percent": 10.77
+    },
+    "has_git_clone": {
+      "count": 1053,
+      "percent": 21.07
+    },
+    "has_source_build": {
+      "count": 852,
+      "percent": 17.05
+    },
+    "has_install_script": {
+      "count": 331,
+      "percent": 6.62
+    },
+    "has_prerequisites_info": {
+      "count": 2289,
+      "percent": 45.81
+    },
+    "has_quickstart_section": {
+      "count": 1559,
+      "percent": 31.2
+    },
+    "has_usage_section": {
+      "count": 1390,
+      "percent": 27.82
+    },
+    "has_getting_started": {
+      "count": 1453,
+      "percent": 29.08
+    },
+    "has_minimal_example": {
+      "count": 1377,
+      "percent": 27.56
+    },
+    "has_features_section": {
+      "count": 1528,
+      "percent": 30.58
+    },
+    "has_about_section": {
+      "count": 1586,
+      "percent": 31.74
+    },
+    "has_docs_section": {
+      "count": 1691,
+      "percent": 33.84
+    },
+    "has_configuration_section": {
+      "count": 857,
+      "percent": 17.15
+    },
+    "has_api_section": {
+      "count": 556,
+      "percent": 11.13
+    },
+    "has_cli_section": {
+      "count": 686,
+      "percent": 13.73
+    },
+    "has_prerequisites_section": {
+      "count": 744,
+      "percent": 14.89
+    },
+    "has_development_section": {
+      "count": 1400,
+      "percent": 28.02
+    },
+    "has_testing_section": {
+      "count": 616,
+      "percent": 12.33
+    },
+    "has_contributing_section": {
+      "count": 2402,
+      "percent": 48.07
+    },
+    "has_license_section": {
+      "count": 2285,
+      "percent": 45.73
+    },
+    "has_security_section": {
+      "count": 541,
+      "percent": 10.83
+    },
+    "has_roadmap_section": {
+      "count": 274,
+      "percent": 5.48
+    },
+    "has_changelog_section": {
+      "count": 1105,
+      "percent": 22.11
+    },
+    "has_faq_section": {
+      "count": 476,
+      "percent": 9.53
+    },
+    "has_troubleshooting_section": {
+      "count": 721,
+      "percent": 14.43
+    },
+    "has_community_section": {
+      "count": 1160,
+      "percent": 23.21
+    },
+    "has_support_section": {
+      "count": 566,
+      "percent": 11.33
+    },
+    "has_screenshots_section": {
+      "count": 346,
+      "percent": 6.92
+    },
+    "has_deployment_section": {
+      "count": 1141,
+      "percent": 22.83
+    },
+    "has_performance_section": {
+      "count": 510,
+      "percent": 10.21
+    },
+    "has_models_data_section": {
+      "count": 999,
+      "percent": 19.99
+    },
+    "has_plugins_section": {
+      "count": 731,
+      "percent": 14.63
+    },
+    "has_emoji": {
+      "count": 2240,
+      "percent": 44.83
+    },
+    "has_header_badge_wall": {
+      "count": 488,
+      "percent": 9.77
+    },
+    "likely_english": {
+      "count": 4248,
+      "percent": 85.01
+    },
+    "has_cli_code": {
+      "count": 2723,
+      "percent": 54.49
+    },
+    "has_api_code": {
+      "count": 1790,
+      "percent": 35.82
+    }
+  },
+  "code": {
+    "code_block_count": {
+      "count": 4997,
+      "mean": 8.8,
+      "median": 2,
+      "stdev": 30.4,
+      "min": 0,
+      "max": 1154,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 8.0,
+      "p90": 20.0,
+      "p95": 33.0,
+      "p99": 93.1
+    },
+    "docs_with_any_code": {
+      "count": 3363,
+      "percent": 67.3
+    },
+    "docs_with_ge_3_code_blocks": {
+      "count": 2496,
+      "percent": 49.95
+    },
+    "docs_with_code_without_language": {
+      "count": 1459,
+      "percent": 29.2
+    },
+    "top_fenced_languages": [
+      {
+        "language": "bash",
+        "docs": 1678,
+        "percent": 33.58
+      },
+      {
+        "language": "sh",
+        "docs": 564,
+        "percent": 11.29
+      },
+      {
+        "language": "python",
+        "docs": 415,
+        "percent": 8.3
+      },
+      {
+        "language": "shell",
+        "docs": 315,
+        "percent": 6.3
+      },
+      {
+        "language": "js",
+        "docs": 289,
+        "percent": 5.78
+      },
+      {
+        "language": "text",
+        "docs": 257,
+        "percent": 5.14
+      },
+      {
+        "language": "json",
+        "docs": 249,
+        "percent": 4.98
+      },
+      {
+        "language": "html",
+        "docs": 221,
+        "percent": 4.42
+      },
+      {
+        "language": "powershell",
+        "docs": 192,
+        "percent": 3.84
+      },
+      {
+        "language": "bibtex",
+        "docs": 171,
+        "percent": 3.42
+      },
+      {
+        "language": "javascript",
+        "docs": 171,
+        "percent": 3.42
+      },
+      {
+        "language": "yaml",
+        "docs": 157,
+        "percent": 3.14
+      },
+      {
+        "language": "console",
+        "docs": 100,
+        "percent": 2.0
+      },
+      {
+        "language": "xml",
+        "docs": 75,
+        "percent": 1.5
+      },
+      {
+        "language": "ts",
+        "docs": 74,
+        "percent": 1.48
+      },
+      {
+        "language": "go",
+        "docs": 72,
+        "percent": 1.44
+      },
+      {
+        "language": "mermaid",
+        "docs": 64,
+        "percent": 1.28
+      },
+      {
+        "language": "java",
+        "docs": 61,
+        "percent": 1.22
+      },
+      {
+        "language": "toml",
+        "docs": 60,
+        "percent": 1.2
+      },
+      {
+        "language": "typescript",
+        "docs": 56,
+        "percent": 1.12
+      },
+      {
+        "language": "jsx",
+        "docs": 48,
+        "percent": 0.96
+      },
+      {
+        "language": "markdown",
+        "docs": 47,
+        "percent": 0.94
+      },
+      {
+        "language": "swift",
+        "docs": 39,
+        "percent": 0.78
+      },
+      {
+        "language": "ruby",
+        "docs": 38,
+        "percent": 0.76
+      },
+      {
+        "language": "css",
+        "docs": 36,
+        "percent": 0.72
+      }
+    ],
+    "code_lines_total": {
+      "count": 4997,
+      "mean": 63.3,
+      "median": 9,
+      "stdev": 394.6,
+      "min": 0,
+      "max": 23055,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 43.0,
+      "p90": 122.0,
+      "p95": 242.2,
+      "p99": 857.3
+    },
+    "code_ratio_of_lines": {
+      "count": 4997,
+      "mean": 0.109,
+      "median": 0.053,
+      "stdev": 0.139,
+      "min": 0.0,
+      "max": 0.998,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.172,
+      "p90": 0.307,
+      "p95": 0.405,
+      "p99": 0.576
+    }
+  },
+  "visuals": {
+    "visual_image_count": {
+      "count": 4997,
+      "mean": 9.5,
+      "median": 2,
+      "stdev": 85.7,
+      "min": 0,
+      "max": 3809,
+      "p10": 0.0,
+      "p25": 1.0,
+      "p75": 5.0,
+      "p90": 12.0,
+      "p95": 21.0,
+      "p99": 114.0
+    },
+    "content_image_count": {
+      "count": 4997,
+      "mean": 8.6,
+      "median": 1,
+      "stdev": 84.8,
+      "min": 0,
+      "max": 3793,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 4.0,
+      "p90": 11.0,
+      "p95": 19.0,
+      "p99": 102.0
+    },
+    "badge_count": {
+      "count": 4997,
+      "mean": 6.2,
+      "median": 3,
+      "stdev": 31.8,
+      "min": 0,
+      "max": 985,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 6.0,
+      "p90": 10.0,
+      "p95": 15.0,
+      "p99": 57.0
+    },
+    "badge_count_header": {
+      "count": 4997,
+      "mean": 3.2,
+      "median": 2,
+      "stdev": 3.8,
+      "min": 0,
+      "max": 57,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 5.0,
+      "p90": 7.0,
+      "p95": 9.0,
+      "p99": 16.0
+    },
+    "tables_count": {
+      "count": 4997,
+      "mean": 1.6,
+      "median": 0,
+      "stdev": 7.5,
+      "min": 0,
+      "max": 376,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 1.0,
+      "p90": 4.0,
+      "p95": 7.0,
+      "p99": 20.0
+    },
+    "collapsible_count": {
+      "count": 4997,
+      "mean": 1.2,
+      "median": 0,
+      "stdev": 11.8,
+      "min": 0,
+      "max": 477,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 0.0,
+      "p90": 1.0,
+      "p95": 5.0,
+      "p99": 20.0
+    },
+    "image_alt_ratio": {
+      "count": 3977,
+      "mean": 0.789,
+      "median": 1.0,
+      "stdev": 0.354,
+      "min": 0.0,
+      "max": 1.0,
+      "p10": 0.0,
+      "p25": 0.667,
+      "p75": 1.0,
+      "p90": 1.0,
+      "p95": 1.0,
+      "p99": 1.0
+    },
+    "content_image_buckets": {
+      "0": 1525,
+      "1-2": 1717,
+      "3-5": 780,
+      "6+": 975
+    },
+    "has_tables": {
+      "count": 1849,
+      "percent": 37.0
+    },
+    "has_toc": {
+      "count": 1218,
+      "percent": 24.37
+    },
+    "has_collapsible": {
+      "count": 709,
+      "percent": 14.19
+    },
+    "has_screenshots": {
+      "count": 2048,
+      "percent": 40.98
+    },
+    "has_gif": {
+      "count": 649,
+      "percent": 12.99
+    },
+    "has_logo_or_banner": {
+      "count": 3535,
+      "percent": 70.74
+    },
+    "has_architecture_diagram": {
+      "count": 1174,
+      "percent": 23.49
+    }
+  },
+  "links": {
+    "external_link_count": {
+      "count": 4997,
+      "mean": 79.0,
+      "median": 24,
+      "stdev": 365.5,
+      "min": 0,
+      "max": 16568,
+      "p10": 5.0,
+      "p25": 12.0,
+      "p75": 47.0,
+      "p90": 105.0,
+      "p95": 270.0,
+      "p99": 987.1
+    },
+    "link_count": {
+      "count": 4997,
+      "mean": 99.1,
+      "median": 33,
+      "stdev": 384.3,
+      "min": 0,
+      "max": 16599,
+      "p10": 7.0,
+      "p25": 16.0,
+      "p75": 67.0,
+      "p90": 153.0,
+      "p95": 353.6,
+      "p99": 1289.4
+    },
+    "distinct_external_domains": {
+      "count": 4997,
+      "mean": 20.3,
+      "median": 8,
+      "stdev": 84.4,
+      "min": 0,
+      "max": 2552,
+      "p10": 2.0,
+      "p25": 5.0,
+      "p75": 13.0,
+      "p90": 23.0,
+      "p95": 44.0,
+      "p99": 286.5
+    },
+    "docs_link_count": {
+      "count": 4997,
+      "mean": 8.8,
+      "median": 3,
+      "stdev": 45.3,
+      "min": 0,
+      "max": 2450,
+      "p10": 0.0,
+      "p25": 1.0,
+      "p75": 7.0,
+      "p90": 17.0,
+      "p95": 27.0,
+      "p99": 102.0
+    },
+    "has_external_docs_link_or_section": {
+      "count": 4011,
+      "percent": 80.27
+    },
+    "domains_in_per_readme_top5": [
+      {
+        "domain": "github.com",
+        "docs": 4378,
+        "percent": 87.61
+      },
+      {
+        "domain": "discord.gg",
+        "docs": 576,
+        "percent": 11.53
+      },
+      {
+        "domain": "npmjs.com",
+        "docs": 432,
+        "percent": 8.65
+      },
+      {
+        "domain": "twitter.com",
+        "docs": 367,
+        "percent": 7.34
+      },
+      {
+        "domain": "youtube.com",
+        "docs": 299,
+        "percent": 5.98
+      },
+      {
+        "domain": "arxiv.org",
+        "docs": 216,
+        "percent": 4.32
+      },
+      {
+        "domain": "huggingface.co",
+        "docs": 216,
+        "percent": 4.32
+      },
+      {
+        "domain": "x.com",
+        "docs": 200,
+        "percent": 4.0
+      },
+      {
+        "domain": "pypi.org",
+        "docs": 186,
+        "percent": 3.72
+      },
+      {
+        "domain": "en.wikipedia.org",
+        "docs": 176,
+        "percent": 3.52
+      },
+      {
+        "domain": "hub.docker.com",
+        "docs": 145,
+        "percent": 2.9
+      },
+      {
+        "domain": "codecov.io",
+        "docs": 140,
+        "percent": 2.8
+      },
+      {
+        "domain": "opencollective.com",
+        "docs": 134,
+        "percent": 2.68
+      },
+      {
+        "domain": "travis-ci.org",
+        "docs": 129,
+        "percent": 2.58
+      },
+      {
+        "domain": "star-history.com",
+        "docs": 109,
+        "percent": 2.18
+      },
+      {
+        "domain": "trendshift.io",
+        "docs": 109,
+        "percent": 2.18
+      },
+      {
+        "domain": "gitter.im",
+        "docs": 105,
+        "percent": 2.1
+      },
+      {
+        "domain": "nodejs.org",
+        "docs": 99,
+        "percent": 1.98
+      },
+      {
+        "domain": "t.me",
+        "docs": 96,
+        "percent": 1.92
+      },
+      {
+        "domain": "opensource.org",
+        "docs": 94,
+        "percent": 1.88
+      }
+    ]
+  },
+  "installation": {
+    "install_method_frequency": [
+      {
+        "method": "npm",
+        "docs": 1171,
+        "percent": 23.43
+      },
+      {
+        "method": "git_clone",
+        "docs": 1053,
+        "percent": 21.07
+      },
+      {
+        "method": "source_build",
+        "docs": 852,
+        "percent": 17.05
+      },
+      {
+        "method": "pip_python",
+        "docs": 790,
+        "percent": 15.81
+      },
+      {
+        "method": "docker",
+        "docs": 538,
+        "percent": 10.77
+      },
+      {
+        "method": "brew",
+        "docs": 443,
+        "percent": 8.87
+      },
+      {
+        "method": "install_script",
+        "docs": 331,
+        "percent": 6.62
+      },
+      {
+        "method": "linux_pkg",
+        "docs": 326,
+        "percent": 6.52
+      },
+      {
+        "method": "go",
+        "docs": 182,
+        "percent": 3.64
+      },
+      {
+        "method": "windows_pkg",
+        "docs": 179,
+        "percent": 3.58
+      },
+      {
+        "method": "cargo_rust",
+        "docs": 141,
+        "percent": 2.82
+      },
+      {
+        "method": "maven_gradle",
+        "docs": 71,
+        "percent": 1.42
+      },
+      {
+        "method": "iac_k8s",
+        "docs": 59,
+        "percent": 1.18
+      },
+      {
+        "method": "gem_ruby",
+        "docs": 39,
+        "percent": 0.78
+      },
+      {
+        "method": "dotnet",
+        "docs": 35,
+        "percent": 0.7
+      },
+      {
+        "method": "composer_php",
+        "docs": 30,
+        "percent": 0.6
+      }
+    ],
+    "package_manager_method_frequency": [
+      {
+        "method": "npm",
+        "docs": 1171,
+        "percent": 23.43
+      },
+      {
+        "method": "pip_python",
+        "docs": 790,
+        "percent": 15.81
+      },
+      {
+        "method": "docker",
+        "docs": 538,
+        "percent": 10.77
+      },
+      {
+        "method": "brew",
+        "docs": 443,
+        "percent": 8.87
+      },
+      {
+        "method": "install_script",
+        "docs": 331,
+        "percent": 6.62
+      },
+      {
+        "method": "linux_pkg",
+        "docs": 326,
+        "percent": 6.52
+      },
+      {
+        "method": "go",
+        "docs": 182,
+        "percent": 3.64
+      },
+      {
+        "method": "windows_pkg",
+        "docs": 179,
+        "percent": 3.58
+      },
+      {
+        "method": "cargo_rust",
+        "docs": 141,
+        "percent": 2.82
+      },
+      {
+        "method": "maven_gradle",
+        "docs": 71,
+        "percent": 1.42
+      },
+      {
+        "method": "iac_k8s",
+        "docs": 59,
+        "percent": 1.18
+      },
+      {
+        "method": "gem_ruby",
+        "docs": 39,
+        "percent": 0.78
+      },
+      {
+        "method": "dotnet",
+        "docs": 35,
+        "percent": 0.7
+      },
+      {
+        "method": "composer_php",
+        "docs": 30,
+        "percent": 0.6
+      }
+    ],
+    "install_section_to_command": {
+      "with_install_heading": 2315,
+      "with_install_command": 1853,
+      "percent_with_any_install_command": 80.04,
+      "with_install_heading_and_section_code": 1393
+    },
+    "has_install_section": {
+      "count": 2315,
+      "percent": 46.33
+    },
+    "has_package_manager_install": {
+      "count": 2600,
+      "percent": 52.03
+    },
+    "has_source_build": {
+      "count": 852,
+      "percent": 17.05
+    },
+    "has_docker_install": {
+      "count": 538,
+      "percent": 10.77
+    },
+    "has_install_command": {
+      "count": 2898,
+      "percent": 57.99
+    },
+    "has_prerequisites_info": {
+      "count": 2289,
+      "percent": 45.81
+    },
+    "install_before_usage": {
+      "eligible": 1445,
+      "count": 824,
+      "percent": 57.02
+    }
+  },
+  "onboarding": {
+    "has_quickstart_section": {
+      "count": 1559,
+      "percent": 31.2
+    },
+    "has_usage_section": {
+      "count": 1390,
+      "percent": 27.82
+    },
+    "has_getting_started": {
+      "count": 1453,
+      "percent": 29.08
+    },
+    "has_minimal_example": {
+      "count": 1377,
+      "percent": 27.56
+    },
+    "quickstart_to_code": {
+      "with_quickstart_or_usage": 2569,
+      "with_quickstart_usage_code": 1310,
+      "percent": 50.99
+    },
+    "intro_20_to_120_words": {
+      "count": 2647,
+      "percent": 52.97
+    }
+  },
+  "conditional": {
+    "install_heading_to_command": {
+      "with_install_heading": 2315,
+      "with_install_command": 1853,
+      "percent_with_any_install_command": 80.04,
+      "with_install_heading_and_section_code": 1393
+    },
+    "long_readme_to_toc": {
+      "long_ge_1000_words": 2576,
+      "with_toc": 1055,
+      "percent": 40.95
+    },
+    "badge_buckets": {
+      "0": 1481,
+      "1-5": 2137,
+      "6-15": 1131,
+      ">15": 248
+    },
+    "no_visual_content_images": {
+      "count": 1525,
+      "percent": 30.52
+    }
+  },
+  "languages": {
+    "readme_language_guess_counts": {
+      "other": 208,
+      "en": 4248,
+      "zh": 528,
+      "ru": 7,
+      "ko": 2,
+      "ja": 4
+    },
+    "likely_english_percent": 85.01,
+    "non_ascii_ratio_mean": 0.0284,
+    "cjk_ratio_mean": 0.0237
+  },
+  "emoji_and_tone": {
+    "docs_with_emoji": {
+      "count": 2240,
+      "percent": 44.83
+    },
+    "emoji_count": {
+      "count": 4997,
+      "mean": 22.8,
+      "median": 0,
+      "stdev": 429.2,
+      "min": 0,
+      "max": 22903,
+      "p10": 0.0,
+      "p25": 0.0,
+      "p75": 5.0,
+      "p90": 24.0,
+      "p95": 48.0,
+      "p99": 225.2
+    },
+    "hype_word_docs": {
+      "count": 1200,
+      "percent": 24.01
+    },
+    "todo_placeholder_docs": {
+      "count": 95,
+      "percent": 1.9
+    },
+    "centered_header_docs": {
+      "count": 2140,
+      "percent": 42.83
+    }
+  }
+}
