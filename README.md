@@ -7,7 +7,7 @@
   <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square"></a>
 </p>
 
-Most README advice is somebody's opinion. I wanted to see what the repositories people actually star are doing.
+Tired of AI slop in GitHub READMEs? Same. I wanted to see what the repositories people actually star do instead.
 
 So I pulled the top 5,000 public repos on GitHub by stars, grabbed their READMEs, and threw out the ones that weren't real software projects: awesome lists, tutorials, book collections, prompt packs, profile pages. That left 3,871 repositories. I parsed all 4,997 READMEs, scored them, and had four subagents blind-review 264 of them so I wasn't only trusting my own rubric.
 
