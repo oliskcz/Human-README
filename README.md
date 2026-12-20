@@ -15,72 +15,39 @@ This repo is what came out of it: the guide, the templates, the charts, the data
 
 ## What is it
 
-A practical guide and a set of templates for writing READMEs that sound like a maintainer wrote them. The advice comes from the data, not from a list of rules somebody made up.
+A guide and a set of README templates based on what those 3,871 projects actually do. Not a checklist somebody invented. The templates are written to sound like a maintainer, not a landing page.
 
-It's also not a promise that adding a badge or a heading gets you stars. Stars and README quality barely correlate at all (`r = 0.068`). That was probably the most useful thing I learned.
+One thing I didn't expect: stars and README quality barely correlate (`r = 0.068`). A nice README won't magically get your repo starred. It will help the right person understand your project faster, which is a more realistic thing to aim for.
 
-If you're here to write a README right now, skip the research and open [`templates/README.md`](templates/README.md). If you want to know why the templates look the way they do, read [`docs/README_BEST_PRACTICES.md`](docs/README_BEST_PRACTICES.md).
-
-## Start here
-
-- **Need a template?** [`templates/README.md`](templates/README.md) helps you pick a size and project type. The default is [`README_TEMPLATE.md`](README_TEMPLATE.md).
-- **Want the full guide?** [`docs/README_BEST_PRACTICES.md`](docs/README_BEST_PRACTICES.md) covers every section, project type, and common mistake.
-- **Want your writing to sound less like AI?** [`templates/HUMAN_VOICE_GUIDE.md`](templates/HUMAN_VOICE_GUIDE.md).
-- **Want the numbers and charts?** [`docs/README_RESEARCH_REPORT.md`](docs/README_RESEARCH_REPORT.md) and [`data/README.md`](data/README.md).
-- **Want to rerun the study?** [`docs/README_RESEARCH_METHODOLOGY.md`](docs/README_RESEARCH_METHODOLOGY.md) has the method and run order.
+If you want to write a README right now, go to [`templates/README.md`](templates/README.md). If you want to know why the templates look the way they do, read [`docs/README_BEST_PRACTICES.md`](docs/README_BEST_PRACTICES.md).
 
 ## Templates
 
-There are three sizes: [`minimal`](templates/versions/minimal.md) for small libraries, CLIs, or projects with a full docs site; [`standard`](templates/versions/standard.md) for most repos; and [`full`](templates/versions/full.md) for platforms, services, and apps that need architecture or deployment notes.
+Three sizes live in `templates/versions`: [`minimal`](templates/versions/minimal.md) for small libraries, CLIs, or projects with a full docs site; [`standard`](templates/versions/standard.md) for most repos; and [`full`](templates/versions/full.md) for platforms, services, and apps that need architecture or deployment notes. The root [`README_TEMPLATE.md`](README_TEMPLATE.md) is the standard one.
 
-Then there are nine project-type versions:
+The project-specific versions are in `templates/project-types`: [library/SDK](templates/project-types/library-sdk.md), [framework](templates/project-types/framework.md), [CLI](templates/project-types/cli.md), [desktop app](templates/project-types/application.md), [backend/API](templates/project-types/backend-api.md), [infra/DevOps](templates/project-types/infra-devtools.md), [AI/ML](templates/project-types/ai-ml.md), [embedded/hardware](templates/project-types/embedded-hardware.md), and [OS/kernel](templates/project-types/os-kernel.md).
 
-- [Library / SDK](templates/project-types/library-sdk.md)
-- [Framework](templates/project-types/framework.md)
-- [CLI tool](templates/project-types/cli.md)
-- [Application / desktop app](templates/project-types/application.md)
-- [Backend service / API](templates/project-types/backend-api.md)
-- [Infrastructure / DevOps](templates/project-types/infra-devtools.md)
-- [AI / ML](templates/project-types/ai-ml.md)
-- [Embedded / hardware](templates/project-types/embedded-hardware.md)
-- [OS / kernel](templates/project-types/os-kernel.md)
-
-They all follow the same idea: say what the project is, show a command and an example early, keep optional sections optional, and delete anything that doesn't help a reader.
+The idea is simple: explain what the project is, show a command and an example early, and leave out the rest. If you want the longer version of that, [`templates/HUMAN_VOICE_GUIDE.md`](templates/HUMAN_VOICE_GUIDE.md) covers the wording side.
 
 ## What the data says
 
-- The median qualifying README is 976 words. About half are under 1,000. Only 6.4% pass 5,000, and longer doesn't automatically mean better.
-- An install command is the strongest onboarding signal I found: 7.28/10 with one, 5.46 without. A minimal example is 7.69 vs. 6.17.
-- Only 19.4% of READMEs have a table of contents. Among the ones over 1,000 words, 66.2% don't. That's a lot of scrolling.
-- 76.4% use badges. The median is 4, and quality stops improving after about 5. 11.4% open with eight or more in the header. That's not a personality.
-- The automated rubric overrated long promo pages and underrated some docs-first and visual pages. The blind LLM reviews caught that, which is why the guide treats the numbers as evidence and not as a formula.
+The median qualifying README is 976 words. About half are under 1,000; only 6.4% go past 5,000. Longer didn't score better once a page got past roughly 600–1,000 words.
+
+Install commands mattered most. READMEs with one averaged 7.28/10 against 5.46 without; a minimal example averaged 7.69 vs. 6.17. Only 19.4% of READMEs had a table of contents, and 66.2% of the ones over 1,000 words didn't.
+
+Badges were everywhere (76.4%), median four per README. Quality stopped improving after about five, and 11.4% opened with eight or more in the header. The blind reviewers also caught places where my rubric was wrong: it liked long promo pages too much and some docs-first or visual pages too little. The guide says that out loud.
+
+Full numbers and charts are in [`docs/README_RESEARCH_REPORT.md`](docs/README_RESEARCH_REPORT.md), with the raw summaries in [`data/`](data/README.md).
 
 ## What's in the repo
 
-```text
-.
-├── README.md                     # this file
-├── README_TEMPLATE.md            # standard template
-├── LICENSE
-├── docs/
-│   ├── README_BEST_PRACTICES.md
-│   ├── README_RESEARCH_REPORT.md
-│   ├── README_RESEARCH_METHODOLOGY.md
-│   └── charts/                   # 11 charts used in the report
-├── templates/
-│   ├── README.md                 # template chooser
-│   ├── HUMAN_VOICE_GUIDE.md
-│   ├── versions/                 # minimal, standard, full
-│   └── project-types/            # 9 project-type templates
-├── data/                         # aggregate JSON/CSV summaries and validation
-└── scripts/                      # pipeline used to collect and analyze the data
-```
+`templates/` has the chooser, the voice guide, three size versions, and nine project-type templates. `docs/` has the best-practices guide, the research report, the methodology, and the charts. `data/` has aggregate JSON and CSV summaries if you want to check the numbers without running anything. `scripts/` is the pipeline that collected and analyzed the READMEs.
 
 ## What's not here
 
-The raw README corpus isn't in this repo. It's about 260 MB of third-party text spread across 5,000 folders, and one security-tool README trips Windows Defender when everything gets bundled into one file. Not worth shipping.
+The raw README corpus isn't in this repo. It's about 260 MB of third-party text spread across 5,000 folders, and one security-tool README tripped Windows Defender when I bundled everything into one file. Not worth shipping.
 
-The aggregate summaries are in [`data/`](data/README.md), and the scripts can rebuild the working dataset from GitHub. When you run the pipeline, it writes to `manifest/`, `raw_readmes/`, `datasets/`, `analysis/`, and `agent_outputs/`; those folders are ignored by git.
+If you run the scripts, they'll recreate `manifest/`, `raw_readmes/`, `datasets/`, `analysis/`, and `agent_outputs/` locally. Git ignores those folders.
 
 ## Reproducing it
 
@@ -91,11 +58,11 @@ pip install requests pandas numpy matplotlib tqdm markdown-it-py
 gh auth login
 ```
 
-The scripts read the token with `gh auth token` at runtime and never save it. The exact run order is in [`docs/README_RESEARCH_METHODOLOGY.md`](docs/README_RESEARCH_METHODOLOGY.md#11-reproducibility).
+The scripts call `gh auth token` when they need it and never write the token anywhere. The run order is in [`docs/README_RESEARCH_METHODOLOGY.md`](docs/README_RESEARCH_METHODOLOGY.md#11-reproducibility).
 
 ## Contributing
 
-If a number looks wrong, open an issue. If a template has a bad habit in it, send a PR. Feedback from people who maintain embedded/hardware, OS/kernel, robotics, or scientific software would be especially useful, since those categories have small samples here.
+Open an issue if a number looks off or a template has a bad habit in it. PRs are welcome. I'd especially like feedback from people who maintain embedded/hardware, OS/kernel, robotics, or scientific software, since those groups were small in the sample.
 
 ## License
 
