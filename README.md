@@ -7,19 +7,25 @@
   <a href="#license"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-1a7f37?style=flat-square"></a>
 </p>
 
-Tired of AI slop in GitHub READMEs? Same. I wanted to see what the repositories people actually star do instead.
+Tired of AI slop in GitHub READMEs? Same. This repo is a guide and a set of templates for READMEs that sound like a maintainer wrote them, built from what 5,000 top-starred GitHub repositories actually do.
 
-So I pulled the top 5,000 public repos on GitHub by stars, grabbed their READMEs, and threw out the ones that weren't real software projects: awesome lists, tutorials, book collections, prompt packs, profile pages. That left 3,871 repositories. I parsed all 4,997 READMEs, scored them, and had four subagents blind-review 264 of them so I wasn't only trusting my own rubric.
-
-This repo is what came out of it: the guide, the templates, the charts, the data, and the scripts.
+I pulled the top 5,000 public repos on GitHub by stars, grabbed their READMEs, and threw out the ones that weren't real software projects: awesome lists, tutorials, book collections, prompt packs, profile pages. That left 3,871 repositories. I parsed all 4,997 READMEs, scored them, and had four subagents blind-review 264 of them so I wasn't only trusting my own rubric.
 
 ## What is it
 
-A guide and a set of README templates based on what those 3,871 projects actually do. Not a checklist somebody invented. The templates are written to sound like a maintainer, not a landing page.
+The guide and templates come from those 3,871 projects. Not a checklist somebody invented. The templates are written to sound like a maintainer, not a landing page.
 
 One thing I didn't expect: stars and README quality barely correlate (`r = 0.068`). A nice README won't magically get your repo starred. It will help the right person understand your project faster, which is a more realistic thing to aim for.
 
-If you want to write a README right now, go to [`templates/README.md`](templates/README.md). If you want to know why the templates look the way they do, read [`docs/README_BEST_PRACTICES.md`](docs/README_BEST_PRACTICES.md).
+## How to use it
+
+Pick a template from [`templates/README.md`](templates/README.md) and copy it into your project:
+
+```bash
+cp templates/versions/standard.md README.md
+```
+
+Replace the bracketed placeholders, delete the sections that don't apply, and read it once out loud. If a sentence sounds like a brochure, [`templates/HUMAN_VOICE_GUIDE.md`](templates/HUMAN_VOICE_GUIDE.md) has the fixes. For the reasoning behind the sections, read [`docs/README_BEST_PRACTICES.md`](docs/README_BEST_PRACTICES.md).
 
 ## Templates
 
@@ -27,7 +33,7 @@ Three sizes live in `templates/versions`: [`minimal`](templates/versions/minimal
 
 The project-specific versions are in `templates/project-types`: [library/SDK](templates/project-types/library-sdk.md), [framework](templates/project-types/framework.md), [CLI](templates/project-types/cli.md), [desktop app](templates/project-types/application.md), [backend/API](templates/project-types/backend-api.md), [infra/DevOps](templates/project-types/infra-devtools.md), [AI/ML](templates/project-types/ai-ml.md), [embedded/hardware](templates/project-types/embedded-hardware.md), and [OS/kernel](templates/project-types/os-kernel.md).
 
-The idea is simple: explain what the project is, show a command and an example early, and leave out the rest. If you want the longer version of that, [`templates/HUMAN_VOICE_GUIDE.md`](templates/HUMAN_VOICE_GUIDE.md) covers the wording side.
+The templates are short on purpose. If a section isn't helping someone understand or run the project, delete it.
 
 ## What the data says
 
@@ -43,11 +49,7 @@ Full numbers and charts are in [`docs/README_RESEARCH_REPORT.md`](docs/README_RE
 
 `templates/` has the chooser, the voice guide, three size versions, and nine project-type templates. `docs/` has the best-practices guide, the research report, the methodology, and the charts. `data/` has aggregate JSON and CSV summaries if you want to check the numbers without running anything. `scripts/` is the pipeline that collected and analyzed the READMEs.
 
-## What's not here
-
-The raw README corpus isn't in this repo. It's about 260 MB of third-party text spread across 5,000 folders, and one security-tool README tripped Windows Defender when I bundled everything into one file. Not worth shipping.
-
-If you run the scripts, they'll recreate `manifest/`, `raw_readmes/`, `datasets/`, `analysis/`, and `agent_outputs/` locally. Git ignores those folders.
+The raw README corpus isn't here. It's about 260 MB of third-party text spread across 5,000 folders, and one security-tool README tripped Windows Defender when I bundled everything into one file. Not worth shipping. If you run the scripts, they'll recreate `manifest/`, `raw_readmes/`, `datasets/`, `analysis/`, and `agent_outputs/` locally; git ignores those folders.
 
 ## Reproducing it
 
